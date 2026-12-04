@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-04",
+  "announcement": "Tham gia cộng đồng để nhận công thức mẫu và hỗ trợ trực tiếp!",
+  "groups": [
+    {
+      "id": "zalo-support",
+      "platform": "zalo",
+      "name": "Cộng đồng Excel AI (Zalo)",
+      "description": "Nhóm hỗ trợ giải đáp công thức và cập nhật tính năng",
+      "url": "https://zalo.me/g/link-nhom-cua-ban",
+      "badge": "Chính thức",
+      "isActive": true
+    },
+    {
+      "id": "fb-community",
+      "platform": "facebook",
+      "name": "Hội Tự Động Hóa Excel (Facebook)",
+      "description": "Chia sẻ thủ thuật, mẫu bảng tính và bài tập thực hành",
+      "url": "https://www.facebook.com/groups/link-nhom-cua-ban",
+      "badge": "Mới",
+      "isActive": true
+    }
+  ]
+}
