@@ -1,7 +1,8 @@
 {
-  "version": "1.0.0",
-  "updatedAt": "2026-12-04",
-  "announcement": "Tham gia cộng đồng để nhận công thức mẫu và hỗ trợ trực tiếp!",
+  "version": "1.0.2",
+  "updatedAt": "2026-12-10",
+  "announcement": "Tham gia cộng đồng để trao đổi công thức và chia sẻ file mẫu!",
+  "feedbackWebhookUrl": "https://script.google.com/macros/s/AKfycbxYjQSGszts2Ssq5qSj5CLugyf0YI_ESidULMf4mmdapjGb9qcqGdzkJglhY2G7dg/exec",
   "groups": [
     {
       "id": "fb-community",
