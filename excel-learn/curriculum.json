@@ -1,0 +1,429 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-14",
+  "baseUrl": "https://raw.githubusercontent.com/Nhan910/excel-tools/main/excel-learn/",
+  "namingRule": {
+    "lessonFile": "{id}.json",
+    "slideImage": "{id}_{index}.png"
+  },
+  "groups": [
+    {
+      "id": "beginner",
+      "order": 1,
+      "title": "1. Vỡ lòng",
+      "subtitle": "Thao tác chuột, phím tắt, trình bày Tab Home, chèn ảnh & in ấn A4",
+      "unlockRule": "free"
+    },
+    {
+      "id": "intermediate",
+      "order": 2,
+      "title": "2. Trung cấp",
+      "subtitle": "Lộ trình 7 chủ đề hàm thực chiến & đề thi đánh giá",
+      "unlockRule": "sequential"
+    },
+    {
+      "id": "custom",
+      "order": 3,
+      "title": "3. Tự do",
+      "subtitle": "Kho mẹo nâng cao & Bài tập cá nhân tự tạo",
+      "unlockRule": "free"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "c00",
+      "group": "beginner",
+      "order": 0,
+      "title": "Phần 0: Vỡ lòng (Làm chủ Excel từ con số 0)",
+      "lessons": [
+        {
+          "id": "c00_b01",
+          "order": 1,
+          "title": "Bài 0.1: Cấu trúc trang tính, Chọn vùng & Quản lý File",
+          "isGraded": false,
+          "tags": ["Cell/Range/Table", "Chọn vùng nhanh", "Ctrl+N/S/F12", "Alt+Enter", "F2"],
+          "status": "ready"
+        },
+        {
+          "id": "c00_b02",
+          "order": 2,
+          "title": "Bài 0.2: Copy – Paste thông minh & Trình bày bảng đẹp",
+          "isGraded": false,
+          "tags": ["Paste Values (123)", "Format Painter", "Font & Màu sắc", "Xoay chữ", "Number"],
+          "status": "ready"
+        },
+        {
+          "id": "c00_b03",
+          "order": 3,
+          "title": "Bài 0.3: Thao tác Dòng/Cột, Đánh STT & Kéo công thức",
+          "isGraded": false,
+          "tags": ["Chèn/Xóa dòng cột", "AutoFit (###)", "Đánh STT", "Fill Handle", "Flash Fill"],
+          "status": "ready"
+        },
+        {
+          "id": "c00_b04",
+          "order": 4,
+          "title": "Bài 0.4: AutoSum, Lọc dữ liệu, Chèn ảnh & In ấn A4",
+          "isGraded": false,
+          "tags": ["AutoSum (Σ)", "Sort & Filter", "Ctrl+F/H", "Khóa ảnh", "Freeze Panes", "In A4"],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "topicId": "c01",
+      "group": "intermediate",
+      "order": 1,
+      "title": "Chủ đề 1: Xử lý chuỗi văn bản (Text)",
+      "lessons": [
+        {
+          "id": "c01_b01",
+          "order": 1,
+          "title": "Bài 1: Hàm bắt buộc (Core)",
+          "type": "core",
+          "isGraded": true,
+          "tags": ["LEFT", "RIGHT", "MID", "LEN", "FIND"],
+          "xp": 100,
+          "status": "ready"
+        },
+        {
+          "id": "c01_b02",
+          "order": 2,
+          "title": "Bài 2: Hàm nâng cao (Advanced)",
+          "type": "advanced",
+          "isGraded": true,
+          "tags": ["TRIM", "SUBSTITUTE", "VALUE", "UPPER", "PROPER", "LOWER"],
+          "xp": 120,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c01_b03",
+          "order": 3,
+          "title": "Bài 3: Ôn tập Chủ đề Text",
+          "type": "review",
+          "isGraded": true,
+          "tags": ["Tách họ tên", "Chuẩn hóa mã hàng"],
+          "xp": 150,
+          "status": "coming_soon"
+        }
+      ]
+    },
+    {
+      "topicId": "c02",
+      "group": "intermediate",
+      "order": 2,
+      "title": "Chủ đề 2: Ngày tháng & Thời gian (Date & Time)",
+      "lessons": [
+        {
+          "id": "c02_b01",
+          "order": 1,
+          "title": "Bài 1: Hàm bắt buộc (Core)",
+          "type": "core",
+          "isGraded": true,
+          "tags": ["DAY", "MONTH", "YEAR", "DATE", "TODAY", "EOMONTH"],
+          "xp": 100,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c02_b02",
+          "order": 2,
+          "title": "Bài 2: Hàm nâng cao & Kết hợp nhẹ Text",
+          "type": "advanced",
+          "isGraded": true,
+          "tags": ["DATEDIF", "EDATE", "Ôn nhẹ Text"],
+          "comboTopics": ["c01"],
+          "xp": 120,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c02_b03",
+          "order": 3,
+          "title": "Bài 3: Ôn tập Chủ đề Thời gian",
+          "type": "review",
+          "isGraded": true,
+          "tags": ["Tính tuổi", "Hạn hợp đồng", "Ngày công"],
+          "xp": 150,
+          "status": "coming_soon"
+        }
+      ]
+    },
+    {
+      "topicId": "c03",
+      "group": "intermediate",
+      "order": 3,
+      "title": "Chủ đề 3: Hàm điều kiện & Bẫy lỗi (Logic & IF)",
+      "lessons": [
+        {
+          "id": "c03_b01",
+          "order": 1,
+          "title": "Bài 1: Hàm bắt buộc (Core)",
+          "type": "core",
+          "isGraded": true,
+          "tags": ["IF", "AND", "OR", "IF lồng nhiều tầng"],
+          "xp": 100,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c03_b02",
+          "order": 2,
+          "title": "Bài 2: Hàm nâng cao & Kết hợp nhẹ Text/Thời gian",
+          "type": "advanced",
+          "isGraded": true,
+          "tags": ["IFERROR", "ISBLANK", "ISNUMBER", "Ôn nhẹ Text & Thời gian"],
+          "comboTopics": ["c01", "c02"],
+          "xp": 120,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c03_b03",
+          "order": 3,
+          "title": "Bài 3: Ôn tập Chủ đề Điều kiện",
+          "type": "review",
+          "isGraded": true,
+          "tags": ["Xếp loại KPI", "Tính hoa hồng", "Bẫy lỗi"],
+          "xp": 150,
+          "status": "coming_soon"
+        }
+      ]
+    },
+    {
+      "topicId": "c04",
+      "group": "intermediate",
+      "order": 4,
+      "title": "Chủ đề 4: Tìm kiếm & Tham chiếu (Lookup)",
+      "lessons": [
+        {
+          "id": "c04_b01",
+          "order": 1,
+          "title": "Bài 1: Hàm bắt buộc (Core)",
+          "type": "core",
+          "isGraded": true,
+          "tags": ["VLOOKUP", "HLOOKUP"],
+          "xp": 120,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c04_b02",
+          "order": 2,
+          "title": "Bài 2: Hàm nâng cao & Kết hợp cắt mã dò",
+          "type": "advanced",
+          "isGraded": true,
+          "tags": ["INDEX", "MATCH", "XLOOKUP", "Ôn nhẹ cắt mã"],
+          "comboTopics": ["c01", "c03"],
+          "xp": 150,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c04_b03",
+          "order": 3,
+          "title": "Bài 3: Ôn tập Chủ đề Tìm kiếm",
+          "type": "review",
+          "isGraded": true,
+          "tags": ["Bảng giá 2 chiều", "Tìm ngược", "Lập hóa đơn"],
+          "xp": 180,
+          "status": "coming_soon"
+        }
+      ]
+    },
+    {
+      "topicId": "m45",
+      "group": "intermediate",
+      "order": 4.5,
+      "title": "Mốc 4.5: Ôn tập giữa kỳ (Trạm kiểm soát)",
+      "isCheckpoint": true,
+      "passingScore": 80,
+      "lessons": [
+        {
+          "id": "m45_b01",
+          "order": 1,
+          "title": "Trạm kiểm soát: Trộn thực chiến Chủ đề 1 → 4",
+          "type": "milestone",
+          "isGraded": true,
+          "tags": ["Text", "Thời gian", "Điều kiện", "Tìm kiếm"],
+          "comboTopics": ["c01", "c02", "c03", "c04"],
+          "xp": 250,
+          "status": "coming_soon"
+        }
+      ]
+    },
+    {
+      "topicId": "c05",
+      "group": "intermediate",
+      "order": 5,
+      "title": "Chủ đề 5: Tính tổng & Đếm có điều kiện",
+      "lessons": [
+        {
+          "id": "c05_b01",
+          "order": 1,
+          "title": "Bài 1: Hàm bắt buộc (Core)",
+          "type": "core",
+          "isGraded": true,
+          "tags": ["SUMIF", "COUNTIF"],
+          "xp": 120,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c05_b02",
+          "order": 2,
+          "title": "Bài 2: Hàm nâng cao & Lọc điều kiện ngày tháng",
+          "type": "advanced",
+          "isGraded": true,
+          "tags": ["SUMIFS", "COUNTIFS", "AVERAGEIFS", "Điều kiện ngày"],
+          "comboTopics": ["c02"],
+          "xp": 150,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c05_b03",
+          "order": 3,
+          "title": "Bài 3: Ôn tập Chủ đề Tổng & Đếm",
+          "type": "review",
+          "isGraded": true,
+          "tags": ["Báo cáo doanh thu đa điều kiện"],
+          "xp": 180,
+          "status": "coming_soon"
+        }
+      ]
+    },
+    {
+      "topicId": "c06",
+      "group": "intermediate",
+      "order": 6,
+      "title": "Chủ đề 6: Hàm mảng động & Xử lý nâng cao",
+      "lessons": [
+        {
+          "id": "c06_b01",
+          "order": 1,
+          "title": "Bài 1: Hàm bắt buộc (Mảng động Core)",
+          "type": "core",
+          "isGraded": true,
+          "tags": ["TEXTJOIN", "FILTER", "UNIQUE", "SORT"],
+          "xp": 150,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c06_b02",
+          "order": 2,
+          "title": "Bài 2: Xoay bảng & Kết hợp mảng động thực chiến",
+          "type": "advanced",
+          "isGraded": true,
+          "tags": ["TRANSPOSE", "Kết hợp C01-C05"],
+          "comboTopics": ["c01", "c04", "c05"],
+          "xp": 180,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c06_b03",
+          "order": 3,
+          "title": "Bài 3: Ôn tập Chủ đề Mảng động",
+          "type": "review",
+          "isGraded": true,
+          "tags": ["Trích xuất danh sách", "Báo cáo tự động"],
+          "xp": 200,
+          "status": "coming_soon"
+        }
+      ]
+    },
+    {
+      "topicId": "m65",
+      "group": "intermediate",
+      "order": 6.5,
+      "title": "Mốc 6.5: Tổng duyệt toàn khóa",
+      "isCheckpoint": true,
+      "passingScore": 80,
+      "lessons": [
+        {
+          "id": "m65_b01",
+          "order": 1,
+          "title": "Tổng duyệt: Trộn ngẫu nhiên Chủ đề 1 → 6",
+          "type": "milestone",
+          "isGraded": true,
+          "tags": ["Tổng hợp toàn bộ hàm C01-C06"],
+          "comboTopics": ["c01", "c02", "c03", "c04", "c05", "c06"],
+          "xp": 300,
+          "status": "coming_soon"
+        }
+      ]
+    },
+    {
+      "topicId": "c07",
+      "group": "intermediate",
+      "order": 7,
+      "title": "Chủ đề 7: Kiểm tra đánh giá thực chiến (Tốt nghiệp)",
+      "lessons": [
+        {
+          "id": "c07_b01",
+          "order": 1,
+          "title": "Đề 1: Nghiệp vụ Kho (Nhập - Xuất - Tồn)",
+          "type": "exam",
+          "isGraded": true,
+          "tags": ["Kho vận", "Trộn C01-C06"],
+          "comboTopics": ["c01", "c02", "c03", "c04", "c05", "c06"],
+          "passingScore": 85,
+          "xp": 400,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c07_b02",
+          "order": 2,
+          "title": "Đề 2: Nghiệp vụ Nhân sự & Chấm công",
+          "type": "exam",
+          "isGraded": true,
+          "tags": ["Nhân sự", "Trộn C01-C06"],
+          "comboTopics": ["c01", "c02", "c03", "c04", "c05", "c06"],
+          "passingScore": 85,
+          "xp": 400,
+          "status": "coming_soon"
+        },
+        {
+          "id": "c07_b03",
+          "order": 3,
+          "title": "Đề 3: Nghiệp vụ Kinh doanh & Kế toán",
+          "type": "exam",
+          "isGraded": true,
+          "tags": ["Kế toán", "Trộn C01-C06"],
+          "comboTopics": ["c01", "c02", "c03", "c04", "c05", "c06"],
+          "passingScore": 85,
+          "xp": 400,
+          "status": "coming_soon"
+        }
+      ]
+    },
+    {
+      "topicId": "ext_tips",
+      "group": "custom",
+      "order": 8,
+      "title": "Kho mở rộng: Mẹo nâng cao & Xử lý lỗi",
+      "allowUserImport": true,
+      "lessons": [
+        {
+          "id": "ext_b01",
+          "order": 1,
+          "title": "Khóa địa chỉ tuyệt đối ($) với phím F4",
+          "type": "bonus",
+          "isGraded": false,
+          "tags": ["Địa chỉ tuyệt đối", "Phím F4"],
+          "status": "coming_soon"
+        },
+        {
+          "id": "ext_b02",
+          "order": 2,
+          "title": "Tạo danh sách chọn sẵn (Data Validation)",
+          "type": "bonus",
+          "isGraded": false,
+          "tags": ["Data Validation", "Dropdown"],
+          "status": "coming_soon"
+        },
+        {
+          "id": "ext_b03",
+          "order": 3,
+          "title": "Đọc hiểu & Sửa nhanh các mã lỗi Excel (#VALUE!, #REF!, #NAME?)",
+          "type": "bonus",
+          "isGraded": false,
+          "tags": ["Bẫy lỗi", "#VALUE!", "#REF!", "#DIV/0!"],
+          "status": "coming_soon"
+        }
+      ]
+    }
+  ]
+}
