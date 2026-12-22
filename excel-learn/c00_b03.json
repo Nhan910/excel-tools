@@ -38,8 +38,7 @@
         "Cách 2 (Kéo thủ công): Giữ và kéo vạch phân cách để điều chỉnh kích thước theo ý muốn.",
         "Ẩn (Hide) / Hiện (Unhide): Click chuột phải vào tiêu đề dòng/cột chọn Hide để giấu, hoặc bôi đen 2 dòng/cột lân cận chọn Unhide để hiển thị lại."
       ],
-      "note": "Lỗi ### xuất hiện khi cột quá hẹp so với số hoặc ngày tháng, chỉ cần AutoFit để khắc phục.",
-      "hint": "Thực hành nháy đúp vạch phân cách cột B để sửa lỗi ### và thử ẩn/hiện cột D trên bảng tính."
+      "note": "Lỗi ### xuất hiện khi cột quá hẹp so với số hoặc ngày tháng, chỉ cần AutoFit để khắc phục."
     },
     {
       "title": "Đánh số thứ tự, Flash Fill và Xóa dữ liệu",
@@ -62,8 +61,7 @@
         "Sử dụng Flash Fill (Ctrl + E) để tự động tách hoặc gộp chuỗi dữ liệu thông minh dựa trên mẫu thủ công.",
         "Phân biệt cách xóa dữ liệu: Phím Delete (xóa nội dung vùng chọn), phím Backspace (sửa ký tự trong ô) và công cụ Clear trên tab Home."
       ],
-      "note": "Nháy đúp chuột vào góc dưới bên phải ô (dấu cộng) để tự động điền STT xuống hết dữ liệu cột bên cạnh.",
-      "hint": "Gõ mẫu kết quả cho dòng đầu tiên, nhấn Ctrl + E để Excel tự động nhận diện và hoàn thành phần còn lại."
+      "note": "Nháy đúp chuột vào góc dưới bên phải ô (dấu cộng) để tự động điền STT xuống hết dữ liệu cột bên cạnh."
     }
   ]
 }
