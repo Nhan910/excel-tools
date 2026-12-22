@@ -895,7 +895,7 @@
       "title": "Hàm LEFT (lấy từ bên trái vào)",
       "images": [
         {
-          "src": "c01_b01_03.png",
+          "src": "c01_b01_03.webp",
           "caption": "Minh họa cách sử dụng hàm LEFT để tách mã tỉnh từ mã đơn hàng trong Excel"
         }
       ],
@@ -935,7 +935,7 @@
       "title": "Hàm Right (lấy từ bên phải vào)",
       "images": [
         {
-          "src": "c01_b01_04.png",
+          "src": "c01_b01_04.webp",
           "caption": "Minh họa cách dùng hàm RIGHT để tách 4 ký tự năm sản xuất từ mã sản phẩm."
         }
       ],
@@ -972,7 +972,7 @@
       "title": "Hàm MID (Tách ký tự ở giữa chuỗi)",
       "images": [
         {
-          "src": "c01_b01_05.png",
+          "src": "c01_b01_05.webp",
           "caption": "Minh họa cách dùng hàm MID để tách kích cỡ (Size) từ giữa mã sản phẩm"
         }
       ],
@@ -1010,7 +1010,7 @@
       "title": "Hàm LEN (đếm số lượng ký tự)",
       "images": [
         {
-          "src": "c01_b01_06.png",
+          "src": "c01_b01_06.webp",
           "caption": "Minh họa cách sử dụng hàm LEN để đếm số ký tự của mã nhân viên bao gồm cả dấu gạch ngang và khoảng trắng"
         }
       ],
@@ -1049,7 +1049,7 @@
       "title": "Hàm FIND (tìm vị trí ký tự có phân biệt hoa thường)",
       "images": [
         {
-          "src": "c01_b01_07.png",
+          "src": "c01_b01_07.webp",
           "caption": "Giao diện Excel minh họa cách sử dụng hàm FIND để tìm vị trí khoảng trắng và chữ cái trong chuỗi"
         }
       ],
@@ -1084,7 +1084,7 @@
       "title": "Hàm SEARCH – Tìm vị trí ký tự (Không phân biệt hoa thường)",
       "images": [
         {
-          "src": "c01_b01_08.png",
+          "src": "c01_b01_08.webp",
           "caption": "Giao diện Excel minh họa hàm SEARCH tìm vị trí ký tự không phân biệt hoa thường trong mã đơn hàng."
         }
       ],
@@ -1124,7 +1124,7 @@
       "title": "Hàm TRIM (xoá khoảng trắng)",
       "images": [
         {
-          "src": "c01_b01_09.png",
+          "src": "c01_b01_09.webp",
           "caption": "Minh họa cách sử dụng hàm TRIM để làm sạch khoảng trắng thừa trong bảng dữ liệu họ tên"
         }
       ],
@@ -1164,7 +1164,7 @@
       "title": "Hàm UPPER (viết hoa toàn bộ)",
       "images": [
         {
-          "src": "c01_b01_10.png",
+          "src": "c01_b01_10.webp",
           "caption": "Minh họa cách sử dụng hàm UPPER để chuyển đổi chuỗi văn bản thường thành chữ in hoa."
         }
       ],
@@ -1204,7 +1204,7 @@
       "title": "Hàm lower (viết thường toàn bộ)",
       "images": [
         {
-          "src": "c01_b01_11.png",
+          "src": "c01_b01_11.webp",
           "caption": "Minh họa bảng dữ liệu sử dụng hàm LOWER để chuyển đổi chữ in hoa thành chữ in thường ở cột kết quả."
         }
       ],
@@ -1244,7 +1244,7 @@
       "title": "Hàm PROPER (Viết hoa chữ cái đầu mỗi từ)",
       "images": [
         {
-          "src": "c01_b01_12.png",
+          "src": "c01_b01_12.webp",
           "caption": "Minh họa cách sử dụng hàm PROPER để chuẩn hóa danh sách họ tên."
         }
       ],
@@ -1284,11 +1284,11 @@
       "title": "Hàm nối văn bản (&/Concat/Concatenate)",
       "images": [
         {
-          "src": "c01_b01_13.png",
+          "src": "c01_b01_13.webp",
           "caption": "Minh họa cách sử dụng hàm CONCAT để nối mã sản phẩm và năm với ký tự phân cách"
         },
         {
-          "src": "c01_b01_14.png",
+          "src": "c01_b01_14.webp",
           "caption": "Minh họa cách sử dụng toán tử & để ghép cột Họ và Tên kèm dấu cách"
         }
       ],
@@ -1328,7 +1328,7 @@
       "title": "Hàm SUBSTITUTE (tìm và thay thế theo văn bản)",
       "images": [
         {
-          "src": "c01_b01_15.png",
+          "src": "c01_b01_15.webp",
           "caption": "Minh họa cách dùng hàm SUBSTITUTE với 3 tham số (thay thế tất cả dấu chấm thành dấu gạch ngang) và 4 tham số (chỉ thay thế dấu chấm thứ 2)."
         }
       ],
@@ -1364,7 +1364,7 @@
       "title": "Hàm Replace (tìm và thay thế theo vị trí)",
       "images": [
         {
-          "src": "c01_b01_16.png",
+          "src": "c01_b01_16.webp",
           "caption": "Minh họa cách dùng hàm REPLACE để ẩn 4 số giữa của số điện thoại thành dấu hoa thị"
         }
       ],
