@@ -7,23 +7,23 @@
       "title": "Tính toán & Sắp xếp",
       "images": [
         {
-          "src": "c00_b04_01.png",
+          "src": "c00_b04_01.webp",
           "caption": "tính tổng tự động bằng AutoSum và phím tắt Alt + ="
         },
         {
-          "src": "c00_b04_02.png",
+          "src": "c00_b04_02.webp",
           "caption": "tạo và sử dụng bộ lọc dữ liệu với Filter (Ctrl + Shift + L)"
         },
         {
-          "src": "c00_b04_03.png",
+          "src": "c00_b04_03.webp",
           "caption": "sắp xếp dữ liệu tăng dần và giảm dần bằng Sort"
         },
         {
-          "src": "c00_b04_04.png",
+          "src": "c00_b04_04.webp",
           "caption": "tìm kiếm nhanh từ khóa trong Excel bằng phím tắt Ctrl + F"
         },
         {
-          "src": "c00_b04_05.png",
+          "src": "c00_b04_05.webp",
           "caption": "tìm kiếm và thay thế bằng phím tắc Ctrl + H"
         }
       ],
@@ -33,11 +33,11 @@
       "title": "Chèn & xử lý ảnh trong Excel",
       "images": [
         {
-          "src": "c00_b04_06.png",
+          "src": "c00_b04_06.webp",
           "caption": "Hướng dẫn các cách chèn hình ảnh vào bảng tính Excel"
         },
         {
-          "src": "c00_b04_07.png",
+          "src": "c00_b04_07.webp",
           "caption": "Thao tác cắt xén (Crop) loại bỏ phần thừa của hình ảnh"
         }
       ],
@@ -47,23 +47,23 @@
       "title": "Cố định dòng tiêu đề và cài đặt in ấn A4",
       "images": [
         {
-          "src": "c00_b04_08.png",
+          "src": "c00_b04_08.webp",
           "caption": "Thao tác chọn Freeze Top Row trong tab View để cố định dòng tiêu đề"
         },
         {
-          "src": "c00_b04_09.png",
+          "src": "c00_b04_09.webp",
           "caption": "Sử dụng Page Break Preview để kéo chỉnh đường kẻ xanh gom dữ liệu vào 1 trang"
         },
         {
-          "src": "c00_b04_10.png",
+          "src": "c00_b04_10.webp",
           "caption": "Nhấn tổ hợp phím Ctrl + P để mở màn hình xem trước khi in"
         },
         {
-          "src": "c00_b04_11.png",
+          "src": "c00_b04_11.webp",
           "caption": "Cài đặt khổ giấy A4, hướng ngang và Fit Sheet on One Page"
         },
         {
-          "src": "c00_b04_12.png",
+          "src": "c00_b04_12.webp",
           "caption": "tổng quan các thiết lập in ấn hoàn chỉnh"
         }
       ],
