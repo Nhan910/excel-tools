@@ -7,15 +7,15 @@
       "title": "Cấu trúc bảng tính Excel",
       "images": [
         {
-          "src": "c00_b01_17.png",
+          "src": "c00_b01_17.webp",
           "caption": "Cột (Column): Ký hiệu bằng chữ cái (A, B, C...) theo chiều dọc, thể hiện tập hợp các ô dọc. Dòng (Row): Ký hiệu bằng số (1, 2, 3...) theo chiều ngang, thể hiện tập hợp các ô ngang. Ô (Cell): Giao điểm giữa một Cột và một Dòng, được định danh bằng [Tên cột][Tên dòng] (ví dụ: C4)."
         },
         {
-          "src": "c00_b01_18.png",
+          "src": "c00_b01_18.webp",
           "caption": "Dãy ô (Range): Tập hợp các ô liên tiếp nằm trên cùng một cột hoặc cùng một dòng (ví dụ: F4:F12 hoặc B3:G3). Bảng (Table): Gồm nhiều cột và nhiều dòng dữ liệu, có dòng tiêu đề và được tổ chức quy củ để phân tích dữ liệu."
         },
         {
-          "src": "c00_b01_19.png",
+          "src": "c00_b01_19.webp",
           "caption": "Trang tính & File: Workbook là tập hợp các trang tính (Sheet) làm việc riêng lẻ, có thể thêm trang mới bằng dấu cộng (+)."
         }
       ],
@@ -25,19 +25,19 @@
       "title": "Các loại hình con trỏ chuột trong Excel",
       "images": [
         {
-          "src": "c00_b01_02.png",
+          "src": "c00_b01_02.webp",
           "caption": "Chuột chọn ô và vùng với biểu tượng dấu cộng trắng to"
         },
         {
-          "src": "c00_b01_03.png",
+          "src": "c00_b01_03.webp",
           "caption": "Chuột kéo công thức với biểu tượng dấu cộng đen mảnh tại Fill Handle"
         },
         {
-          "src": "c00_b01_04.png",
+          "src": "c00_b01_04.webp",
           "caption": "Chuột kéo giãn cột hoặc dòng với biểu tượng mũi tên hai chiều"
         },
         {
-          "src": "c00_b01_05.png",
+          "src": "c00_b01_05.webp",
           "caption": "Chuột di chuyển ô với biểu tượng mũi tên bốn chiều ở đường viền"
         }
       ],
@@ -47,23 +47,23 @@
       "title": "Cách chọn dữ liệu",
       "images": [
         {
-          "src": "c00_b01_06.png",
+          "src": "c00_b01_06.webp",
           "caption": "Kéo chuột: Nhấn giữ chuột trái tại ô đầu tiên và kéo chéo đến ô cuối cùng."
         },
         {
-          "src": "c00_b01_07.png",
+          "src": "c00_b01_07.webp",
           "caption": "Ctrl + A: Chọn toàn bộ bảng hoặc toàn bộ trang tính."
         },
         {
-          "src": "c00_b01_08.png",
+          "src": "c00_b01_08.webp",
           "caption": "Ctrl + Space / Shift + Space: Chọn trọn một cột hoặc toàn bộ dòng."
         },
         {
-          "src": "c00_b01_09.png",
+          "src": "c00_b01_09.webp",
           "caption": "Ctrl + Mũi tên: Di chuyển nhanh đến mép biên của vùng dữ liệu."
         },
         {
-          "src": "c00_b01_10.png",
+          "src": "c00_b01_10.webp",
           "caption": "Shift + Click: Click ô đầu tiên, nhấn giữ phím Shift rồi click vào ô cuối cùng để chọn vùng liền kề."
         }
       ],
@@ -73,27 +73,27 @@
       "title": "Hướng dẫn lưu file",
       "images": [
         {
-          "src": "c00_b01_11.png",
+          "src": "c00_b01_11.webp",
           "caption": "Thao tác: tạo file Excel mới bằng tổ hợp phím Ctrl + N"
         },
         {
-          "src": "c00_b01_12.png",
+          "src": "c00_b01_12.webp",
           "caption": "Thao tác: Nhấn Ctrl + S để lưu nhanh file hiện tại; Nhấn F12 để mở hộp thoại Save As lưu thành file mới.Mẹo: Thường xuyên nhấn Ctrl + S trong quá trình làm việc để tránh mất dữ liệu."
         },
         {
-          "src": "c00_b01_13.png",
+          "src": "c00_b01_13.webp",
           "caption": "Menu quản lý sheet: Thêm, đổi tên, tô màu, nhân bản và xóa sheet"
         },
         {
-          "src": "c00_b01_14.png",
+          "src": "c00_b01_14.webp",
           "caption": "Bảng phân biệt dữ liệu chữ tự động căn trái và số tự động căn phải"
         },
         {
-          "src": "c00_b01_15.png",
+          "src": "c00_b01_15.webp",
           "caption": "Thao tác : Alt+ Enter ngắt dòng trong ô"
         },
         {
-          "src": "c00_b01_16.png",
+          "src": "c00_b01_16.webp",
           "caption": "Thao tác : lui về trước 1 thao tác. Tiến tới trước 1 thào tác đã lui"
         }
       ],
