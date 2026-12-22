@@ -1,0 +1,69 @@
+{
+  "id": "c00_b03",
+  "group": "beginner",
+  "title": "Bài 0.3: Thao tác Dòng/Cột, Đánh STT & Kéo công thức",
+  "slides": [
+    {
+      "title": "Thao tác chèn và xóa dòng/cột",
+      "images": [
+        {
+          "src": "c00_b03_01.png",
+          "caption": "Minh họa thao tác chèn dòng mới bằng phím tắt Ctrl + Shift + + hoặc menu Insert trên thanh Ribbon."
+        },
+        {
+          "src": "c00_b03_02.png",
+          "caption": "Minh họa thao tác xóa dòng thừa bằng phím tắt Ctrl + - hoặc menu Delete trên thanh Ribbon."
+        }
+      ],
+      "content": [
+        "Chèn dòng/cột mới nhanh chóng bằng phím tắt hoặc menu Home.",
+        "Xóa dòng/cột thừa và dịch chuyển dữ liệu tự động."
+      ],
+      "note": "Phím tắt Ctrl + Shift + + dùng để chèn và Ctrl + - dùng để xóa toàn bộ cấu trúc dòng/cột."
+    },
+    {
+      "title": "Kéo giản cột/dòng & Ẩn hiện nội dung",
+      "images": [
+        {
+          "src": "c00_b03_03.png",
+          "caption": "Hướng dẫn cách kéo giãn và sử dụng AutoFit để sửa lỗi hiển thị ### trong Excel"
+        },
+        {
+          "src": "c00_b03_04.png",
+          "caption": "Thao tác ẩn (Hide) và hiện (Unhide) dòng/cột qua menu chuột phải"
+        }
+      ],
+      "content": [
+        "Cách 1 (AutoFit): Nháy đúp chuột vào vạch phân cách giữa hai tiêu đề cột/dòng để tự động co giãn vừa khít dữ liệu.",
+        "Cách 2 (Kéo thủ công): Giữ và kéo vạch phân cách để điều chỉnh kích thước theo ý muốn.",
+        "Ẩn (Hide) / Hiện (Unhide): Click chuột phải vào tiêu đề dòng/cột chọn Hide để giấu, hoặc bôi đen 2 dòng/cột lân cận chọn Unhide để hiển thị lại."
+      ],
+      "note": "Lỗi ### xuất hiện khi cột quá hẹp so với số hoặc ngày tháng, chỉ cần AutoFit để khắc phục.",
+      "hint": "Thực hành nháy đúp vạch phân cách cột B để sửa lỗi ### và thử ẩn/hiện cột D trên bảng tính."
+    },
+    {
+      "title": "Đánh số thứ tự, Flash Fill và Xóa dữ liệu",
+      "images": [
+        {
+          "src": "c00_b03_05.png",
+          "caption": "Hướng dẫn cách đánh số thứ tự tự động bằng AutoFill và kéo chuột"
+        },
+        {
+          "src": "c00_b03_06.png",
+          "caption": "Sử dụng tính năng Flash Fill với tổ hợp phím Ctrl + E để tách họ tên"
+        },
+        {
+          "src": "c00_b03_07.png",
+          "caption": "Phân biệt công dụng của phím Delete, Backspace và công cụ Clear All"
+        }
+      ],
+      "content": [
+        "Đánh số thứ tự tự động nhanh chóng bằng tính năng AutoFill (kéo góc dưới bên phải ô hoặc nháy đúp chuột).",
+        "Sử dụng Flash Fill (Ctrl + E) để tự động tách hoặc gộp chuỗi dữ liệu thông minh dựa trên mẫu thủ công.",
+        "Phân biệt cách xóa dữ liệu: Phím Delete (xóa nội dung vùng chọn), phím Backspace (sửa ký tự trong ô) và công cụ Clear trên tab Home."
+      ],
+      "note": "Nháy đúp chuột vào góc dưới bên phải ô (dấu cộng) để tự động điền STT xuống hết dữ liệu cột bên cạnh.",
+      "hint": "Gõ mẫu kết quả cho dòng đầu tiên, nhấn Ctrl + E để Excel tự động nhận diện và hoàn thành phần còn lại."
+    }
+  ]
+}
