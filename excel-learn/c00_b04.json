@@ -8,28 +8,26 @@
       "images": [
         {
           "src": "c00_b04_01.png",
-          "caption": "Minh họa tính tổng tự động bằng AutoSum và phím tắt Alt + ="
+          "caption": "tính tổng tự động bằng AutoSum và phím tắt Alt + ="
         },
         {
           "src": "c00_b04_02.png",
-          "caption": "Minh họa tạo và sử dụng bộ lọc dữ liệu với Filter (Ctrl + Shift + L)"
+          "caption": "tạo và sử dụng bộ lọc dữ liệu với Filter (Ctrl + Shift + L)"
         },
         {
           "src": "c00_b04_03.png",
-          "caption": "Minh họa sắp xếp dữ liệu tăng dần và giảm dần bằng Sort"
+          "caption": "sắp xếp dữ liệu tăng dần và giảm dần bằng Sort"
         },
         {
           "src": "c00_b04_04.png",
-          "caption": "Minh họa tìm kiếm nhanh từ khóa trong Excel bằng phím tắt Ctrl + F"
+          "caption": "tìm kiếm nhanh từ khóa trong Excel bằng phím tắt Ctrl + F"
         },
         {
           "src": "c00_b04_05.png",
-          "caption": "Ảnh minh họa bổ sung cho tính năng và thao tác dữ liệu"
+          "caption": "tìm kiếm và thay thế bằng phím tắc Ctrl + H"
         }
       ],
-      "content": "Sử dụng AutoSum (Σ) hoặc phím tắt Alt + = để tính tổng nhanh chóng vùng dữ liệu liên tục. Sắp xếp dữ liệu (Sort) giúp tổ chức bảng tính theo thứ tự tăng dần (A-Z) hoặc giảm dần (Z-A). Sử dụng bộ lọc (Filter với Ctrl + Shift + L) để thu gọn và tìm kiếm dữ liệu theo điều kiện cụ thể. Tìm kiếm nhanh thông tin trong bảng tính bằng phím tắt Ctrl + F.",
-      "note": "AutoSum tự động nhận diện vùng số liền kề; tính năng Sort luôn giữ nguyên liên kết giữa các cột trong cùng một dòng dữ liệu.",
-      "hint": "Chọn ô kết quả cần tính tổng, nhấn Alt + = rồi Enter. Chọn cột dữ liệu và vào Sort & Filter trên thẻ Home để sắp xếp hoặc lọc."
+      "note": "AutoSum tự động nhận diện vùng số liền kề; tính năng Sort luôn giữ nguyên liên kết giữa các cột trong cùng một dòng dữ liệu."
     },
     {
       "title": "Chèn & xử lý ảnh trong Excel",
@@ -43,13 +41,7 @@
           "caption": "Thao tác cắt xén (Crop) loại bỏ phần thừa của hình ảnh"
         }
       ],
-      "content": [
-        "Cách chèn ảnh: Vào tab Insert -> Pictures -> Chọn This Device hoặc kéo thả trực tiếp file ảnh vào ô tính.",
-        "Tùy chọn hiển thị: Chọn Place in Cell để ảnh nằm gọn trong ô, hoặc Place over Cells để ảnh nổi tự do.",
-        "Cách cắt ảnh (Crop): Click chọn ảnh -> tab Picture Format -> Chọn Crop -> Kéo các góc màu đen để cắt bỏ phần thừa."
-      ],
-      "note": "Sử dụng Crop to Shape dưới nút Crop để cắt ảnh thành các hình đặc biệt (tròn, bo góc, ngôi sao...).",
-      "hint": "Thực hành chèn một ảnh sản phẩm vào bảng tính và căn chỉnh kích thước cho phù hợp với ô."
+      "note": "Sử dụng Crop to Shape dưới nút Crop để cắt ảnh thành các hình đặc biệt (tròn, bo góc, ngôi sao...)."
     },
     {
       "title": "Cố định dòng tiêu đề và cài đặt in ấn A4",
@@ -72,14 +64,8 @@
         },
         {
           "src": "c00_b04_12.png",
-          "caption": "Minh họa tổng quan các thiết lập in ấn hoàn chỉnh"
+          "caption": "tổng quan các thiết lập in ấn hoàn chỉnh"
         }
-      ],
-      "content": [
-        "Cố định dòng tiêu đề (Freeze Panes): Giữ cố định hàng đầu tiên hoặc vùng tiêu đề khi cuộn xem bảng dữ liệu dài.",
-        "Xem trước trang in (Page Break Preview): Kiểm tra và điều chỉnh đường ngắt trang xanh để tránh bị cắt rớt cột ra trang khác.",
-        "Mở màn hình in nhanh: Sử dụng tổ hợp phím Ctrl + P để xem trước bố cục trang giấy trước khi in.",
-        "Cài đặt in vừa khít 1 trang: Chọn khổ giấy A4, hướng giấy ngang (Landscape) và thiết lập Fit Sheet on One Page."
       ],
       "note": "Luôn kiểm tra kỹ bố cục trang in bằng tính năng Print Preview trước khi gửi lệnh in để tránh lãng phí giấy."
     }
