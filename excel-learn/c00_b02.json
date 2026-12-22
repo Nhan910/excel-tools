@@ -7,23 +7,23 @@
       "title": "Các dạng copy và paste trong excel",
       "images": [
         {
-          "src": "c00_b02_01.png",
+          "src": "c00_b02_01.webp",
           "caption": "thao tác Cut & Paste để di chuyển dữ liệu từ B2:C3 sang E2:F3"
         },
         {
-          "src": "c00_b02_02.png",
+          "src": "c00_b02_02.webp",
           "caption": "thao tác Copy & Paste để nhân bản dữ liệu sang vị trí mới"
         },
         {
-          "src": "c00_b02_03.png",
+          "src": "c00_b02_03.webp",
           "caption": "dán giá trị bằng Paste Values (123) để chuyển công thức thành số cứng"
         },
         {
-          "src": "c00_b02_04.png",
+          "src": "c00_b02_04.webp",
           "caption": "hoán đổi bảng dữ liệu dọc thành ngang hay ngược lại bằng Transpose"
         },
         {
-          "src": "c00_b02_05.png",
+          "src": "c00_b02_05.webp",
           "caption": "sử dụng Format Painter để sao chép định dạng"
         }
       ],
@@ -33,43 +33,43 @@
       "title": "Font chữ và căn chỉnh",
       "images": [
         {
-          "src": "c00_b02_06.png",
+          "src": "c00_b02_06.webp",
           "caption": "Chọn Phông chữ và Cỡ chữ trên thanh công cụ"
         },
         {
-          "src": "c00_b02_07.png",
+          "src": "c00_b02_07.webp",
           "caption": "Tăng giảm nhanh cỡ chữ bằng nút A tăng và A giảm"
         },
         {
-          "src": "c00_b02_08.png",
+          "src": "c00_b02_08.webp",
           "caption": "Sử dụng định dạng in đậm, in nghiêng và gạch chân"
         },
         {
-          "src": "c00_b02_09.png",
+          "src": "c00_b02_09.webp",
           "caption": "Kẻ khung bảng dữ liệu với tính năng Borders"
         },
         {
-          "src": "c00_b02_10.png",
+          "src": "c00_b02_10.webp",
           "caption": "Định dạng màu chữ và màu nền cho ô"
         },
         {
-          "src": "c00_b02_11.png",
+          "src": "c00_b02_11.webp",
           "caption": "Căn lề trái, lề phải và căn giữa văn bản"
         },
         {
-          "src": "c00_b02_12.png",
+          "src": "c00_b02_12.webp",
           "caption": "Căn chỉnh vị trí trên, giữa và dưới theo chiều dọc"
         },
         {
-          "src": "c00_b02_13.png",
+          "src": "c00_b02_13.webp",
           "caption": "Tính năng Wrap Text để xuống dòng văn bản trong ô"
         },
         {
-          "src": "c00_b02_14.png",
+          "src": "c00_b02_14.webp",
           "caption": "Tính năng Merge & Center để gộp ô và căn giữa"
         },
         {
-          "src": "c00_b02_15.png",
+          "src": "c00_b02_15.webp",
           "caption": "Xoay hướng chữ trong ô với Orientation"
         }
       ],
@@ -79,27 +79,27 @@
       "title": "Định dạng số và ngày tháng cơ bản trong Excel",
       "images": [
         {
-          "src": "c00_b02_16.png",
+          "src": "c00_b02_16.webp",
           "caption": "thao tác dùng nút Comma Style để phân tách hàng nghìn cho số lớn"
         },
         {
-          "src": "c00_b02_17.png",
+          "src": "c00_b02_17.webp",
           "caption": "thao tác tăng giảm số chữ số thập phân"
         },
         {
-          "src": "c00_b02_18.png",
+          "src": "c00_b02_18.webp",
           "caption": "định dạng tỷ lệ phần trăm với Percent Style"
         },
         {
-          "src": "c00_b02_19.png",
+          "src": "c00_b02_19.webp",
           "caption": "chuyển đổi số sê-ri thành định dạng ngày tháng chuẩn Short Date"
         },
         {
-          "src": "c00_b02_20.png",
+          "src": "c00_b02_20.webp",
           "caption": "Định dạng có điều kiện lớn hơn >50,000,000"
         },
         {
-          "src": "c00_b02_21.png",
+          "src": "c00_b02_21.webp",
           "caption": "Định dạng có điều kiện trùng nhau"
         }
       ],
