@@ -1,0 +1,93 @@
+{
+  "id": "c00_b02",
+  "group": "beginner",
+  "title": "Bài 0.2: Copy – Paste & Trình bày",
+  "slides": [
+    {
+      "title": "Các dạng copy và paste trong excel",
+      "images": [
+        {
+          "src": "c00_b02_01.png",
+          "caption": "Minh họa thao tác Cut & Paste để di chuyển dữ liệu từ B2:C3 sang E2:F3"
+        },
+        {
+          "src": "c00_b02_02.png",
+          "caption": "Minh họa thao tác Copy & Paste để nhân bản dữ liệu sang vị trí mới"
+        },
+        {
+          "src": "c00_b02_03.png",
+          "caption": "Minh họa dán giá trị bằng Paste Values (123) để chuyển công thức thành số cứng"
+        },
+        {
+          "src": "c00_b02_04.png",
+          "caption": "Minh họa hoán đổi bảng dữ liệu dọc thành ngang bằng Transpose"
+        },
+        {
+          "src": "c00_b02_05.png",
+          "caption": "Minh họa sử dụng Format Painter để sao chép định dạng"
+        }
+      ],
+      "content": "1. Cut & Paste (Ctrl + X -> Ctrl + V): Di chuyển dữ liệu sang vị trí mới, ô cũ sẽ bị xóa trống. 2. Copy & Paste (Ctrl + C -> Ctrl + V): Sao chép dữ liệu, giữ nguyên nội dung ở vùng nguồn. 3. Paste Values (123): Chỉ dán giá trị thuần túy, loại bỏ công thức để cố định kết quả. 4. Paste Transpose: Hoán đổi nhanh cấu trúc bảng từ dạng dọc thành dạng ngang và ngược lại.",
+      "note": "Sử dụng Paste Values (123) giúp tránh lỗi #REF! khi xóa hoặc thay đổi dữ liệu của bảng nguồn."
+    },
+    {
+      "title": "Font chữ và căn chỉnh",
+      "images": [
+        {
+          "src": "c00_b02_06.png",
+          "caption": "Chọn Phông chữ và Cỡ chữ trên thanh công cụ"
+        },
+        {
+          "src": "c00_b02_07.png",
+          "caption": "Tăng giảm nhanh cỡ chữ bằng nút A tăng và A giảm"
+        },
+        {
+          "src": "c00_b02_08.png",
+          "caption": "Sử dụng định dạng in đậm, in nghiêng và gạch chân"
+        },
+        {
+          "src": "c00_b02_09.png",
+          "caption": "Kẻ khung bảng dữ liệu với tính năng Borders"
+        },
+        {
+          "src": "c00_b02_10.png",
+          "caption": "Định dạng màu chữ và màu nền cho ô"
+        },
+        {
+          "src": "c00_b02_11.png",
+          "caption": "Căn lề trái, lề phải và căn giữa văn bản"
+        },
+        {
+          "src": "c00_b02_12.png",
+          "caption": "Căn chỉnh vị trí trên, giữa và dưới theo chiều dọc"
+        },
+        {
+          "src": "c00_b02_13.png",
+          "caption": "Tính năng Wrap Text để xuống dòng văn bản trong ô"
+        },
+        {
+          "src": "c00_b02_14.png",
+          "caption": "Tính năng Merge & Center để gộp ô và căn giữa"
+        },
+        {
+          "src": "c00_b02_15.png",
+          "caption": "Xoay hướng chữ trong ô với Orientation"
+        }
+      ],
+      "content": "Thay đổi phông chữ và cỡ chữ từ nhóm lệnh Font trên tab Home. Sử dụng các phím tắt định dạng nhanh: Ctrl + B (In đậm), Ctrl + I (In nghiêng), Ctrl + U (Gạch chân). Kẻ khung bảng dữ liệu chuyên nghiệp bằng tính năng Borders trên tab Home.",
+      "note": "Nên sử dụng các phông chữ chuẩn văn phòng như Calibri, Arial hoặc Times New Roman với cỡ 11 - 13 để dễ đọc.",
+      "hint": "Bôi đen vùng dữ liệu cần định dạng rồi chọn các công cụ tương ứng trên thanh công cụ Home."
+    },
+    {
+      "title": "Định dạng sô, định dạng có điều kiện cơ bản",
+      "images": [
+        "c00_b02_16.png",
+        "c00_b02_17.png",
+        "c00_b02_18.png",
+        "c00_b02_19.png",
+        "c00_b02_20.png",
+        "c00_b02_21.png"
+      ]
+    }
+  ]
+}
