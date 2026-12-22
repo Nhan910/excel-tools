@@ -1,0 +1,1400 @@
+{
+  "id": "c01_b01",
+  "group": "intermediate",
+  "title": "Bài 1: Hàm xử lý văn bản (cơ bản)",
+  "tables": [
+    {
+      "id": "table_1",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 1: HÀM LEFT — Tách ký tự từ bên TRÁI chuỗi"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] sẽ tự động báo Đúng/Sai."
+        ],
+        [
+          "📌 Cú pháp: =LEFT(text, num_chars)   |   💡 Mẹo ghi nhớ: LEFT = BÊN TRÁI → Lấy từ bên trái chuỗi vào."
+        ]
+      ]
+    },
+    {
+      "id": "table_2",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Mã đơn hàng / Dữ liệu",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "HN-2026-A",
+          "Tách 2 ký tự mã tỉnh bên trái",
+          ""
+        ],
+        [
+          2,
+          "DN-1054-B",
+          "Tách 2 ký tự mã tỉnh bên trái",
+          ""
+        ],
+        [
+          3,
+          "SG-3021-C",
+          "Tách 2 ký tự mã tỉnh bên trái",
+          ""
+        ],
+        [
+          4,
+          "HP-4091-A",
+          "Tách 2 ký tự mã tỉnh bên trái",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_3",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 2: HÀM RIGHT — Tách ký tự từ bên PHẢI chuỗi"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] sẽ tự động báo Đúng/Sai."
+        ],
+        [
+          "📌 Cú pháp: =RIGHT(text, num_chars)   |   💡 Mẹo ghi nhớ: RIGHT = BÊN PHẢI → Lấy từ bên phải chuỗi vào."
+        ]
+      ]
+    },
+    {
+      "id": "table_4",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Mã sản phẩm / Dữ liệu",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "SP-2023",
+          "Tách năm sản xuất (4 ký tự cuối)",
+          ""
+        ],
+        [
+          2,
+          "SP-2024",
+          "Tách năm sản xuất (4 ký tự cuối)",
+          ""
+        ],
+        [
+          3,
+          "SP-2025",
+          "Tách năm sản xuất (4 ký tự cuối)",
+          ""
+        ],
+        [
+          4,
+          "SP-2026",
+          "Tách năm sản xuất (4 ký tự cuối)",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_5",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 3: HÀM MID — Tách ký tự ở GIỮA chuỗi"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] sẽ tự động báo Đúng/Sai."
+        ],
+        [
+          "📌 Cú pháp: =MID(text, start_num, num_chars)   |   💡 Mẹo ghi nhớ: MID = GIỮA → Bắt đầu từ vị trí chỉ định, lấy số ký tự cần."
+        ]
+      ]
+    },
+    {
+      "id": "table_6",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Mã sản phẩm / Dữ liệu",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "AO-M-2026",
+          "Tách size áo (bắt đầu vị trí 4, lấy 1 ký tự)",
+          ""
+        ],
+        [
+          2,
+          "AO-L-2026",
+          "Tách size áo (bắt đầu vị trí 4, lấy 1 ký tự)",
+          ""
+        ],
+        [
+          3,
+          "AO-S-2026",
+          "Tách size áo (bắt đầu vị trí 4, lấy 1 ký tự)",
+          ""
+        ],
+        [
+          4,
+          "AO-XL-2026",
+          "Tách size áo (bắt đầu vị trí 4, lấy 2 ký tự)",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_7",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 4: HÀM LEN — Đo độ dài chuỗi (Đếm số ký tự)"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] sẽ tự động báo Đúng/Sai."
+        ],
+        [
+          "📌 Cú pháp: =LEN(text)   |   💡 Mẹo ghi nhớ: LEN viết tắt từ LENGTH (Độ dài) → Đếm cả chữ, số, ký tự đặc biệt và dấu cách."
+        ]
+      ]
+    },
+    {
+      "id": "table_8",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu kiểm tra",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "NV-001",
+          "Đếm tổng số ký tự",
+          ""
+        ],
+        [
+          2,
+          "NV-1024",
+          "Đếm tổng số ký tự",
+          ""
+        ],
+        [
+          3,
+          "NV003",
+          "Đếm tổng số ký tự",
+          ""
+        ],
+        [
+          4,
+          "NV 004",
+          "Đếm tổng số ký tự",
+          ""
+        ],
+        [
+          5,
+          "0901234567",
+          "Đếm tổng số ký tự",
+          ""
+        ],
+        [
+          6,
+          "Excel cơ bản",
+          "Đếm tổng số ký tự",
+          ""
+        ],
+        [
+          7,
+          "  ABC  ",
+          "Đếm tổng số ký tự",
+          ""
+        ],
+        [
+          8,
+          "FN30717",
+          "Đếm tổng số ký tự",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_9",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 5: HÀM FIND — Tìm vị trí ký tự (CÓ phân biệt HOA/thường)"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] sẽ tự động báo Đúng/Sai."
+        ],
+        [
+          "📌 Cú pháp: =FIND(find_text, within_text, [start_num])   |   💡 Mẹo ghi nhớ: FIND = TÌM KIẾM KHẮT KHE → Phân biệt rõ chữ HOA và chữ thường ('A' khác 'a')."
+        ]
+      ]
+    },
+    {
+      "id": "table_10",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Chuỗi gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "Nguyễn An",
+          "Tìm vị trí dấu cách đầu tiên \" \"",
+          ""
+        ],
+        [
+          2,
+          "Lê Cường",
+          "Tìm vị trí dấu cách đầu tiên \" \"",
+          ""
+        ],
+        [
+          3,
+          "Trần Bình",
+          "Tìm vị trí dấu cách đầu tiên \" \"",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_11",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 6: HÀM SEARCH — Tìm vị trí ký tự (KHÔNG phân biệt HOA/thường)"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] sẽ tự động báo Đúng/Sai."
+        ],
+        [
+          "📌 Cú pháp: =SEARCH(find_text, within_text, [start_num])   |   💡 Mẹo ghi nhớ: SEARCH = TRA CỨU DỄ TÍNH → KHÔNG phân biệt chữ HOA hay chữ thường ('A' hay 'a' đều tìm thấy)."
+        ]
+      ]
+    },
+    {
+      "id": "table_12",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Chuỗi gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "HN-2026-A",
+          "Tìm vị trí chữ \"a\" (không phân biệt hoa/thường)",
+          ""
+        ],
+        [
+          2,
+          "DN-1054-a",
+          "Tìm vị trí chữ \"A\" (không phân biệt hoa/thường)",
+          ""
+        ],
+        [
+          3,
+          "SG-3021-A",
+          "Tìm vị trí chữ \"a\"",
+          ""
+        ],
+        [
+          4,
+          "HP-4091-a",
+          "Tìm vị trí chữ \"A\"",
+          ""
+        ],
+        [
+          5,
+          "Excel_CoBan",
+          "Tìm vị trí từ \"coban\" (bỏ qua hoa/thường)",
+          ""
+        ],
+        [
+          6,
+          "HoaDon-2026",
+          "Tìm vị trí từ \"don\"",
+          ""
+        ],
+        [
+          7,
+          "MaHang: SP01",
+          "Tìm vị trí chữ \"sp\"",
+          ""
+        ],
+        [
+          8,
+          "ADMIN@GMAIL.COM",
+          "Tìm vị trí chữ \"gmail\"",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_13",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 7: HÀM TRIM — Xóa khoảng trắng thừa"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động kiểm tra chính xác."
+        ],
+        [
+          "📌 Cú pháp: =TRIM(text)   |   💡 Mẹo ghi nhớ: TRIM = CẮT TỈA → Cắt tỉa sạch khoảng trắng thừa đầu, cuối và giữa các từ."
+        ]
+      ]
+    },
+    {
+      "id": "table_14",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "  Nguyễn   An  ",
+          "Xóa khoảng trắng thừa",
+          ""
+        ],
+        [
+          2,
+          " Trần  Thị   Bình ",
+          "Xóa khoảng trắng thừa",
+          ""
+        ],
+        [
+          3,
+          "  Lê   Minh  ",
+          "Xóa khoảng trắng thừa",
+          ""
+        ],
+        [
+          4,
+          "   SP   001   ",
+          "Xóa khoảng trắng thừa",
+          ""
+        ],
+        [
+          5,
+          "Phạm    Hồng   Dung",
+          "Xóa khoảng trắng thừa",
+          ""
+        ],
+        [
+          6,
+          "  Excel   Cơ   Bản ",
+          "Xóa khoảng trắng thừa",
+          ""
+        ],
+        [
+          7,
+          "HN  -  2026  ",
+          "Xóa khoảng trắng thừa",
+          ""
+        ],
+        [
+          8,
+          "   Phòng   Kỹ   Thuật   ",
+          "Xóa khoảng trắng thừa",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_15",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 8: HÀM UPPER — Chuyển thành CHỮ IN HOA"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Dùng EXACT để kiểm tra đúng kiểu hoa/thường."
+        ],
+        [
+          "📌 Cú pháp: =UPPER(text)   |   💡 Mẹo ghi nhớ: UPPER = TRÊN / HOA → Đưa toàn bộ chữ lên thành CHỮ IN HOA."
+        ]
+      ]
+    },
+    {
+      "id": "table_16",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "nguyễn văn an",
+          "Chuyển toàn bộ thành CHỮ IN HOA",
+          ""
+        ],
+        [
+          2,
+          "Trần Thị Bình",
+          "Chuyển toàn bộ thành CHỮ IN HOA",
+          ""
+        ],
+        [
+          3,
+          "lê minh cường",
+          "Chuyển toàn bộ thành CHỮ IN HOA",
+          ""
+        ],
+        [
+          4,
+          "sp-ao-2026",
+          "Chuyển toàn bộ thành CHỮ IN HOA",
+          ""
+        ],
+        [
+          5,
+          "hà nội",
+          "Chuyển toàn bộ thành CHỮ IN HOA",
+          ""
+        ],
+        [
+          6,
+          "phòng kinh doanh",
+          "Chuyển toàn bộ thành CHỮ IN HOA",
+          ""
+        ],
+        [
+          7,
+          "excel taskpane",
+          "Chuyển toàn bộ thành CHỮ IN HOA",
+          ""
+        ],
+        [
+          8,
+          "fn30717-vn",
+          "Chuyển toàn bộ thành CHỮ IN HOA",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_17",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 9: HÀM LOWER — Chuyển thành chữ in thường"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Dùng EXACT để kiểm tra đúng kiểu hoa/thường."
+        ],
+        [
+          "📌 Cú pháp: =LOWER(text)   |   💡 Mẹo ghi nhớ: LOWER = DƯỚI / THẤP → Hạ toàn bộ chữ xuống thành chữ in thường."
+        ]
+      ]
+    },
+    {
+      "id": "table_18",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "NGUYỄN VĂN AN",
+          "Chuyển toàn bộ thành chữ in thường",
+          ""
+        ],
+        [
+          2,
+          "Trần Thị Bình",
+          "Chuyển toàn bộ thành chữ in thường",
+          ""
+        ],
+        [
+          3,
+          "ADMIN@GMAIL.COM",
+          "Chuyển toàn bộ thành chữ in thường",
+          ""
+        ],
+        [
+          4,
+          "SP-QUAN-2026",
+          "Chuyển toàn bộ thành chữ in thường",
+          ""
+        ],
+        [
+          5,
+          "NHAN910@OUTLOOK.COM",
+          "Chuyển toàn bộ thành chữ in thường",
+          ""
+        ],
+        [
+          6,
+          "HỒ CHÍ MINH",
+          "Chuyển toàn bộ thành chữ in thường",
+          ""
+        ],
+        [
+          7,
+          "FILE_BAO_CAO.XLSX",
+          "Chuyển toàn bộ thành chữ in thường",
+          ""
+        ],
+        [
+          8,
+          "EXCEL CƠ BẢN",
+          "Chuyển toàn bộ thành chữ in thường",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_19",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 10: HÀM PROPER — Viết Hoa Chữ Cái Đầu Mỗi Từ"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Dùng EXACT để kiểm tra đúng kiểu hoa/thường."
+        ],
+        [
+          "📌 Cú pháp: =PROPER(text)   |   💡 Mẹo ghi nhớ: PROPER = CHUẨN MỰC / ĐÚNG CÁCH → Viết hoa chữ cái đầu mỗi từ như tên riêng."
+        ]
+      ]
+    },
+    {
+      "id": "table_20",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "nguyễn văn an",
+          "Viết Hoa Chữ Cái Đầu Mỗi Từ",
+          ""
+        ],
+        [
+          2,
+          "TRẦN THỊ BÌNH",
+          "Viết Hoa Chữ Cái Đầu Mỗi Từ",
+          ""
+        ],
+        [
+          3,
+          "lê MINH cườNG",
+          "Viết Hoa Chữ Cái Đầu Mỗi Từ",
+          ""
+        ],
+        [
+          4,
+          "phạm hồng dung",
+          "Viết Hoa Chữ Cái Đầu Mỗi Từ",
+          ""
+        ],
+        [
+          5,
+          "công ty may việt tiến",
+          "Viết Hoa Chữ Cái Đầu Mỗi Từ",
+          ""
+        ],
+        [
+          6,
+          "áo sơ mi nam",
+          "Viết Hoa Chữ Cái Đầu Mỗi Từ",
+          ""
+        ],
+        [
+          7,
+          "ĐỒNG THÁP",
+          "Viết Hoa Chữ Cái Đầu Mỗi Từ",
+          ""
+        ],
+        [
+          8,
+          "báo cáo doanh thu",
+          "Viết Hoa Chữ Cái Đầu Mỗi Từ",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_21",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 11: NỐI CHUỖI (& / CONCAT / CONCATENATE)"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Có thể dùng toán tử &, hàm CONCAT hoặc CONCATENATE đều cho kết quả đúng."
+        ],
+        [
+          "📌 Cú pháp: A1 & \" \" & B1  |  =CONCAT(text1, text2, ...)  |  =CONCATENATE(text1, text2, ...)   |   💡 Mẹo ghi nhớ: CONCAT = NỐI LIỀN → Dùng dấu & cho nhanh gọn, dùng CONCAT khi nối nhiều ô."
+        ]
+      ]
+    },
+    {
+      "id": "table_22",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Cột 1 (Họ / Mã)",
+        "Cột 2 (Tên / Loại)",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "Nguyễn",
+          "An",
+          "Nối cột 1 và cột 2",
+          ""
+        ],
+        [
+          2,
+          "Trần",
+          "Bình",
+          "Nối cột 1 và cột 3",
+          ""
+        ],
+        [
+          3,
+          "Lê",
+          "Cường",
+          "Nối cột 1 và cột 4",
+          ""
+        ],
+        [
+          4,
+          "Phạm",
+          "Dung",
+          "Nối cột 1 và cột 5",
+          ""
+        ],
+        [
+          5,
+          "AO",
+          "2026",
+          "Nối cột 1 và cột 6",
+          ""
+        ],
+        [
+          6,
+          "NV",
+          "005",
+          "Nối cột 1 và cột 7",
+          ""
+        ],
+        [
+          7,
+          "SP01",
+          "Đen",
+          "Nối cột 1 và cột 8",
+          ""
+        ],
+        [
+          8,
+          "Size",
+          "XL",
+          "Nối cột 1 và cột 9",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_23",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 12: HÀM SUBSTITUTE — Thay thế theo nội dung chữ"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm Đúng/Sai."
+        ],
+        [
+          "📌 Cú pháp: =SUBSTITUTE(text, old_text, new_text, [instance_num])   |   💡 Mẹo ghi nhớ: SUBSTITUTE = THAY THẾ THEO CHỮ → Tìm đúng chữ cũ để đổi sang chữ mới."
+        ]
+      ]
+    },
+    {
+      "id": "table_24",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "090.123.456",
+          "Đổi tất cả dấu chấm '.' thành gạch ngang '-'",
+          ""
+        ],
+        [
+          2,
+          "HN-2025.A",
+          "Đổi tất cả dấu chấm '.' thành gạch ngang '-'",
+          ""
+        ],
+        [
+          3,
+          "áo.thun đỏ",
+          "Đổi tất cả dấu chấm '.' thành gạch ngang '-'",
+          ""
+        ],
+        [
+          4,
+          "SP_01.VN",
+          "Đổi tất cả dấu chấm '.' thành gạch ngang '-'",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_25",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 13: HÀM REPLACE — Thay thế theo VỊ TRÍ ký tự"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm Đúng/Sai."
+        ],
+        [
+          "📌 Cú pháp: =REPLACE(old_text, start_num, num_chars, new_text)   |   💡 Mẹo ghi nhớ: REPLACE = THAY THEO VỊ TRÍ → Chỉ định bắt đầu từ số mấy, thay bao nhiêu ký tự."
+        ]
+      ]
+    },
+    {
+      "id": "table_26",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "0901234567",
+          "Che 4 số giữa (từ vị trí 4, thay 4 ký tự bằng '****')",
+          ""
+        ],
+        [
+          2,
+          "HN-2025-A",
+          "Che 4 số giữa (từ vị trí 4, thay 4 ký tự bằng '****')",
+          ""
+        ],
+        [
+          3,
+          "SP-2023",
+          "Che 4 số giữa (từ vị trí 4, thay 4 ký tự bằng '****')",
+          ""
+        ],
+        [
+          4,
+          "AO-M-DEN",
+          "Che 4 số giữa (từ vị trí 4, thay 4 ký tự bằng '****')",
+          ""
+        ]
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "title": "Hàm LEFT (lấy từ bên trái vào)",
+      "images": [
+        {
+          "src": "c01_b01_03.png",
+          "caption": "Minh họa cách sử dụng hàm LEFT để tách mã tỉnh từ mã đơn hàng trong Excel"
+        }
+      ],
+      "content": [
+        "Dùng để tách một hoặc nhiều ký tự từ phía bên trái của một chuỗi văn bản."
+      ],
+      "syntax": "=LEFT(text, num_chars)",
+      "note": "text là ô chứa chuỗi gốc, num_chars là số ký tự muốn lấy tính từ bên trái sang."
+    },
+    {
+      "title": "Thực hành: Hàm LEFT",
+      "loadTables": true,
+      "tableIds": [
+        "table_1",
+        "table_2"
+      ],
+      "content": [
+        "Nhiệm vụ: Tách 2 ký tự mã tỉnh bên trái từ cột \"Mã đơn hàng / Dữ liệu\""
+      ],
+      "syntax": "=LEFT(text, num_chars)",
+      "note": "Cột \"Kiểm tra\" sẽ tự động báo Đúng/Sai sau khi bạn nhập công thức chính xác.",
+      "focusRange": "D6:D7",
+      "gradeRange": "D6:D7",
+      "hint": "Đứng tại ô D6, nhập công thức =LEFT(ô cần xử lý, số lượng ký tự cần lấy) rồi nhấn Enter, sau đó kéo công thức xuống hết vùng D6:D9.",
+      "answer": {
+        "formula": "=LEFT(B6,2)",
+        "expected": [
+          "HN",
+          "DN",
+          "SG",
+          "HP"
+        ],
+        "explanation": "Hàm LEFT trích xuất 2 ký tự đầu tiên từ bên trái của chuỗi văn bản tại ô B6."
+      }
+    },
+    {
+      "title": "Hàm Right (lấy từ bên phải vào)",
+      "images": [
+        {
+          "src": "c01_b01_04.png",
+          "caption": "Minh họa cách dùng hàm RIGHT để tách 4 ký tự năm sản xuất từ mã sản phẩm."
+        }
+      ],
+      "content": [
+        "Dùng để trích xuất một hoặc nhiều ký tự nằm ở phía bên phải của chuỗi văn bản."
+      ],
+      "syntax": "=RIGHT(text, num_chars)",
+      "note": "Kết quả trả về của hàm RIGHT luôn có định dạng kiểu Text (chuỗi văn bản), ngay cả khi các ký tự được tách ra là các chữ số."
+    },
+    {
+      "title": "Thực hành: Hàm RIGHT",
+      "loadTables": true,
+      "tableIds": [
+        "table_3",
+        "table_4"
+      ],
+      "content": "Dùng hàm RIGHT để tách 4 ký tự năm sản xuất ở bên phải từ cột mã sản phẩm vào vùng D6:D9.",
+      "note": "Đảm bảo đối số thứ hai của hàm RIGHT là số nguyên dương tương ứng với số ký tự cần lấy từ phải sang.",
+      "focusRange": "D6:D9",
+      "gradeRange": "D6:D9",
+      "hint": "Đứng tại ô D6, nhập công thức =RIGHT(ô cần xử lý, số lượng ký tự cần lấy) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D9.",
+      "answer": {
+        "formula": "=RIGHT(B6,4)",
+        "expected": [
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "explanation": "Hàm =RIGHT(B6,4) giúp trích xuất chính xác 4 ký tự cuối cùng từ bên phải của chuỗi dữ liệu tại ô B6."
+      }
+    },
+    {
+      "title": "Hàm MID (Tách ký tự ở giữa chuỗi)",
+      "images": [
+        {
+          "src": "c01_b01_05.png",
+          "caption": "Minh họa cách dùng hàm MID để tách kích cỡ (Size) từ giữa mã sản phẩm"
+        }
+      ],
+      "content": [
+        "Dùng để trích xuất một chuỗi con nằm ở vị trí bất kỳ bên trong chuỗi văn bản gốc.",
+        "Rất hữu ích khi cần lấy mã số, ký tự phân loại nằm ở giữa."
+      ],
+      "syntax": "=MID(text, start_num, num_chars)",
+      "note": "start_num là vị trí bắt đầu tính từ trái sang (ký tự đầu tiên là 1), num_chars là số lượng ký tự cần lấy."
+    },
+    {
+      "title": "Thực hành: Hàm MID tách chuỗi giữa",
+      "loadTables": true,
+      "tableIds": [
+        "table_5",
+        "table_6"
+      ],
+      "content": "Sử dụng hàm MID để tách các ký tự nằm ở giữa chuỗi văn bản theo vị trí bắt đầu và số lượng ký tự xác định trong bảng dữ liệu.",
+      "note": "Xác định chính xác vị trí ký tự bắt đầu đếm từ bên trái (kể cả dấu gạch ngang) và số lượng ký tự cần lấy.",
+      "focusRange": "D6:D9",
+      "gradeRange": "D6:D9",
+      "hint": "Đứng tại ô cần làm, nhập công thức =MID(ô chứa chuỗi, vị trí bắt đầu, số lượng ký tự cần lấy) rồi nhấn Enter, sau đó kéo công thức xuống các ô bên dưới.",
+      "answer": {
+        "formula": "=MID(D6,4,1)",
+        "expected": [
+          "M",
+          "L",
+          "S",
+          "X"
+        ],
+        "explanation": "Hàm MID(text, start_num, num_chars) giúp trích xuất một chuỗi con từ chuỗi ban đầu, bắt đầu từ vị trí chỉ định với độ dài cho trước."
+      }
+    },
+    {
+      "title": "Hàm LEN (đếm số lượng ký tự)",
+      "images": [
+        {
+          "src": "c01_b01_06.png",
+          "caption": "Minh họa cách sử dụng hàm LEN để đếm số ký tự của mã nhân viên bao gồm cả dấu gạch ngang và khoảng trắng"
+        }
+      ],
+      "content": [
+        "Dùng để đo tổng độ dài chuỗi văn bản, bao gồm chữ cái, số, ký tự đặc biệt và khoảng trắng."
+      ],
+      "syntax": "=LEN(text)",
+      "note": "Hàm LEN đếm tất cả các ký tự, kể cả khoảng trắng thừa ở đầu hoặc cuối chuỗi."
+    },
+    {
+      "title": "Thực hành Hàm Len",
+      "loadTables": true,
+      "tableIds": [
+        "table_7",
+        "table_8"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "D6:D13",
+      "gradeRange": "D6:D13",
+      "hint": "Đứng tại ô D6, nhập công thức =LEN(ô cần đếm ký tự) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
+      "answer": {
+        "formula": "=LEN(B6)",
+        "expected": [
+          6,
+          7,
+          5,
+          6,
+          10,
+          12,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "title": "Hàm FIND (tìm vị trí ký tự có phân biệt hoa thường)",
+      "images": [
+        {
+          "src": "c01_b01_07.png",
+          "caption": "Giao diện Excel minh họa cách sử dụng hàm FIND để tìm vị trí khoảng trắng và chữ cái trong chuỗi"
+        }
+      ],
+      "content": [
+        "Dùng để tìm vị trí xuất hiện của một ký tự hoặc chuỗi ký tự trong văn bản.",
+        "Rất hữu ích khi kết hợp với các hàm tách chuỗi (LEFT, RIGHT, MID) để xử lý dữ liệu động."
+      ],
+      "syntax": "=FIND(find_text, within_text, [start_num])",
+      "note": "Hàm FIND phân biệt chữ HOA và chữ thường. Nếu không tìm thấy ký tự, hàm sẽ trả về lỗi #VALUE!"
+    },
+    {
+      "title": "Thực hành Hàm Find",
+      "loadTables": true,
+      "tableIds": [
+        "table_9",
+        "table_10"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng D6:D8), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "D6:D8",
+      "gradeRange": "D6:D8",
+      "hint": "Đứng tại ô D6, nhập công thức =FIND(ký tự cần tìm, văn bản cần xử lý, vị trí bắt đầu tìm) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D8.",
+      "answer": {
+        "formula": "=FIND(\" \", B6,1)",
+        "expected": [
+          7,
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "title": "Hàm SEARCH – Tìm vị trí ký tự (Không phân biệt hoa thường)",
+      "images": [
+        {
+          "src": "c01_b01_08.png",
+          "caption": "Giao diện Excel minh họa hàm SEARCH tìm vị trí ký tự không phân biệt hoa thường trong mã đơn hàng."
+        }
+      ],
+      "content": [
+        "Dùng để tìm vị trí xuất hiện của một ký tự hoặc chuỗi ký tự trong văn bản.",
+        "Khác với FIND, hàm SEARCH hoàn toàn không phân biệt chữ hoa và chữ thường ('A' và 'a' được coi là giống nhau)."
+      ],
+      "syntax": "=SEARCH(find_text, within_text, [start_num])",
+      "note": "SEARCH = TRA CỨU DỄ TÍNH, hỗ trợ ký tự đại diện (*, ?) trong quá trình tìm kiếm."
+    },
+    {
+      "title": "Thực hành hàm search",
+      "loadTables": true,
+      "tableIds": [
+        "table_11",
+        "table_12"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "D6:D13",
+      "gradeRange": "D6:D13",
+      "hint": "Đứng tại ô D6, nhập công thức =SEARCH(ký tự cần tìm, văn bản cần xử lý, vị trí bắt đầu tìm) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
+      "answer": {
+        "formula": "=SEARCH(\"a\", B6)",
+        "expected": [
+          9,
+          9,
+          9,
+          9,
+          10,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "title": "Hàm TRIM (xoá khoảng trắng)",
+      "images": [
+        {
+          "src": "c01_b01_09.png",
+          "caption": "Minh họa cách sử dụng hàm TRIM để làm sạch khoảng trắng thừa trong bảng dữ liệu họ tên"
+        }
+      ],
+      "content": [
+        "Dùng để xóa bỏ các khoảng trắng thừa ở đầu, ở cuối chuỗi văn bản.",
+        "Tự động chuẩn hóa các khoảng trắng ở giữa các từ về chuẩn duy nhất 1 dấu cách."
+      ],
+      "syntax": "=TRIM(text)",
+      "note": "Rất hữu ích khi làm sạch dữ liệu họ tên hoặc mã nhân sự copy từ các nguồn khác có lẫn nhiều dấu cách."
+    },
+    {
+      "title": "Thực hành Hàm trim",
+      "loadTables": true,
+      "tableIds": [
+        "table_13",
+        "table_14"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "D6:D13",
+      "gradeRange": "D6:D13",
+      "hint": "Đứng tại ô D6, nhập công thức =TRIM(ô văn bản cần xóa khoảng trắng thừa) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
+      "answer": {
+        "formula": "=TRIM(B6)",
+        "expected": [
+          "Nguyễn An",
+          "Trần Thị Bình",
+          "Lê Minh",
+          "SP 001",
+          "Phạm Hồng Dung",
+          "Excel Cơ Bản",
+          "HN - 2026",
+          "Phòng Kỹ Thuật"
+        ]
+      }
+    },
+    {
+      "title": "Hàm UPPER (viết hoa toàn bộ)",
+      "images": [
+        {
+          "src": "c01_b01_10.png",
+          "caption": "Minh họa cách sử dụng hàm UPPER để chuyển đổi chuỗi văn bản thường thành chữ in hoa."
+        }
+      ],
+      "content": [
+        "Dùng để chuyển đổi toàn bộ các ký tự chữ cái trong chuỗi văn bản thành chữ IN HOA.",
+        "Giúp chuẩn hóa dữ liệu họ tên, mã sản phẩm hoặc tiêu đề một cách đồng bộ và nhanh chóng."
+      ],
+      "syntax": "=UPPER(text)",
+      "note": "UPPER nghĩa là trên / hoa, giúp nhớ ngay chức năng đưa toàn bộ chữ cái lên thành chữ IN HOA."
+    },
+    {
+      "title": "Thực hành Hàm Upper",
+      "loadTables": true,
+      "tableIds": [
+        "table_15",
+        "table_16"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "D6:D13",
+      "gradeRange": "D6:D13",
+      "hint": "Đứng tại ô D6, nhập công thức =UPPER(ô văn bản) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
+      "answer": {
+        "formula": "=UPPER(B6)",
+        "expected": [
+          "NGUYỄN VĂN AN",
+          "TRẦN THỊ BÌNH",
+          "LÊ MINH CƯỜNG",
+          "SP-AO-2026",
+          "HÀ NỘI",
+          "PHÒNG KINH DOANH",
+          "EXCEL TASKPANE",
+          "FN30717-VN"
+        ]
+      }
+    },
+    {
+      "title": "Hàm lower (viết thường toàn bộ)",
+      "images": [
+        {
+          "src": "c01_b01_11.png",
+          "caption": "Minh họa bảng dữ liệu sử dụng hàm LOWER để chuyển đổi chữ in hoa thành chữ in thường ở cột kết quả."
+        }
+      ],
+      "content": [
+        "Dùng để chuyển đổi toàn bộ ký tự chữ cái trong chuỗi văn bản thành chữ in thường.",
+        "Các ký tự là số hoặc ký tự đặc biệt được giữ nguyên."
+      ],
+      "syntax": "=LOWER(text)",
+      "note": "LOWER = DƯỚI / THẤP → Nhớ ngay chức năng hạ chữ xuống thành chữ in thường."
+    },
+    {
+      "title": "Thực hành hàm lower",
+      "loadTables": true,
+      "tableIds": [
+        "table_17",
+        "table_18"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "D6:D13",
+      "gradeRange": "D6:D13",
+      "hint": "Đứng tại ô D6, nhập công thức =LOWER(ô văn bản) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
+      "answer": {
+        "formula": "=LOWER(B6)",
+        "expected": [
+          "nguyễn văn an",
+          "trần thị bình",
+          "admin@gmail.com",
+          "sp-quan-2026",
+          "nhan910@outlook.com",
+          "hồ chí minh",
+          "file_bao_cao.xlsx",
+          "excel cơ bản"
+        ]
+      }
+    },
+    {
+      "title": "Hàm PROPER (Viết hoa chữ cái đầu mỗi từ)",
+      "images": [
+        {
+          "src": "c01_b01_12.png",
+          "caption": "Minh họa cách sử dụng hàm PROPER để chuẩn hóa danh sách họ tên."
+        }
+      ],
+      "content": [
+        "Dùng để chuẩn hóa chuỗi văn bản bằng cách viết hoa chữ cái đầu tiên của mỗi từ và viết thường các chữ cái còn lại.",
+        "Rất hữu ích khi cần làm sạch và chuẩn hóa danh sách Họ và Tên bị nhập lộn xộn chữ hoa và chữ thường."
+      ],
+      "syntax": "=PROPER(text)",
+      "note": "PROPER nghĩa là CHUẨN MỰC / ĐÚNG CÁCH -> Tự động định dạng tên riêng cực kỳ nhanh chóng."
+    },
+    {
+      "title": "Thực hành hàm proper",
+      "loadTables": true,
+      "tableIds": [
+        "table_19",
+        "table_20"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "D6:D13",
+      "gradeRange": "D6:D13",
+      "hint": "Đứng tại ô D6, nhập công thức =PROPER(ô văn bản) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
+      "answer": {
+        "formula": "=PROPER(B6)",
+        "expected": [
+          "Nguyễn Văn An",
+          "Trần Thị Bình",
+          "Lê Minh Cường",
+          "Phạm Hồng Dung",
+          "Công Ty May Việt Tiến",
+          "Áo Sơ Mi Nam",
+          "Đồng Tháp",
+          "Báo Cáo Doanh Thu"
+        ]
+      }
+    },
+    {
+      "title": "Hàm nối văn bản (&/Concat/Concatenate)",
+      "images": [
+        {
+          "src": "c01_b01_13.png",
+          "caption": "Minh họa cách sử dụng hàm CONCAT để nối mã sản phẩm và năm với ký tự phân cách"
+        },
+        {
+          "src": "c01_b01_14.png",
+          "caption": "Minh họa cách sử dụng toán tử & để ghép cột Họ và Tên kèm dấu cách"
+        }
+      ],
+      "content": [
+        "Sử dụng toán tử & để nối nhanh các ô dữ liệu hoặc chuỗi văn bản với nhau.",
+        "Sử dụng hàm CONCAT hoặc CONCATENATE để kết hợp nhiều ô và chuỗi trong một hàm duy nhất."
+      ],
+      "syntax": "=CONCAT(text1, text2, ...)",
+      "note": "Các ký tự văn bản hoặc khoảng trắng bổ sung khi nối phải được đặt trong dấu ngoặc kép \" \"."
+    },
+    {
+      "title": "Thực hành Hàm nối văn bản",
+      "loadTables": true,
+      "tableIds": [
+        "table_21",
+        "table_22"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng E6:E13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "E6:E13",
+      "gradeRange": "E6:E13",
+      "hint": "Đứng tại ô E6, nhập công thức tính toán từ các ô dữ liệu tương ứng rồi nhấn Enter, sau đó kéo xuống hết vùng E6:E13.",
+      "answer": {
+        "formula": "=B6&\" \"&C6",
+        "expected": [
+          "Nguyễn An",
+          "Trần Bình",
+          "Lê Cường",
+          "Phạm Dung",
+          "AO 2026",
+          "NV 005",
+          "SP01 Đen",
+          "Size XL"
+        ]
+      }
+    },
+    {
+      "title": "Hàm SUBSTITUTE (tìm và thay thế theo văn bản)",
+      "images": [
+        {
+          "src": "c01_b01_15.png",
+          "caption": "Minh họa cách dùng hàm SUBSTITUTE với 3 tham số (thay thế tất cả dấu chấm thành dấu gạch ngang) và 4 tham số (chỉ thay thế dấu chấm thứ 2)."
+        }
+      ],
+      "content": [
+        "Dùng để tìm kiếm và thay thế một chuỗi ký tự bằng chuỗi ký tự mới bên trong một văn bản.",
+        "Có thể thay thế tất cả các vị trí xuất hiện hoặc chỉ định rõ lần xuất hiện thứ mấy cần thay đổi."
+      ],
+      "syntax": "=SUBSTITUTE(text, old_text, new_text, [instance_num])",
+      "note": "Bỏ trống tham số cuối (instance_num) để thay thế tất cả các ký tự tìm thấy. Điền số N để chỉ thay thế lần xuất hiện thứ N."
+    },
+    {
+      "title": "Thực hành Hàm SUBSTITUTE",
+      "loadTables": true,
+      "tableIds": [
+        "table_23",
+        "table_24"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng D6:D9), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "D6:D9",
+      "gradeRange": "D6:D9",
+      "hint": "Đứng tại ô D6, nhập công thức =SUBSTITUTE(ô văn bản, chuỗi cũ, chuỗi mới) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D9.",
+      "answer": {
+        "formula": "=SUBSTITUTE(B6,\".\",\"-\")",
+        "expected": [
+          "090-123-456",
+          "HN-2025-A",
+          "áo-thun đỏ",
+          "SP_01-VN"
+        ]
+      }
+    },
+    {
+      "title": "Hàm Replace (tìm và thay thế theo vị trí)",
+      "images": [
+        {
+          "src": "c01_b01_16.png",
+          "caption": "Minh họa cách dùng hàm REPLACE để ẩn 4 số giữa của số điện thoại thành dấu hoa thị"
+        }
+      ],
+      "content": [
+        "Dùng để thay thế một phần chuỗi văn bản dựa vào vị trí bắt đầu và số lượng ký tự cần thay.",
+        "Thường ứng dụng để ẩn thông tin nhạy cảm như che số điện thoại, số CCCD hoặc mã định danh."
+      ],
+      "syntax": "=REPLACE(old_text, start_num, num_chars, new_text)",
+      "note": "REPLACE thay thế dựa vào VỊ TRÍ, khác với SUBSTITUTE thay thế dựa vào NỘI DUNG chữ."
+    },
+    {
+      "title": "Thực hành Hàm Replace",
+      "loadTables": true,
+      "tableIds": [
+        "table_25",
+        "table_26"
+      ],
+      "content": "Tại cột Công thức của bạn (vùng D6:D9), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "focusRange": "D6:D9",
+      "gradeRange": "D6:D9",
+      "hint": "Đứng tại ô D6, nhập công thức =REPLACE(các tham số phù hợp theo yêu cầu) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D9.",
+      "answer": {
+        "formula": "=REPLACE(B6,4,4,\"****\")",
+        "expected": [
+          "090****567",
+          "HN-****-A",
+          "SP-****",
+          "AO-****N"
+        ]
+      }
+    }
+  ]
+}
