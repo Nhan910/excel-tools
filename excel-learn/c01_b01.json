@@ -916,9 +916,8 @@
         "Nhiệm vụ: Tách 2 ký tự mã tỉnh bên trái từ cột \"Mã đơn hàng / Dữ liệu\""
       ],
       "syntax": "=LEFT(text, num_chars)",
-      "note": "Cột \"Kiểm tra\" sẽ tự động báo Đúng/Sai sau khi bạn nhập công thức chính xác.",
-      "focusRange": "D6:D7",
-      "gradeRange": "D6:D7",
+      "focusRange": "D6:D9",
+      "gradeRange": "D6:D9",
       "hint": "Đứng tại ô D6, nhập công thức =LEFT(ô cần xử lý, số lượng ký tự cần lấy) rồi nhấn Enter, sau đó kéo công thức xuống hết vùng D6:D9.",
       "answer": {
         "formula": "=LEFT(B6,2)",
