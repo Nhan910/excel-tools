@@ -8,18 +8,17 @@
       "images": [
         {
           "src": "c00_b01_17.webp",
-          "caption": "Cột (Column): Ký hiệu bằng chữ cái (A, B, C...) theo chiều dọc, thể hiện tập hợp các ô dọc. Dòng (Row): Ký hiệu bằng số (1, 2, 3...) theo chiều ngang, thể hiện tập hợp các ô ngang. Ô (Cell): Giao điểm giữa một Cột và một Dòng, được định danh bằng [Tên cột][Tên dòng] (ví dụ: C4)."
+          "caption": "Cột (Column): Ký hiệu bằng chữ cái (A, B, C...) theo chiều dọc, thể hiện tập hợp các ô dọc. \nDòng (Row): Ký hiệu bằng số (1, 2, 3...) theo chiều ngang, thể hiện tập hợp các ô ngang. \nÔ (Cell): Giao điểm giữa một Cột và một Dòng, được định danh bằng [Tên cột][Tên dòng] (ví dụ: C4)."
         },
         {
           "src": "c00_b01_18.webp",
-          "caption": "Dãy ô (Range): Tập hợp các ô liên tiếp nằm trên cùng một cột hoặc cùng một dòng (ví dụ: F4:F12 hoặc B3:G3). Bảng (Table): Gồm nhiều cột và nhiều dòng dữ liệu, có dòng tiêu đề và được tổ chức quy củ để phân tích dữ liệu."
+          "caption": "Dãy ô (Range): Tập hợp các ô liên tiếp nằm trên cùng một cột hoặc cùng một dòng (ví dụ: F4:F12 hoặc B3:G3).\nBảng (Table): Gồm nhiều cột và nhiều dòng dữ liệu, có dòng tiêu đề và được tổ chức quy củ để phân tích dữ liệu."
         },
         {
           "src": "c00_b01_19.webp",
           "caption": "Trang tính & File: Workbook là tập hợp các trang tính (Sheet) làm việc riêng lẻ, có thể thêm trang mới bằng dấu cộng (+)."
         }
-      ],
-      "note": "Nắm vững các khái niệm cơ bản này để thao tác công thức và quản lý dữ liệu chính xác."
+      ]
     },
     {
       "title": "Các loại hình con trỏ chuột trong Excel",
@@ -40,8 +39,7 @@
           "src": "c00_b01_05.webp",
           "caption": "Chuột di chuyển ô với biểu tượng mũi tên bốn chiều ở đường viền"
         }
-      ],
-      "note": "Nhận diện đúng hình dạng con trỏ chuột giúp thao tác chính xác và tránh lỗi không mong muốn khi xử lý bảng tính."
+      ]
     },
     {
       "title": "Cách chọn dữ liệu",
@@ -66,19 +64,18 @@
           "src": "c00_b01_10.webp",
           "caption": "Shift + Click: Click ô đầu tiên, nhấn giữ phím Shift rồi click vào ô cuối cùng để chọn vùng liền kề."
         }
-      ],
-      "note": "Sử dụng thành thạo các phím tắt chọn vùng giúp tăng tốc độ thao tác trong Excel đáng kể thay vì dùng chuột kéo thủ công."
+      ]
     },
     {
-      "title": "Hướng dẫn lưu file",
+      "title": "Hướng dẫn lưu quản lý sheet",
       "images": [
         {
           "src": "c00_b01_11.webp",
-          "caption": "Thao tác: tạo file Excel mới bằng tổ hợp phím Ctrl + N"
+          "caption": "Tạo file Excel mới bằng tổ hợp phím Ctrl + N"
         },
         {
           "src": "c00_b01_12.webp",
-          "caption": "Thao tác: Nhấn Ctrl + S để lưu nhanh file hiện tại; Nhấn F12 để mở hộp thoại Save As lưu thành file mới.Mẹo: Thường xuyên nhấn Ctrl + S trong quá trình làm việc để tránh mất dữ liệu."
+          "caption": "Nhấn Ctrl + S để lưu nhanh file hiện tại;\nNhấn F12 để mở hộp thoại Save As lưu thành file mới.\nMẹo: Thường xuyên nhấn Ctrl + S trong quá trình làm việc để tránh mất dữ liệu."
         },
         {
           "src": "c00_b01_13.webp",
@@ -96,14 +93,7 @@
           "src": "c00_b01_16.webp",
           "caption": "Thao tác : lui về trước 1 thao tác. Tiến tới trước 1 thào tác đã lui"
         }
-      ],
-      "content": [
-        "Tạo file Excel mới nhanh chóng bằng tổ hợp phím Ctrl + N.",
-        "Lưu file hiện tại bằng Ctrl + S hoặc tạo bản sao mới với F12 (Save As).",
-        "Quản lý linh hoạt các sheet: thêm, đổi tên, tô màu tab và di chuyển.",
-        "Phân biệt rõ dữ liệu chữ (căn trái) và số (căn phải) trong bảng tính."
-      ],
-      "note": "Sử dụng F12 khi muốn tạo bản sao lưu mà vẫn giữ nguyên file gốc."
+      ]
     }
   ]
 }
