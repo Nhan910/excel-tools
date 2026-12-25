@@ -8,26 +8,25 @@
       "images": [
         {
           "src": "c00_b02_01.webp",
-          "caption": "thao tác Cut & Paste để di chuyển dữ liệu từ B2:C3 sang E2:F3"
+          "caption": "Cut & Paste để di chuyển dữ liệu từ B2:C3 sang E2:F3"
         },
         {
           "src": "c00_b02_02.webp",
-          "caption": "thao tác Copy & Paste để nhân bản dữ liệu sang vị trí mới"
+          "caption": "Copy & Paste để nhân bản dữ liệu sang vị trí mới"
         },
         {
           "src": "c00_b02_03.webp",
-          "caption": "dán giá trị bằng Paste Values (123) để chuyển công thức thành số cứng"
+          "caption": "Dán giá trị bằng Paste Values (123) để chuyển công thức thành giá trị cứng"
         },
         {
           "src": "c00_b02_04.webp",
-          "caption": "hoán đổi bảng dữ liệu dọc thành ngang hay ngược lại bằng Transpose"
+          "caption": "Hoán đổi bảng dữ liệu dọc thành ngang hay ngược lại bằng Transpose"
         },
         {
           "src": "c00_b02_05.webp",
-          "caption": "sử dụng Format Painter để sao chép định dạng"
+          "caption": "Format Painter để sao chép định dạng"
         }
-      ],
-      "note": "Sử dụng Paste Values (123) giúp tránh lỗi #REF! khi xóa hoặc thay đổi dữ liệu của bảng nguồn."
+      ]
     },
     {
       "title": "Font chữ và căn chỉnh",
@@ -72,27 +71,26 @@
           "src": "c00_b02_15.webp",
           "caption": "Xoay hướng chữ trong ô với Orientation"
         }
-      ],
-      "note": "Nên sử dụng các phông chữ chuẩn văn phòng như Calibri, Arial hoặc Times New Roman với cỡ 11 - 13 để dễ đọc."
+      ]
     },
     {
       "title": "Định dạng số và ngày tháng cơ bản trong Excel",
       "images": [
         {
           "src": "c00_b02_16.webp",
-          "caption": "thao tác dùng nút Comma Style để phân tách hàng nghìn cho số lớn"
+          "caption": "Dùng nút Comma Style để phân tách hàng nghìn cho số lớn"
         },
         {
           "src": "c00_b02_17.webp",
-          "caption": "thao tác tăng giảm số chữ số thập phân"
+          "caption": "Tăng giảm số chữ số thập phân"
         },
         {
           "src": "c00_b02_18.webp",
-          "caption": "định dạng tỷ lệ phần trăm với Percent Style"
+          "caption": "Tỷ lệ phần trăm với Percent Style"
         },
         {
           "src": "c00_b02_19.webp",
-          "caption": "chuyển đổi số sê-ri thành định dạng ngày tháng chuẩn Short Date"
+          "caption": "Chuyển đổi số sê-ri thành định dạng ngày tháng chuẩn Short Date"
         },
         {
           "src": "c00_b02_20.webp",
@@ -102,8 +100,7 @@
           "src": "c00_b02_21.webp",
           "caption": "Định dạng có điều kiện trùng nhau"
         }
-      ],
-      "note": "Nhập đúng số thập phân (ví dụ: 0.75) trước khi bấm nút % để tránh bị nhân lên 100 lần."
+      ]
     }
   ]
 }
