@@ -899,8 +899,8 @@
       "content": [
         "Dùng để tách một hoặc nhiều ký tự từ phía bên trái của một chuỗi văn bản."
       ],
-      "syntax": "=LEFT(text, num_chars)",
-      "note": "text là ô chứa chuỗi gốc num_chars là số ký tự muốn lấy tính từ bên trái sang."
+      "syntax": "=LEFT(text, [num_chars])",
+      "note": "text (bắt buộc) Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép\n[num_chars] (tùy chọn) là số ký tự muốn lấy tính từ bên trái sang. Nếu bỏ trống, Excel mặc định lấy 1 ký tự cuối cùng."
     },
     {
       "title": "Thực hành: Hàm LEFT",
@@ -936,7 +936,7 @@
         "Dùng để trích xuất một hoặc nhiều ký tự nằm ở phía bên phải của chuỗi văn bản."
       ],
       "syntax": "=RIGHT(text, num_chars)",
-      "note": "Kết quả trả về của hàm RIGHT luôn có định dạng kiểu Text (chuỗi văn bản), ngay cả khi các ký tự được tách ra là các chữ số."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép\n[num_chars] (tùy chọn): Số ký tự muốn lấy tính từ bên phải sang. Nếu bỏ trống, Excel mặc định lấy 1 ký tự cuối cùng."
     },
     {
       "title": "Thực hành: Hàm RIGHT",
