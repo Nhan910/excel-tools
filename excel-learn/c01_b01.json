@@ -894,16 +894,13 @@
     {
       "title": "Hàm LEFT (lấy từ bên trái vào)",
       "images": [
-        {
-          "src": "c01_b01_03.webp",
-          "caption": "Minh họa cách sử dụng hàm LEFT để tách mã tỉnh từ mã đơn hàng trong Excel"
-        }
+        "c01_b01_03.webp"
       ],
       "content": [
         "Dùng để tách một hoặc nhiều ký tự từ phía bên trái của một chuỗi văn bản."
       ],
       "syntax": "=LEFT(text, num_chars)",
-      "note": "text là ô chứa chuỗi gốc, num_chars là số ký tự muốn lấy tính từ bên trái sang."
+      "note": "text là ô chứa chuỗi gốc num_chars là số ký tự muốn lấy tính từ bên trái sang."
     },
     {
       "title": "Thực hành: Hàm LEFT",
@@ -933,10 +930,7 @@
     {
       "title": "Hàm Right (lấy từ bên phải vào)",
       "images": [
-        {
-          "src": "c01_b01_04.webp",
-          "caption": "Minh họa cách dùng hàm RIGHT để tách 4 ký tự năm sản xuất từ mã sản phẩm."
-        }
+        "c01_b01_04.webp"
       ],
       "content": [
         "Dùng để trích xuất một hoặc nhiều ký tự nằm ở phía bên phải của chuỗi văn bản."
