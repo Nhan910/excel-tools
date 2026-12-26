@@ -810,7 +810,7 @@
       "rows": [
         [
           1,
-          "090.123.456",
+          "190.123.456",
           "Đổi tất cả dấu chấm '.' thành gạch ngang '-'",
           ""
         ],
@@ -865,7 +865,7 @@
       "rows": [
         [
           1,
-          "0901234567",
+          1901234567,
           "Che 4 số giữa (từ vị trí 4, thay 4 ký tự bằng '****')",
           ""
         ],
@@ -897,10 +897,11 @@
         "c01_b01_03.webp"
       ],
       "content": [
-        "Dùng để tách một hoặc nhiều ký tự từ phía bên trái của một chuỗi văn bản."
+        "Dùng để tách một hoặc nhiều ký tự từ phía bên trái của một chuỗi văn bản.",
+        "Mẹo ghi nhớ: LEFT là bên TRÁI → Lấy ký tự từ bên trái chuỗi đi vào."
       ],
       "syntax": "=LEFT(text, [num_chars])",
-      "note": "text (bắt buộc) Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép\n[num_chars] (tùy chọn) là số ký tự muốn lấy tính từ bên trái sang. Nếu bỏ trống, Excel mặc định lấy 1 ký tự cuối cùng."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép\n[num_chars] (tùy chọn): Số ký tự muốn lấy tính từ bên trái sang. Nếu bỏ trống, Excel mặc định lấy 1 ký tự cuối cùng"
     },
     {
       "title": "Thực hành: Hàm LEFT",
@@ -933,10 +934,11 @@
         "c01_b01_04.webp"
       ],
       "content": [
-        "Dùng để trích xuất một hoặc nhiều ký tự nằm ở phía bên phải của chuỗi văn bản."
+        "Dùng để trích xuất một hoặc nhiều ký tự nằm ở phía bên phải của chuỗi văn bản.",
+        "Mẹo ghi nhớ: RIGHT là bên PHẢI → Lấy ký tự từ bên phải chuỗi đi vào."
       ],
       "syntax": "=RIGHT(text, num_chars)",
-      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép\n[num_chars] (tùy chọn): Số ký tự muốn lấy tính từ bên phải sang. Nếu bỏ trống, Excel mặc định lấy 1 ký tự cuối cùng."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép .\n[num_chars] (tùy chọn): Số ký tự muốn lấy tính từ bên phải sang. Nếu bỏ trống, Excel mặc định lấy 1 ký tự cuối cùng"
     },
     {
       "title": "Thực hành: Hàm RIGHT",
@@ -945,8 +947,7 @@
         "table_3",
         "table_4"
       ],
-      "content": "Dùng hàm RIGHT để tách 4 ký tự năm sản xuất ở bên phải từ cột mã sản phẩm vào vùng D6:D9.",
-      "note": "Đảm bảo đối số thứ hai của hàm RIGHT là số nguyên dương tương ứng với số ký tự cần lấy từ phải sang.",
+      "content": "Nhiệm vụ : tách 4 ký tự năm sản xuất ở bên phải từ cột mã sản phẩm vào vùng D6:D9.",
       "focusRange": "D6:D9",
       "gradeRange": "D6:D9",
       "hint": "Đứng tại ô D6, nhập công thức =RIGHT(ô cần xử lý, số lượng ký tự cần lấy) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D9.",
@@ -964,17 +965,14 @@
     {
       "title": "Hàm MID (Tách ký tự ở giữa chuỗi)",
       "images": [
-        {
-          "src": "c01_b01_05.webp",
-          "caption": "Minh họa cách dùng hàm MID để tách kích cỡ (Size) từ giữa mã sản phẩm"
-        }
+        "c01_b01_05.webp"
       ],
       "content": [
-        "Dùng để trích xuất một chuỗi con nằm ở vị trí bất kỳ bên trong chuỗi văn bản gốc.",
-        "Rất hữu ích khi cần lấy mã số, ký tự phân loại nằm ở giữa."
+        "Dùng để tách các ký tự ở giữa chuỗi",
+        "Mẹo ghi nhớ: MID viết tắt của MIDDLE (Ở giữa) → Chọn bắt đầu từ đâu và lấy mấy ký tự"
       ],
       "syntax": "=MID(text, start_num, num_chars)",
-      "note": "start_num là vị trí bắt đầu tính từ trái sang (ký tự đầu tiên là 1), num_chars là số lượng ký tự cần lấy."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép\nstart_num (bắt buộc): Vị trí ký tự bắt đầu muốn lấy (tính từ bên trái sang, bắt đầu từ 1).\nnum_chars (bắt buộc): Số lượng ký tự muốn lấy tính từ start_num."
     },
     {
       "title": "Thực hành: Hàm MID tách chuỗi giữa",
@@ -983,8 +981,7 @@
         "table_5",
         "table_6"
       ],
-      "content": "Sử dụng hàm MID để tách các ký tự nằm ở giữa chuỗi văn bản theo vị trí bắt đầu và số lượng ký tự xác định trong bảng dữ liệu.",
-      "note": "Xác định chính xác vị trí ký tự bắt đầu đếm từ bên trái (kể cả dấu gạch ngang) và số lượng ký tự cần lấy.",
+      "content": "Nhiệm vụ: tách lấy ký tự thứ 4",
       "focusRange": "D6:D9",
       "gradeRange": "D6:D9",
       "hint": "Đứng tại ô cần làm, nhập công thức =MID(ô chứa chuỗi, vị trí bắt đầu, số lượng ký tự cần lấy) rồi nhấn Enter, sau đó kéo công thức xuống các ô bên dưới.",
@@ -1002,16 +999,14 @@
     {
       "title": "Hàm LEN (đếm số lượng ký tự)",
       "images": [
-        {
-          "src": "c01_b01_06.webp",
-          "caption": "Minh họa cách sử dụng hàm LEN để đếm số ký tự của mã nhân viên bao gồm cả dấu gạch ngang và khoảng trắng"
-        }
+        "c01_b01_06.webp"
       ],
       "content": [
-        "Dùng để đo tổng độ dài chuỗi văn bản, bao gồm chữ cái, số, ký tự đặc biệt và khoảng trắng."
+        "Dùng để đo tổng độ dài chuỗi văn bản.",
+        "Mẹo ghi nhớ: LEN viết tắt từ LENGTH (Độ dài) → Dùng để đo độ dài chuỗi"
       ],
       "syntax": "=LEN(text)",
-      "note": "Hàm LEN đếm tất cả các ký tự, kể cả khoảng trắng thừa ở đầu hoặc cuối chuỗi."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép"
     },
     {
       "title": "Thực hành Hàm Len",
@@ -1020,7 +1015,7 @@
         "table_7",
         "table_8"
       ],
-      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Nhiệm vu: đếm có bao nhiêu ký tự tại vào D6:D13",
       "focusRange": "D6:D13",
       "gradeRange": "D6:D13",
       "hint": "Đứng tại ô D6, nhập công thức =LEN(ô cần đếm ký tự) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
@@ -1041,17 +1036,14 @@
     {
       "title": "Hàm FIND (tìm vị trí ký tự có phân biệt hoa thường)",
       "images": [
-        {
-          "src": "c01_b01_07.webp",
-          "caption": "Giao diện Excel minh họa cách sử dụng hàm FIND để tìm vị trí khoảng trắng và chữ cái trong chuỗi"
-        }
+        "c01_b01_07.webp"
       ],
       "content": [
-        "Dùng để tìm vị trí xuất hiện của một ký tự hoặc chuỗi ký tự trong văn bản.",
-        "Rất hữu ích khi kết hợp với các hàm tách chuỗi (LEFT, RIGHT, MID) để xử lý dữ liệu động."
+        "Dùng để tìm vị trí của một ký tự hoặc chuỗi con (đếm từ trái sang) và CÓ phân biệt chữ HOA / chữ thường",
+        "Mẹo ghi nhớ: FIND là TÌM KIẾM KHẮT KHE → Trả về vị trí ký tự, phân biệt rõ chữ HOA và chữ thường (\"A\" khác \"a\")."
       ],
       "syntax": "=FIND(find_text, within_text, [start_num])",
-      "note": "Hàm FIND phân biệt chữ HOA và chữ thường. Nếu không tìm thấy ký tự, hàm sẽ trả về lỗi #VALUE!"
+      "note": "find_text (bắt buộc): Ký tự hoặc chuỗi cần tìm.\nwithin_text (bắt buộc): Ô chứa chuỗi gốc cần tìm kiếm.\n[start_num] (tùy chọn): Vị trí bắt đầu tìm (mặc định là 1)."
     },
     {
       "title": "Thực hành Hàm Find",
@@ -1060,7 +1052,7 @@
         "table_9",
         "table_10"
       ],
-      "content": "Tại cột Công thức của bạn (vùng D6:D8), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Nhiệm vụ tìm kiếm dấu \" \" vào (vùng D6:D8).",
       "focusRange": "D6:D8",
       "gradeRange": "D6:D8",
       "hint": "Đứng tại ô D6, nhập công thức =FIND(ký tự cần tìm, văn bản cần xử lý, vị trí bắt đầu tìm) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D8.",
@@ -1076,17 +1068,14 @@
     {
       "title": "Hàm SEARCH – Tìm vị trí ký tự (Không phân biệt hoa thường)",
       "images": [
-        {
-          "src": "c01_b01_08.webp",
-          "caption": "Giao diện Excel minh họa hàm SEARCH tìm vị trí ký tự không phân biệt hoa thường trong mã đơn hàng."
-        }
+        "c01_b01_08.webp"
       ],
       "content": [
-        "Dùng để tìm vị trí xuất hiện của một ký tự hoặc chuỗi ký tự trong văn bản.",
-        "Khác với FIND, hàm SEARCH hoàn toàn không phân biệt chữ hoa và chữ thường ('A' và 'a' được coi là giống nhau)."
+        "để tìm vị trí của một ký tự hoặc chuỗi con (đếm từ trái sang) và KHÔNG phân biệt chữ HOA / chữ thường",
+        "Mẹo ghi nhớ: SEARCH là TRA CỨU DỄ TÍNH → Trả về vị trí ký tự, không phân biệt chữ HOA hay chữ thường.Hỗ trợ ký tự đại diện (*, ?) trong quá trình tìm kiếm."
       ],
       "syntax": "=SEARCH(find_text, within_text, [start_num])",
-      "note": "SEARCH = TRA CỨU DỄ TÍNH, hỗ trợ ký tự đại diện (*, ?) trong quá trình tìm kiếm."
+      "note": "find_text (bắt buộc): Ký tự hoặc chuỗi cần tìm.\nwithin_text (bắt buộc): Ô chứa chuỗi gốc cần tìm kiếm.\n[start_num] (tùy chọn): Vị trí bắt đầu tìm (mặc định là 1)."
     },
     {
       "title": "Thực hành hàm search",
@@ -1095,7 +1084,7 @@
         "table_11",
         "table_12"
       ],
-      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Nhiệm vụ tìm vị trí ký tự chữ \"a\" vào (vùng D6:D13)",
       "focusRange": "D6:D13",
       "gradeRange": "D6:D13",
       "hint": "Đứng tại ô D6, nhập công thức =SEARCH(ký tự cần tìm, văn bản cần xử lý, vị trí bắt đầu tìm) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
@@ -1116,17 +1105,14 @@
     {
       "title": "Hàm TRIM (xoá khoảng trắng)",
       "images": [
-        {
-          "src": "c01_b01_09.webp",
-          "caption": "Minh họa cách sử dụng hàm TRIM để làm sạch khoảng trắng thừa trong bảng dữ liệu họ tên"
-        }
+        "c01_b01_09.webp"
       ],
       "content": [
-        "Dùng để xóa bỏ các khoảng trắng thừa ở đầu, ở cuối chuỗi văn bản.",
-        "Tự động chuẩn hóa các khoảng trắng ở giữa các từ về chuẩn duy nhất 1 dấu cách."
+        "Dùng để xóa toàn bộ khoảng trắng thừa trong chuỗi văn bản",
+        "Mẹo ghi nhớ: TRIM nghĩa là CẮT TỈA → Dùng để cắt tỉa sạch sẽ các khoảng trắng thừa trong chuỗi."
       ],
       "syntax": "=TRIM(text)",
-      "note": "Rất hữu ích khi làm sạch dữ liệu họ tên hoặc mã nhân sự copy từ các nguồn khác có lẫn nhiều dấu cách."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép (ví dụ: B3 hoặc \"  Nguyễn   An  \")"
     },
     {
       "title": "Thực hành Hàm trim",
@@ -1135,7 +1121,7 @@
         "table_13",
         "table_14"
       ],
-      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Nhiệm vụ xoá khoảng trống thừa (vùng D6:D13)",
       "focusRange": "D6:D13",
       "gradeRange": "D6:D13",
       "hint": "Đứng tại ô D6, nhập công thức =TRIM(ô văn bản cần xóa khoảng trắng thừa) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
@@ -1156,17 +1142,14 @@
     {
       "title": "Hàm UPPER (viết hoa toàn bộ)",
       "images": [
-        {
-          "src": "c01_b01_10.webp",
-          "caption": "Minh họa cách sử dụng hàm UPPER để chuyển đổi chuỗi văn bản thường thành chữ in hoa."
-        }
+        "c01_b01_10.webp"
       ],
       "content": [
-        "Dùng để chuyển đổi toàn bộ các ký tự chữ cái trong chuỗi văn bản thành chữ IN HOA.",
-        "Giúp chuẩn hóa dữ liệu họ tên, mã sản phẩm hoặc tiêu đề một cách đồng bộ và nhanh chóng."
+        "Dùng để chuyển toàn bộ chữ cái trong chuỗi thành CHỮ IN HOA.",
+        "Mẹo ghi nhớ: UPPER nghĩa là TRÊN / CAO → Đưa toàn bộ chữ lên thành CHỮ IN HOA"
       ],
       "syntax": "=UPPER(text)",
-      "note": "UPPER nghĩa là trên / hoa, giúp nhớ ngay chức năng đưa toàn bộ chữ cái lên thành chữ IN HOA."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép"
     },
     {
       "title": "Thực hành Hàm Upper",
@@ -1175,7 +1158,7 @@
         "table_15",
         "table_16"
       ],
-      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Nhiệm vụ: chuyển toàn bộ thành chử Hoa toàn bộ (vùng D6:D13)",
       "focusRange": "D6:D13",
       "gradeRange": "D6:D13",
       "hint": "Đứng tại ô D6, nhập công thức =UPPER(ô văn bản) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
@@ -1196,17 +1179,14 @@
     {
       "title": "Hàm lower (viết thường toàn bộ)",
       "images": [
-        {
-          "src": "c01_b01_11.webp",
-          "caption": "Minh họa bảng dữ liệu sử dụng hàm LOWER để chuyển đổi chữ in hoa thành chữ in thường ở cột kết quả."
-        }
+        "c01_b01_11.webp"
       ],
       "content": [
-        "Dùng để chuyển đổi toàn bộ ký tự chữ cái trong chuỗi văn bản thành chữ in thường.",
-        "Các ký tự là số hoặc ký tự đặc biệt được giữ nguyên."
+        "Dùng để chuyển toàn bộ chữ cái trong chuỗi thành chữ in thường.",
+        "Mẹo ghi nhớ: LOWER nghĩa là DƯỚI / THẤP → Hạ toàn bộ chữ xuống thành chữ in thường"
       ],
       "syntax": "=LOWER(text)",
-      "note": "LOWER = DƯỚI / THẤP → Nhớ ngay chức năng hạ chữ xuống thành chữ in thường."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép"
     },
     {
       "title": "Thực hành hàm lower",
@@ -1215,7 +1195,7 @@
         "table_17",
         "table_18"
       ],
-      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Nhiệm vụ chuyển thành chử thường (vùng D6:D13)",
       "focusRange": "D6:D13",
       "gradeRange": "D6:D13",
       "hint": "Đứng tại ô D6, nhập công thức =LOWER(ô văn bản) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
@@ -1236,17 +1216,14 @@
     {
       "title": "Hàm PROPER (Viết hoa chữ cái đầu mỗi từ)",
       "images": [
-        {
-          "src": "c01_b01_12.webp",
-          "caption": "Minh họa cách sử dụng hàm PROPER để chuẩn hóa danh sách họ tên."
-        }
+        "c01_b01_12.webp"
       ],
       "content": [
-        "Dùng để chuẩn hóa chuỗi văn bản bằng cách viết hoa chữ cái đầu tiên của mỗi từ và viết thường các chữ cái còn lại.",
-        "Rất hữu ích khi cần làm sạch và chuẩn hóa danh sách Họ và Tên bị nhập lộn xộn chữ hoa và chữ thường."
+        "Dùng để viết hoa chữ cái đầu của mỗi từ",
+        "Mẹo ghi nhớ: PROPER nghĩa là CHUẨN MỰC / ĐÚNG CÁCH → Viết hoa chữ cái đầu mỗi từ cho chuẩn đẹp như tên riêng."
       ],
       "syntax": "=PROPER(text)",
-      "note": "PROPER nghĩa là CHUẨN MỰC / ĐÚNG CÁCH -> Tự động định dạng tên riêng cực kỳ nhanh chóng."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép"
     },
     {
       "title": "Thực hành hàm proper",
@@ -1255,7 +1232,7 @@
         "table_19",
         "table_20"
       ],
-      "content": "Tại cột Công thức của bạn (vùng D6:D13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Nhiệm vụ viết hoá từng chữ cái đầu mỗi từ tại (vùng D6:D13).",
       "focusRange": "D6:D13",
       "gradeRange": "D6:D13",
       "hint": "Đứng tại ô D6, nhập công thức =PROPER(ô văn bản) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D13.",
@@ -1278,19 +1255,17 @@
       "images": [
         {
           "src": "c01_b01_13.webp",
-          "caption": "Minh họa cách sử dụng hàm CONCAT để nối mã sản phẩm và năm với ký tự phân cách"
+          "caption": "Concatenate dùng cho bản củ. Hiện tại đã thay thế thành concat"
         },
-        {
-          "src": "c01_b01_14.webp",
-          "caption": "Minh họa cách sử dụng toán tử & để ghép cột Họ và Tên kèm dấu cách"
-        }
+        "c01_b01_14.webp"
       ],
       "content": [
-        "Sử dụng toán tử & để nối nhanh các ô dữ liệu hoặc chuỗi văn bản với nhau.",
-        "Sử dụng hàm CONCAT hoặc CONCATENATE để kết hợp nhiều ô và chuỗi trong một hàm duy nhất."
+        "để nối nhiều ô hoặc nhiều chuỗi văn bản lại thành một chuỗi liền nhau",
+        "Có thể dùng toán tử & để thay đổi cách viết",
+        "Mẹo ghi nhớ: CONCAT nghĩa là NỐI LIỀN → Dùng nối nhiều ô hoặc cả vùng ô lại với nhau cho gọn."
       ],
       "syntax": "=CONCAT(text1, text2, ...)",
-      "note": "Các ký tự văn bản hoặc khoảng trắng bổ sung khi nối phải được đặt trong dấu ngoặc kép \" \"."
+      "note": "text1 (bắt buộc): Ô, vùng ô hoặc chuỗi văn bản đầu tiên cần nối (ví dụ: B3 hoặc \"AO\").\n[text2], ... (tùy chọn): Các ô, vùng ô hoặc chuỗi văn bản tiếp theo muốn nối (có thể nối tối đa 254 mục)."
     },
     {
       "title": "Thực hành Hàm nối văn bản",
@@ -1299,7 +1274,7 @@
         "table_21",
         "table_22"
       ],
-      "content": "Tại cột Công thức của bạn (vùng E6:E13), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Nhiệm vụ nối cột B và cột C lại với nhau",
       "focusRange": "E6:E13",
       "gradeRange": "E6:E13",
       "hint": "Đứng tại ô E6, nhập công thức tính toán từ các ô dữ liệu tương ứng rồi nhấn Enter, sau đó kéo xuống hết vùng E6:E13.",
@@ -1320,17 +1295,14 @@
     {
       "title": "Hàm SUBSTITUTE (tìm và thay thế theo văn bản)",
       "images": [
-        {
-          "src": "c01_b01_15.webp",
-          "caption": "Minh họa cách dùng hàm SUBSTITUTE với 3 tham số (thay thế tất cả dấu chấm thành dấu gạch ngang) và 4 tham số (chỉ thay thế dấu chấm thứ 2)."
-        }
+        "c01_b01_15.webp"
       ],
       "content": [
-        "Dùng để tìm kiếm và thay thế một chuỗi ký tự bằng chuỗi ký tự mới bên trong một văn bản.",
-        "Có thể thay thế tất cả các vị trí xuất hiện hoặc chỉ định rõ lần xuất hiện thứ mấy cần thay đổi."
+        "Dùng để tìm và thay thế một chuỗi văn bản cũ bằng một chuỗi mới (có phân biệt chữ HOA / chữ thường)",
+        "Mẹo ghi nhớ: SUBSTITUTE nghĩa là THAY THẾ THEO NỘI DUNG → Cứ thấy chữ cũ là đổi thành chữ mới"
       ],
       "syntax": "=SUBSTITUTE(text, old_text, new_text, [instance_num])",
-      "note": "Bỏ trống tham số cuối (instance_num) để thay thế tất cả các ký tự tìm thấy. Điền số N để chỉ thay thế lần xuất hiện thứ N."
+      "note": "text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép\nold_text (bắt buộc): Ký tự hoặc chuỗi cũ muốn tìm để thay thế\nnew_text (bắt buộc): Ký tự hoặc chuỗi mới sẽ thay vào chỗ của old_text\n[instance_num] (tùy chọn): Lần xuất hiện thứ mấy của old_text mà bạn muốn thay thế. Nếu bỏ trống, Excel sẽ thay thế tất cả các lần xuất hiện."
     },
     {
       "title": "Thực hành Hàm SUBSTITUTE",
@@ -1339,14 +1311,14 @@
         "table_23",
         "table_24"
       ],
-      "content": "Tại cột Công thức của bạn (vùng D6:D9), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Thay thế toàn bộ dấu \".\" thành dấu gạch",
       "focusRange": "D6:D9",
       "gradeRange": "D6:D9",
       "hint": "Đứng tại ô D6, nhập công thức =SUBSTITUTE(ô văn bản, chuỗi cũ, chuỗi mới) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D9.",
       "answer": {
         "formula": "=SUBSTITUTE(B6,\".\",\"-\")",
         "expected": [
-          "090-123-456",
+          "190-123-456",
           "HN-2025-A",
           "áo-thun đỏ",
           "SP_01-VN"
@@ -1356,17 +1328,14 @@
     {
       "title": "Hàm Replace (tìm và thay thế theo vị trí)",
       "images": [
-        {
-          "src": "c01_b01_16.webp",
-          "caption": "Minh họa cách dùng hàm REPLACE để ẩn 4 số giữa của số điện thoại thành dấu hoa thị"
-        }
+        "c01_b01_16.webp"
       ],
       "content": [
-        "Dùng để thay thế một phần chuỗi văn bản dựa vào vị trí bắt đầu và số lượng ký tự cần thay.",
-        "Thường ứng dụng để ẩn thông tin nhạy cảm như che số điện thoại, số CCCD hoặc mã định danh."
+        "để thay thế một phần chuỗi văn bản dựa theo vị trí (tính từ bên trái sang)",
+        "Mẹo ghi nhớ: REPLACE là THAY THẾ THEO VỊ TRÍ → Biết rõ từ vị trí mấy và độ dài bao nhiêu thì dùng"
       ],
       "syntax": "=REPLACE(old_text, start_num, num_chars, new_text)",
-      "note": "REPLACE thay thế dựa vào VỊ TRÍ, khác với SUBSTITUTE thay thế dựa vào NỘI DUNG chữ."
+      "note": "old_text (bắt buộc): Ô chứa chuỗi gốc hoặc văn bản đặt trong dấu ngoặc kép \nstart_num (bắt buộc): Vị trí ký tự bắt đầu muốn thay thế \nnum_chars (bắt buộc): Số lượng ký tự của chuỗi cũ muốn xóa/thay thế tính từ start_num.\nnew_text (bắt buộc): Chuỗi văn bản mới sẽ chèn vào vị trí đó"
     },
     {
       "title": "Thực hành Hàm Replace",
@@ -1375,14 +1344,14 @@
         "table_25",
         "table_26"
       ],
-      "content": "Tại cột Công thức của bạn (vùng D6:D9), hãy viết công thức để tính kết quả dựa trên bảng \"BẢNG 2\".",
+      "content": "Nhiệm vụ thay thế 4 kí tự tại vị trí 4-5-6-7 thành dầu *",
       "focusRange": "D6:D9",
       "gradeRange": "D6:D9",
       "hint": "Đứng tại ô D6, nhập công thức =REPLACE(các tham số phù hợp theo yêu cầu) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D9.",
       "answer": {
         "formula": "=REPLACE(B6,4,4,\"****\")",
         "expected": [
-          "090****567",
+          "190****567",
           "HN-****-A",
           "SP-****",
           "AO-****N"
