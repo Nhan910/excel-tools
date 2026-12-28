@@ -1,0 +1,371 @@
+{
+  "id": "c01_b05",
+  "group": "intermediate",
+  "title": "Bài 5 Bài tập xử lý chuỗi 3 ( bonus )",
+  "tables": [
+    {
+      "id": "table_1",
+      "isPrivate": 0,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 2: TÁCH MÃ HÀNG, ĐỔI TÊN TIẾNG VIỆT, KHU VỰC & SỐ LƯỢNG"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm, dòng 15) của từng cột rồi KÉO XUỐNG dòng 34."
+        ],
+        [
+          "🧩 Hàm sử dụng: LEFT, MID, RIGHT, FIND, LEN, SUBSTITUTE, VALUE"
+        ]
+      ]
+    },
+    {
+      "id": "table_2",
+      "isPrivate": 0,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "I. DANH SÁCH CÂU HỎI (Mỗi câu 1 cột công thức bên dưới)",
+        "I. DANH SÁCH CÂU HỎI (Mỗi câu 1 cột công thức bên dưới)"
+      ],
+      "rows": [
+        [
+          "Câu",
+          "Yêu cầu thực hành"
+        ],
+        [
+          "Câu 1",
+          "Tách TÊN HÀNG (trước dấu '-' đầu tiên)"
+        ],
+        [
+          "Câu 2",
+          "Đổi tên tiếng Anh sang tiếng Việt\n(milk→sữa, rice→gạo, wine→rượu, coffee→cà phê)"
+        ],
+        [
+          "Câu 3",
+          "Tách KHU VỰC (3 ký tự sau dấu '-' đầu tiên)"
+        ],
+        [
+          "Câu 4",
+          "Tách SỐ LƯỢNG cuối mã hàng (dạng SỐ thật)"
+        ]
+      ]
+    },
+    {
+      "id": "table_3",
+      "isPrivate": 0,
+      "startCell": "A13",
+      "title": "BẢNG 3",
+      "headers": [
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 34)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 34)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 34)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 34)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 34)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 34)"
+      ],
+      "rows": [
+        [
+          "STT",
+          "mã hàng",
+          "tên hàng\n(Câu 1)",
+          "đổi tên sang tiếng việt\n(Câu 2)",
+          "khu vực\n(Câu 3)",
+          "số lượng\n(Câu 4)"
+        ],
+        [
+          1,
+          "cà phê-KV1-420",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          2,
+          "gạo-KV1-12500",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          3,
+          "sữa-KV2-1600",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          4,
+          "gạo-KV2-10500",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          5,
+          "rượu-KV1-100",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          6,
+          "rượu-KV2-300",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          7,
+          "milk-KV1-2100",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          8,
+          "milk-KV1-720",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          9,
+          "rice-KV2-1700",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          10,
+          "sữa-KV2-1120",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          11,
+          "milk-KV1-900",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          12,
+          "wine-KV1-310",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          13,
+          "rice-KV2-7000",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          14,
+          "gạo-KV1-10800",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          15,
+          "rượu-KV2-600",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          16,
+          "sữa-KV2-1500",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          17,
+          "gạo-KV2-13700",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          18,
+          "coffee-KV1-600",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          19,
+          "coffee-KV2-1050",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          20,
+          "cà phê-KV2-150",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "title": "Tách TÊN HÀNG (trước dấu '-' đầu tiên)",
+      "loadTables": true,
+      "focusRange": "C15:C34",
+      "gradeRange": "C15:C34",
+      "hint": "Đứng tại ô C15, nhập công thức =LEFT(ô chứa mã hàng, FIND(\"-\", ô chứa mã hàng) - 1) rồi nhấn Enter, sau đó kéo công thức xuống hết vùng C15:C34.",
+      "answer": {
+        "formula": "=LEFT(B15,FIND(\"-\",B15)-1)",
+        "expected": [
+          "cà phê",
+          "gạo",
+          "sữa",
+          "gạo",
+          "rượu",
+          "rượu",
+          "milk",
+          "milk",
+          "rice",
+          "sữa",
+          "milk",
+          "wine",
+          "rice",
+          "gạo",
+          "rượu",
+          "sữa",
+          "gạo",
+          "coffee",
+          "coffee",
+          "cà phê"
+        ],
+        "explanation": "Hàm FIND tìm vị trí của dấu '-' đầu tiên trong mã hàng, trừ đi 1 để xác định số lượng ký tự cần lấy. Hàm LEFT lấy ra chuỗi ký tự từ bên trái với số lượng ký tự vừa tìm được, giúp tách chính xác tên hàng."
+      }
+    },
+    {
+      "title": "Đổi tên tiếng Anh sang tiếng Việt (milk→sữa, rice→gạo, wine→rượu, coffee→cà phê)",
+      "focusRange": "D15:D34",
+      "gradeRange": "D15:D34",
+      "hint": "Đứng tại ô D15, nhập công thức lồng các hàm SUBSTITUTE để thay thế lần lượt từng từ tiếng Anh thành tiếng Việt cho ô chứa mã hàng rồi nhấn Enter, sau đó kéo xuống hết vùng D15:D34.",
+      "answer": {
+        "formula": "=SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(C15,\"milk\",\"sữa\"),\"rice\",\"gạo\"),\"wine\",\"rượu\"),\"coffee\",\"cà phê\")",
+        "expected": [
+          "cà phê",
+          "gạo",
+          "sữa",
+          "gạo",
+          "rượu",
+          "rượu",
+          "sữa",
+          "sữa",
+          "gạo",
+          "sữa",
+          "sữa",
+          "rượu",
+          "gạo",
+          "gạo",
+          "rượu",
+          "sữa",
+          "gạo",
+          "cà phê",
+          "cà phê",
+          "cà phê"
+        ],
+        "explanation": "Sử dụng hàm SUBSTITUTE lồng nhau để tìm và thay thế lần lượt các từ khóa 'milk', 'rice', 'wine', 'coffee' thành các từ tiếng Việt tương ứng trong văn bản gốc."
+      }
+    },
+    {
+      "title": "Tách KHU VỰC (3 ký tự sau dấu '-' đầu tiên)",
+      "focusRange": "E15:E34",
+      "gradeRange": "E15:E34",
+      "hint": "Đứng tại ô E15, nhập công thức kết hợp =MID(ô chứa mã hàng, FIND(\"-\", ô chứa mã hàng) + 1, số lượng ký tự cần lấy) rồi nhấn Enter, sau đó kéo xuống hết vùng E15:E34.",
+      "answer": {
+        "formula": "=MID(B15,FIND(\"-\",B15)+1,3)",
+        "expected": [
+          "KV1",
+          "KV1",
+          "KV2",
+          "KV2",
+          "KV1",
+          "KV2",
+          "KV1",
+          "KV1",
+          "KV2",
+          "KV2",
+          "KV1",
+          "KV1",
+          "KV2",
+          "KV1",
+          "KV2",
+          "KV2",
+          "KV2",
+          "KV1",
+          "KV2",
+          "KV2"
+        ],
+        "explanation": "Sử dụng FIND(\"-\", B15)+1 để tìm vị trí bắt đầu lấy ký tự ngay sau dấu gạch ngang đầu tiên, kết hợp với hàm MID lấy ra 3 ký tự biểu thị khu vực."
+      }
+    },
+    {
+      "title": "Tách SỐ LƯỢNG cuối mã hàng (dạng SỐ thật)",
+      "focusRange": "F15:F34",
+      "gradeRange": "F15:F34",
+      "hint": "Đứng tại ô F15, nhập công thức kết hợp hàm chuyển đổi số, hàm cắt chuỗi MID với vị trí bắt đầu tìm bằng FIND lồng nhau và hàm tính độ dài LEN, sau đó nhấn Enter và kéo xuống hết bảng.",
+      "answer": {
+        "formula": "=VALUE(MID(B15,FIND(\"-\",B15,FIND(\"-\",B15)+1)+1,LEN(B15)))",
+        "expected": [
+          420,
+          12500,
+          1600,
+          10500,
+          100,
+          300,
+          2100,
+          720,
+          1700,
+          1120,
+          900,
+          310,
+          7000,
+          10800,
+          600,
+          1500,
+          13700,
+          600,
+          1050,
+          150
+        ],
+        "explanation": "Sử dụng hàm FIND để tìm vị trí dấu '-' thứ hai trong chuỗi mã hàng, kết hợp hàm MID để cắt lấy phần chuỗi số phía sau dấu '-' đó, sau đó dùng hàm VALUE để chuyển kết quả từ dạng chuỗi sang dạng số."
+      }
+    }
+  ]
+}
