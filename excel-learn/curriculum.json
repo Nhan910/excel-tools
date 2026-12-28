@@ -165,6 +165,40 @@
           ],
           "xp": 150,
           "status": "coming_soon"
+        },
+        {
+          "id": "c01_b04",
+          "order": 4,
+          "title": "Bài 4 Bài tập bổ sung xử lý chuôi 2(bonus)",
+          "type": "bonus",
+          "isGraded": true,
+          "tags": [
+            "LEFT",
+            "RIGHT",
+            "FIND",
+            "LEN",
+            "VALUE"
+          ],
+          "xp": 100,
+          "status": "ready"
+        },
+        {
+          "id": "c01_b05",
+          "order": 5,
+          "title": "Bài 5 Bài tập xử lý chuỗi 3 ( bonus )",
+          "type": "bonus",
+          "isGraded": true,
+          "tags": [
+            "LEFT",
+            "MID",
+            "RIGHT",
+            "FIND",
+            "LEN",
+            "SUBSTITUTE",
+            "VALUE"
+          ],
+          "xp": 100,
+          "status": "ready"
         }
       ]
     },
