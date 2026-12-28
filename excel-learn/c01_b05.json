@@ -366,6 +366,10 @@
         ],
         "explanation": "Sử dụng hàm FIND để tìm vị trí dấu '-' thứ hai trong chuỗi mã hàng, kết hợp hàm MID để cắt lấy phần chuỗi số phía sau dấu '-' đó, sau đó dùng hàm VALUE để chuyển kết quả từ dạng chuỗi sang dạng số."
       }
+    },
+    {
+      "title": "Tổng kết",
+      "content": "Được việc phết, mấy bài cắt ghép kiểu này giờ chắc không làm khó bạn được nữa đâu."
     }
   ]
 }
