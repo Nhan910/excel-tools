@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "baseUrl": "https://raw.githubusercontent.com/Nhan910/excel-tools/main/excel-learn/",
   "namingRule": {
     "lessonFile": "{id}.json",
@@ -130,25 +130,34 @@
         {
           "id": "c01_b02",
           "order": 2,
-          "title": "Bài 2: Hàm nâng cao (Advanced)",
-          "type": "advanced",
+          "title": "Bài 2: Ôn tập chủ đề Text",
+          "type": "exam",
           "isGraded": true,
           "tags": [
+            "LEFT",
+            "RIGHT",
+            "MID",
+            "LEN",
+            "FIND",
+            "SEARCH",
             "TRIM",
-            "SUBSTITUTE",
-            "VALUE",
             "UPPER",
+            "LOWER",
             "PROPER",
-            "LOWER"
+            "&",
+            "CONCAT",
+            "SUBSTITUTE",
+            "REPLACE",
+            "VALUE"
           ],
           "xp": 120,
-          "status": "coming_soon"
+          "status": "ready"
         },
         {
           "id": "c01_b03",
           "order": 3,
-          "title": "Bài 3: Ôn tập Chủ đề Text",
-          "type": "review",
+          "title": "Bài 3: bài tập bổ sung xữ lý chuỗi (bonus)",
+          "type": "bonus",
           "isGraded": true,
           "tags": [
             "Tách họ tên",
