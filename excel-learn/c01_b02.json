@@ -1,0 +1,306 @@
+{
+  "id": "c01_b02",
+  "group": "intermediate",
+  "title": "Bài 2: Ôn tập chủ đề Text 1/2",
+  "tables": [
+    {
+      "id": "table_1",
+      "isPrivate": 0,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
+        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
+        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
+        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
+        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
+        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
+        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
+        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
+        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
+          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
+          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
+          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
+          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
+          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
+          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
+          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
+          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21."
+        ],
+        [
+          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
+          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
+          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
+          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
+          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
+          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
+          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
+          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
+          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT."
+        ],
+        [
+          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
+          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
+          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
+          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
+          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
+          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
+          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
+          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
+          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)"
+        ],
+        [
+          "DỮ LIỆU GỐC (KHÔNG SỬA)",
+          "DỮ LIỆU GỐC (KHÔNG SỬA)",
+          "DỮ LIỆU GỐC (KHÔNG SỬA)",
+          "DỮ LIỆU GỐC (KHÔNG SỬA)",
+          "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)",
+          "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)",
+          "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)",
+          "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)",
+          "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)"
+        ],
+        [
+          "STT",
+          "Mã SP\n(thô)",
+          "Email\n(thô)",
+          "Ghi chú kho\n(thô)",
+          "Câu 1:\nLEFT + FIND",
+          "Câu 2:\nLEFT + FIND",
+          "Câu 3:\nMID + SEARCH",
+          "Câu 4:\nMID + FIND",
+          "Câu 5:\nCONCAT + RIGHT"
+        ],
+        [
+          1,
+          "AO-105-L",
+          "an@gmail.com",
+          "Nhap KhoA_SG",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          2,
+          "QUAN-080-M",
+          "binh@cty.vn",
+          "Xuat khoa_HN",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          3,
+          "VAY-220-S",
+          "cuong@yahoo.com",
+          "Luu KhoB_DN",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          4,
+          "AO-045-XL",
+          "dung@cty.vn",
+          "Nhap khob_SG",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          5,
+          "QUAN-150-S",
+          "hanh@gmail.com",
+          "Xuat KhoA_DN",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          6,
+          "JACKET-099-M",
+          "nam@cty.vn",
+          "Luu KHOA_HN",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_2",
+      "isPrivate": 0,
+      "startCell": "A14",
+      "title": "BẢNG 2",
+      "headers": [
+        "I. DANH SÁCH CÂU HỎI",
+        "I. DANH SÁCH CÂU HỎI"
+      ],
+      "rows": [
+        [
+          "Câu",
+          "Yêu cầu thực hành"
+        ],
+        [
+          "Câu 1",
+          "Tách Mã loại sản phẩm (phần đứng trước dấu '-' đầu tiên)"
+        ],
+        [
+          "Câu 2",
+          "Tách Tên đăng nhập Email (phần đứng trước ký tự '@')"
+        ],
+        [
+          "Câu 3",
+          "Tách phần Tên kho & Mã vùng (bắt đầu từ chữ 'kho', lấy 7 ký tự)"
+        ],
+        [
+          "Câu 4",
+          "Lấy Số lượng sau dấu '-' đầu tiên (lấy 3 ký tự số)"
+        ],
+        [
+          "Câu 5",
+          "Tạo Mã quản lý: [Mã loại]_[User Email]_[Mã vùng 2 ký tự cuối]"
+        ]
+      ]
+    },
+    {
+      "id": "table_3",
+      "isPrivate": 0,
+      "startCell": "D15",
+      "title": "BẢNG 3",
+      "headers": [
+        "Gợi ý"
+      ],
+      "rows": [
+        [
+          "LEFT + FIND"
+        ],
+        [
+          "LEFT + FIND"
+        ],
+        [
+          "MID + SEARCH"
+        ],
+        [
+          "MID + FIND"
+        ],
+        [
+          "CONCAT + RIGHT + E/F"
+        ]
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "title": "Tách Mã loại sản phẩm (phần đứng trước dấu '-' đầu tiên)",
+      "loadTables": true,
+      "focusRange": "E7:E12",
+      "gradeRange": "E7:E12",
+      "hint": "Đứng tại ô cần tính, nhập công thức =LEFT(ô chứa mã thô, FIND(\"-\", ô chứa mã thô) - 1) rồi nhấn Enter, sau đó kéo công thức xuống cho các dòng còn lại.",
+      "answer": {
+        "formula": "=LEFT(B7,FIND(\"-\",B7)-1)",
+        "expected": [
+          "AO",
+          "QUAN",
+          "VAY",
+          "AO",
+          "QUAN",
+          "JACKET"
+        ],
+        "explanation": "Dùng LEFT để lấy ký tự từ bên trái vào. Số lượng ký tự cần lấy ta dùng Hàm FIND(\"-\", B7) tìm vị trí xuất hiện của dấu '-' trong ô B7 rồi trừ đi 1 ký tự của dấu \"-\". phẩm."
+      }
+    },
+    {
+      "title": "Tách Tên đăng nhập Email (phần đứng trước ký tự '@')",
+      "focusRange": "F7:F12",
+      "gradeRange": "F7:F12",
+      "hint": "Đứng tại ô F7, nhập công thức =LEFT(ô chứa email, FIND(\"@\", ô chứa email) - 1) rồi nhấn Enter, sau đó kéo công thức xuống hết vùng F7:F12.",
+      "answer": {
+        "formula": "=LEFT(C7,FIND(\"@\",C7)-1)",
+        "expected": [
+          "an",
+          "binh",
+          "cuong",
+          "dung",
+          "hanh",
+          "nam"
+        ],
+        "explanation": "Hàm FIND(\"@\", C7) tìm vị trí của ký tự '@' trong ô C7. Trừ đi 1 để loại bỏ ký tự '@', sau đó hàm LEFT lấy số lượng ký tự tương ứng từ bên trái để trả về tên đăng nhập."
+      }
+    },
+    {
+      "title": "Tách phần Tên kho & Mã vùng (bắt đầu từ chữ 'kho', lấy 7 ký tự)",
+      "focusRange": "G7:G12",
+      "gradeRange": "G7:G12",
+      "hint": "Đứng tại ô G7, nhập công thức kết hợp hàm MID và SEARCH: =MID(ô chứa chuỗi, SEARCH(từ khóa cần tìm, ô chứa chuỗi), số lượng ký tự cần lấy) rồi nhấn Enter, sau đó kéo công thức xuống hết vùng G7:G12.",
+      "answer": {
+        "formula": "=MID(D7,SEARCH(\"kho\",D7),7)",
+        "expected": [
+          "KhoA_SG",
+          "khoa_HN",
+          "KhoB_DN",
+          "khob_SG",
+          "KhoA_DN",
+          "KHOA_HN"
+        ],
+        "explanation": "Sử dụng hàm SEARCH để tìm vị trí xuất hiện của từ khóa 'kho' trong chuỗi, sau đó dùng hàm MID cắt lấy một đoạn văn bản có độ dài 7 ký tự tính từ vị trí tìm được.Lưu ý có thể ghi nhiêu hơn 7 vì trong trường hợp này mình lây hết các ký tự từ chử \"Kho\" đảo về sau. Cho du nhập dư nó vẫn trả ra kết quả đúng."
+      }
+    },
+    {
+      "title": "Lấy Số lượng sau dấu '-' đầu tiên (lấy 3 ký tự số)",
+      "focusRange": "H7:H12",
+      "gradeRange": "H7:H12",
+      "hint": "Đứng tại ô đầu tiên của vùng thực hành, nhập công thức kết hợp =MID(ô chứa dữ liệu, FIND(ký tự cần tìm, ô chứa dữ liệu) + số lượng dịch chuyển, số ký tự cần lấy) rồi nhấn Enter, sau đó kéo công thức xuống hết bảng.",
+      "answer": {
+        "formula": "=MID(B7,FIND(\"-\",B7)+1,3)",
+        "expected": [
+          "105",
+          "080",
+          "220",
+          "045",
+          "150",
+          "099"
+        ],
+        "explanation": "Sử dụng hàm FIND để tìm vị trí dấu '-' trong chuỗi, cộng thêm 1 để xác định điểm bắt đầu của số lượng, sau đó dùng hàm MID cắt lấy 3 ký tự tiếp theo."
+      }
+    },
+    {
+      "title": "Tạo Mã quản lý: [Mã loại]_[User Email]_[Mã vùng 2 ký tự cuối]",
+      "focusRange": "I7:I12",
+      "gradeRange": "I7:I12",
+      "hint": "Đứng tại ô I7, nhập công thức tính toán từ các ô dữ liệu tương ứng rồi nhấn Enter, sau đó kéo xuống hết vùng I7:I12.",
+      "answer": {
+        "formula": "=CONCAT(E7,\"_\",F7,\"_\",RIGHT(D7,2))",
+        "expected": [
+          "AO_an_SG",
+          "QUAN_binh_HN",
+          "VAY_cuong_DN",
+          "AO_dung_SG",
+          "QUAN_hanh_DN",
+          "JACKET_nam_HN"
+        ],
+        "explanation": "bạn có thể dùng dấu & thay thế như sau =E7&\"_\"&F7&\"_\"&RIGHT(D7,2)"
+      }
+    },
+    {
+      "title": "Tổng kết",
+      "content": "Đây là bài tập dùng để ren luyện khả năng kết hợp công thức. Và giúp các bạn ôn lại các công thức đã học ở bài trước"
+    }
+  ]
+}
