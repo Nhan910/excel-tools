@@ -170,6 +170,10 @@
         ],
         "explanation": "Sử dụng hàm RIGHT để lấy các ký tự bên phải. Hàm LEN trừ đi vị trí của khoảng trắng (tìm bằng hàm FIND) cho biết chính xác số lượng ký tự cần lấy của phần đơn vị."
       }
+    },
+    {
+      "title": "Tổng kết",
+      "content": "Hay nè, ca này hơi lằng nhằng mà bạn cũng xử lý xong được là ngon rồi."
     }
   ]
 }
