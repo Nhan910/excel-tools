@@ -1,0 +1,175 @@
+{
+  "id": "c01_b04",
+  "group": "intermediate",
+  "title": "Bài 4 Bài tập bổ sung xử lý chuôi 2(bonus)",
+  "tables": [
+    {
+      "id": "table_1",
+      "isPrivate": 0,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP 1: TÁCH SỐ LƯỢNG & ĐƠN VỊ TÍNH (KHỞI ĐỘNG)"
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm, dòng 13) của từng cột rồi KÉO XUỐNG dòng 22."
+        ],
+        [
+          "🧩 Hàm sử dụng: LEFT, RIGHT, FIND, LEN, VALUE"
+        ]
+      ]
+    },
+    {
+      "id": "table_2",
+      "isPrivate": 0,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "I. DANH SÁCH CÂU HỎI (Mỗi câu 1 cột công thức bên dưới)",
+        "I. DANH SÁCH CÂU HỎI (Mỗi câu 1 cột công thức bên dưới)"
+      ],
+      "rows": [
+        [
+          "Câu",
+          "Yêu cầu thực hành"
+        ],
+        [
+          "Câu 1",
+          "Tách SỐ LƯỢNG (chuyển thành SỐ thật để tính tổng)"
+        ],
+        [
+          "Câu 2",
+          "Tách ĐƠN VỊ (chữ sau dấu cách)"
+        ]
+      ]
+    },
+    {
+      "id": "table_3",
+      "isPrivate": 0,
+      "startCell": "A11",
+      "title": "BẢNG 3",
+      "headers": [
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 13 màu vàng đậm rồi KÉO XUỐNG dòng 22)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 13 màu vàng đậm rồi KÉO XUỐNG dòng 22)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 13 màu vàng đậm rồi KÉO XUỐNG dòng 22)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 13 màu vàng đậm rồi KÉO XUỐNG dòng 22)"
+      ],
+      "rows": [
+        [
+          "STT",
+          "thông tin",
+          "số lượng\n(Câu 1)",
+          "đơn vị\n(Câu 2)"
+        ],
+        [
+          1,
+          "20 cây",
+          "",
+          ""
+        ],
+        [
+          2,
+          "9 cây",
+          "",
+          ""
+        ],
+        [
+          3,
+          "150 cây",
+          "",
+          ""
+        ],
+        [
+          4,
+          "9 bao",
+          "",
+          ""
+        ],
+        [
+          5,
+          "10 bao",
+          "",
+          ""
+        ],
+        [
+          6,
+          "125 bao",
+          "",
+          ""
+        ],
+        [
+          7,
+          "352 m",
+          "",
+          ""
+        ],
+        [
+          8,
+          "40 cuộn",
+          "",
+          ""
+        ],
+        [
+          9,
+          "5 cuộn",
+          "",
+          ""
+        ],
+        [
+          10,
+          "50 khối",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "title": "Tách SỐ LƯỢNG (chuyển thành SỐ thật để tính tổng)",
+      "loadTables": true,
+      "focusRange": "C13:C22",
+      "gradeRange": "C13:C22",
+      "hint": "Đứng tại ô C13, kết hợp hàm chuyển kiểu dữ liệu số với hàm lấy ký tự và hàm tìm kiếm vị trí ký tự khoảng trắng, sau đó nhấn Enter và kéo công thức xuống đến ô C22.",
+      "answer": {
+        "formula": "=VALUE(LEFT(B13,FIND(\" \",B13)-1))",
+        "expected": [
+          20,
+          9,
+          150,
+          9,
+          10,
+          125,
+          352,
+          40,
+          5,
+          50
+        ],
+        "explanation": "Sử dụng hàm FIND để tìm vị trí dấu cách, kết hợp LEFT để lấy các ký tự bên trái dấu cách, sau đó dùng VALUE để chuyển chuỗi kết quả thành số nguyên."
+      }
+    },
+    {
+      "title": "Tách ĐƠN VỊ (chữ sau dấu cách)",
+      "focusRange": "D13:D22",
+      "gradeRange": "D13:D22",
+      "hint": "Đứng tại ô D13, nhập công thức kết hợp hàm lấy chuỗi bên phải, hàm trừ đi vị trí tìm thấy khoảng trắng từ tổng độ dài chuỗi (ô cần xử lý, độ dài trừ vị trí dấu cách) rồi nhấn Enter, sau đó kéo xuống hết vùng D13:D22.",
+      "answer": {
+        "formula": "=RIGHT(B13,LEN(B13)-FIND(\" \",B13))",
+        "expected": [
+          "cây",
+          "cây",
+          "cây",
+          "bao",
+          "bao",
+          "bao",
+          "m",
+          "cuộn",
+          "cuộn",
+          "khối"
+        ],
+        "explanation": "Sử dụng hàm RIGHT để lấy các ký tự bên phải. Hàm LEN trừ đi vị trí của khoảng trắng (tìm bằng hàm FIND) cho biết chính xác số lượng ký tự cần lấy của phần đơn vị."
+      }
+    }
+  ]
+}
