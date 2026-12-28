@@ -241,6 +241,10 @@
         ],
         "explanation": "Công thức sử dụng hàm TRIM để xóa khoảng trắng thừa, hàm SUBSTITUTE để xóa toàn bộ khoảng trắng còn lại nhằm tính chênh lệch độ dài, từ đó xác định tổng số từ trong chuỗi."
       }
+    },
+    {
+      "title": "Tổng kết",
+      "content": "Ngon lành, vậy là quen tay với việc lồng hàm rồi đó."
     }
   ]
 }
