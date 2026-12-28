@@ -1,0 +1,246 @@
+{
+  "id": "c01_b03",
+  "group": "intermediate",
+  "title": "Bài 3: bái tập bổ sung xữ lý chuỗi (bonus)",
+  "tables": [
+    {
+      "id": "table_1",
+      "isPrivate": 0,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "headers": [
+        "BÀI TẬP NÂNG CAO: TÁCH HỌ, TÊN LÓT, TÊN (2–4 TỪ + KHOẢNG TRẮNG THỪA)",
+        "BÀI TẬP NÂNG CAO: TÁCH HỌ, TÊN LÓT, TÊN (2–4 TỪ + KHOẢNG TRẮNG THỪA)"
+      ],
+      "rows": [
+        [
+          "I. DANH SÁCH CÂU HỎI (Mỗi câu 1 cột công thức ở bảng bên dưới — Chuẩn hóa viết Hoa Đầu Từ)",
+          "I. DANH SÁCH CÂU HỎI (Mỗi câu 1 cột công thức ở bảng bên dưới — Chuẩn hóa viết Hoa Đầu Từ)"
+        ],
+        [
+          "Câu",
+          "Yêu cầu thực hành"
+        ],
+        [
+          "Câu 1",
+          "Tách HỌ (chữ đầu tiên) — chuẩn hóa viết Hoa Đầu Từ"
+        ],
+        [
+          "Câu 2",
+          "Tách TÊN chính (chữ cuối cùng) — chuẩn hóa viết Hoa Đầu Từ"
+        ],
+        [
+          "Câu 3",
+          "Tách TÊN LÓT (để trống \"\" nếu tên chỉ có 2 từ)"
+        ],
+        [
+          "Câu 4",
+          "Đếm số lượng từ"
+        ]
+      ]
+    },
+    {
+      "id": "table_2",
+      "isPrivate": 0,
+      "startCell": "A9",
+      "title": "BẢNG 2",
+      "headers": [
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
+        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)"
+      ],
+      "rows": [
+        [
+          "DỮ LIỆU GỐC (RẤT NHIỀU KHOẢNG TRẮNG THỪA)",
+          "DỮ LIỆU GỐC (RẤT NHIỀU KHOẢNG TRẮNG THỪA)",
+          "VÙNG NHẬP CÔNG THỨC (KÉO XUỐNG 15 → 24)",
+          "VÙNG NHẬP CÔNG THỨC (KÉO XUỐNG 15 → 24)",
+          "VÙNG NHẬP CÔNG THỨC (KÉO XUỐNG 15 → 24)",
+          "VÙNG NHẬP CÔNG THỨC (KÉO XUỐNG 15 → 24)"
+        ],
+        [
+          "STT",
+          "Họ và tên (thô)",
+          "Câu 1:\nHỌ",
+          "Câu 2:\nTÊN",
+          "Câu 3:\nTÊN LÓT",
+          "Câu 4\nSố từ"
+        ],
+        [
+          1,
+          "   nguyễn     an   ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          2,
+          "  TRẦN   thị    BÌNH  ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          3,
+          "   lê  hoàng   MINH    quân ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          4,
+          "  phạm    dung   ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          5,
+          " vũ   THỊ   hồng    HẠNH  ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          6,
+          "   ĐẶNG    văn   hùng  ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          7,
+          "  nguyễn   thị    MAI   anh ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          8,
+          "  bùi   ĐỨC   anh  ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          9,
+          "   HOÀNG     nam   ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          10,
+          "  đỗ   NGỌC   minh   THƯ  ",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "title": "Tách HỌ (chữ đầu tiên) — chuẩn hóa viết Hoa Đầu Từ",
+      "loadTables": true,
+      "focusRange": "C12:C21",
+      "gradeRange": "C12:C21",
+      "hint": "Đứng tại ô C12, nhập công thức kết hợp PROPER, LEFT, TRIM và FIND để tìm khoảng trắng đầu tiên, sau đó nhấn Enter và kéo công thức xuống hết vùng C12:C21.",
+      "answer": {
+        "formula": "=PROPER(LEFT(TRIM(B12),FIND(\" \",TRIM(B12))-1))",
+        "expected": [
+          "Nguyễn",
+          "Trần",
+          "Lê",
+          "Phạm",
+          "Vũ",
+          "Đặng",
+          "Nguyễn",
+          "Bùi",
+          "Hoàng",
+          "Đỗ"
+        ],
+        "explanation": "Sử dụng TRIM(B12) để làm sạch khoảng trắng thừa, hàm FIND để xác định vị trí khoảng trắng đầu tiên, hàm LEFT để lấy phần họ và hàm PROPER để chuẩn hóa viết hoa chữ cái đầu."
+      }
+    },
+    {
+      "title": "Tách TÊN chính (chữ cuối cùng) — chuẩn hóa viết Hoa Đầu Từ",
+      "focusRange": "D12:D21",
+      "gradeRange": "D12:D21",
+      "hint": "Đứng tại ô D12, nhập công thức kết hợp hàm chuẩn hóa chữ hoa, hàm loại bỏ khoảng trắng thừa, hàm cắt chuỗi bên phải và hàm thay thế ký tự rồi nhấn Enter, sau đó kéo công thức xuống các ô bên dưới.",
+      "answer": {
+        "formula": "=PROPER(TRIM(RIGHT(SUBSTITUTE(TRIM(B12),\" \",\"                                        \"),20)))",
+        "expected": [
+          "An",
+          "Bình",
+          "Quân",
+          "Dung",
+          "Hạnh",
+          "Hùng",
+          "Anh",
+          "Anh",
+          "Nam",
+          "Thư"
+        ],
+        "explanation": "Sử dụng hàm PROPER để viết hoa đầu từ, kết hợp TRIM, RIGHT, SUBSTITUTE để tìm và tách chính xác phần tên cuối cùng ra khỏi chuỗi họ tên có nhiều khoảng trắng thừa."
+      }
+    },
+    {
+      "title": "Tách TÊN LÓT (để trống \"\" nếu tên chỉ có 2 từ)",
+      "focusRange": "E12:E21",
+      "gradeRange": "E12:E21",
+      "hint": "Đứng tại ô E12, nhập công thức kết hợp hàm chuẩn hóa và trích xuất chuỗi (như PROPER, TRIM, MID, SUBSTITUTE, LEN) dựa vào ô chứa họ tên thô, sau đó nhấn Enter và kéo công thức xuống hết vùng E12:E21.",
+      "answer": {
+        "formula": "=PROPER(TRIM(MID(SUBSTITUTE(TRIM(B12),\" \",\"                                                                  \"),20,LEN(SUBSTITUTE(TRIM(B12),\" \",\"                                                                     \"))-40)))",
+        "expected": [
+          "",
+          "Thị",
+          "Hoàng Minh",
+          "",
+          "Thị Hồng",
+          "Văn",
+          "Thị Mai",
+          "Đức",
+          "",
+          "Ngọc Minh"
+        ],
+        "explanation": "Sử dụng hàm SUBSTITUTE kết hợp khoảng trắng lớn để thay thế khoảng trắng giữa các từ, dùng MID để cắt phần ở giữa (tên lót), kết hợp TRIM để xóa khoảng trắng thừa và PROPER để viết hoa chữ cái đầu."
+      }
+    },
+    {
+      "title": "Đếm số lượng từ",
+      "focusRange": "F12:F21",
+      "gradeRange": "F12:F21",
+      "hint": "Đứng tại ô F12, nhập công thức đếm tổng số ký tự của chuỗi sau khi đã loại bỏ khoảng trắng thừa, trừ đi tổng số ký tự sau khi đã thay thế tất cả khoảng trắng bằng chuỗi rỗng, sau đó cộng thêm 1 rồi nhấn Enter và kéo xuống hết vùng F12:F21.",
+      "answer": {
+        "formula": "=LEN(TRIM(B12))-LEN(SUBSTITUTE(TRIM(B12),\" \",\"\"))+1",
+        "expected": [
+          2,
+          3,
+          4,
+          2,
+          4,
+          3,
+          4,
+          3,
+          2,
+          4
+        ],
+        "explanation": "Công thức sử dụng hàm TRIM để xóa khoảng trắng thừa, hàm SUBSTITUTE để xóa toàn bộ khoảng trắng còn lại nhằm tính chênh lệch độ dài, từ đó xác định tổng số từ trong chuỗi."
+      }
+    }
+  ]
+}
