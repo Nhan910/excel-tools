@@ -8,59 +8,92 @@
       "isPrivate": 0,
       "startCell": "A1",
       "title": "BẢNG 1",
+      "merges": [
+        "B3:F3",
+        "B4:F4",
+        "B5:F5",
+        "B6:F6",
+        "B7:F7",
+        "A1:F1",
+        "A2:F2"
+      ],
       "headers": [
         "BÀI TẬP NÂNG CAO: TÁCH HỌ, TÊN LÓT, TÊN (2–4 TỪ + KHOẢNG TRẮNG THỪA)",
-        "BÀI TẬP NÂNG CAO: TÁCH HỌ, TÊN LÓT, TÊN (2–4 TỪ + KHOẢNG TRẮNG THỪA)"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "rows": [
         [
           "I. DANH SÁCH CÂU HỎI (Mỗi câu 1 cột công thức ở bảng bên dưới — Chuẩn hóa viết Hoa Đầu Từ)",
-          "I. DANH SÁCH CÂU HỎI (Mỗi câu 1 cột công thức ở bảng bên dưới — Chuẩn hóa viết Hoa Đầu Từ)"
+          "",
+          "",
+          "",
+          "",
+          ""
         ],
         [
           "Câu",
-          "Yêu cầu thực hành"
+          "Yêu cầu thực hành",
+          "",
+          "",
+          "",
+          ""
         ],
         [
           "Câu 1",
-          "Tách HỌ (chữ đầu tiên) — chuẩn hóa viết Hoa Đầu Từ"
+          "Tách HỌ (chữ đầu tiên) — chuẩn hóa viết Hoa Đầu Từ",
+          "",
+          "",
+          "",
+          ""
         ],
         [
           "Câu 2",
-          "Tách TÊN chính (chữ cuối cùng) — chuẩn hóa viết Hoa Đầu Từ"
+          "Tách TÊN chính (chữ cuối cùng) — chuẩn hóa viết Hoa Đầu Từ",
+          "",
+          "",
+          "",
+          ""
         ],
         [
           "Câu 3",
-          "Tách TÊN LÓT (để trống \"\" nếu tên chỉ có 2 từ)"
+          "Tách TÊN LÓT (để trống \"\" nếu tên chỉ có 2 từ)",
+          "",
+          "",
+          "",
+          ""
         ],
         [
           "Câu 4",
-          "Đếm số lượng từ"
+          "Đếm số lượng từ",
+          "",
+          "",
+          "",
+          ""
         ]
       ]
     },
     {
       "id": "table_2",
       "isPrivate": 0,
-      "startCell": "A9",
-      "title": "BẢNG 2",
+      "startCell": "A10",
+      "title": "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
+      "merges": [
+        "A10:B10",
+        "C10:F10"
+      ],
       "headers": [
-        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
-        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
-        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
-        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
-        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)",
-        "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 15 màu vàng đậm rồi KÉO XUỐNG dòng 24)"
+        "DỮ LIỆU GỐC (RẤT NHIỀU KHOẢNG TRẮNG THỪA)",
+        "",
+        "VÙNG NHẬP CÔNG THỨC (KÉO XUỐNG 15 → 24)",
+        "",
+        "",
+        ""
       ],
       "rows": [
-        [
-          "DỮ LIỆU GỐC (RẤT NHIỀU KHOẢNG TRẮNG THỪA)",
-          "DỮ LIỆU GỐC (RẤT NHIỀU KHOẢNG TRẮNG THỪA)",
-          "VÙNG NHẬP CÔNG THỨC (KÉO XUỐNG 15 → 24)",
-          "VÙNG NHẬP CÔNG THỨC (KÉO XUỐNG 15 → 24)",
-          "VÙNG NHẬP CÔNG THỨC (KÉO XUỐNG 15 → 24)",
-          "VÙNG NHẬP CÔNG THỨC (KÉO XUỐNG 15 → 24)"
-        ],
         [
           "STT",
           "Họ và tên (thô)",
