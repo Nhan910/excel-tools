@@ -10,14 +10,14 @@
       "title": "BẢNG 1",
       "headers": [
         "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
-        "Cột 2",
-        "Cột 3",
-        "Cột 4",
-        "Cột 5",
-        "Cột 6",
-        "Cột 7",
-        "Cột 8",
-        "Cột 9"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "rows": [
         [
@@ -44,14 +44,14 @@
         ],
         [
           "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
-          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
-          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
-          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
-          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
-          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
-          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
-          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
-          "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)"
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
         ],
         [
           "DỮ LIỆU GỐC (KHÔNG SỬA)",
@@ -150,53 +150,39 @@
       "title": "I. DANH SÁCH CÂU HỎI",
       "headers": [
         "Câu",
-        "Yêu cầu thực hành"
-      ],
-      "rows": [
-        [
-          "Câu 1",
-          "Tách Mã loại sản phẩm (phần đứng trước dấu '-' đầu tiên)"
-        ],
-        [
-          "Câu 2",
-          "Tách Tên đăng nhập Email (phần đứng trước ký tự '@')"
-        ],
-        [
-          "Câu 3",
-          "Tách phần Tên kho & Mã vùng (bắt đầu từ chữ 'kho', lấy 7 ký tự)"
-        ],
-        [
-          "Câu 4",
-          "Lấy Số lượng sau dấu '-' đầu tiên (lấy 3 ký tự số)"
-        ],
-        [
-          "Câu 5",
-          "Tạo Mã quản lý: [Mã loại]_[User Email]_[Mã vùng 2 ký tự cuối]"
-        ]
-      ]
-    },
-    {
-      "id": "table_3",
-      "isPrivate": 0,
-      "startCell": "D15",
-      "title": "BẢNG 3",
-      "headers": [
+        "Yêu cầu thực hành",
+        "",
         "Gợi ý"
       ],
       "rows": [
         [
+          "Câu 1",
+          "Tách Mã loại sản phẩm (phần đứng trước dấu '-' đầu tiên)",
+          "",
           "LEFT + FIND"
         ],
         [
+          "Câu 2",
+          "Tách Tên đăng nhập Email (phần đứng trước ký tự '@')",
+          "",
           "LEFT + FIND"
         ],
         [
+          "Câu 3",
+          "Tách phần Tên kho & Mã vùng (bắt đầu từ chữ 'kho', lấy 7 ký tự)",
+          "",
           "MID + SEARCH"
         ],
         [
+          "Câu 4",
+          "Lấy Số lượng sau dấu '-' đầu tiên (lấy 3 ký tự số)",
+          "",
           "MID + FIND"
         ],
         [
+          "Câu 5",
+          "Tạo Mã quản lý: [Mã loại]_[User Email]_[Mã vùng 2 ký tự cuối]",
+          "",
           "CONCAT + RIGHT + E/F"
         ]
       ]
