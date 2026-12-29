@@ -197,9 +197,9 @@
         ],
         [
           "Câu 5",
-          "Tạo Mã quản lý: [Mã loại]_[User Email]_[Mã vùng 2 ký tự cuối]",
+          "Tạo Mã quản lý: [Cột E]_Cột F]_[Mã vùng 2 ký tự cuối]",
           "",
-          "CONCAT + RIGHT + E/F"
+          "CONCAT + RIGHT"
         ]
       ]
     }
