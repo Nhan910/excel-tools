@@ -10,37 +10,37 @@
       "title": "BẢNG 1",
       "headers": [
         "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
-        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
-        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
-        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
-        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
-        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
-        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
-        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT",
-        "BÀI TẬP KẾT HỢP 6 HÀM TEXT — LEFT, RIGHT, MID, FIND, SEARCH, CONCAT"
+        "Cột 2",
+        "Cột 3",
+        "Cột 4",
+        "Cột 5",
+        "Cột 6",
+        "Cột 7",
+        "Cột 8",
+        "Cột 9"
       ],
       "rows": [
         [
           "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
-          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
-          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
-          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
-          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
-          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
-          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
-          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21.",
-          "Hướng dẫn: Mỗi câu là sự KẾT HỢP của 2–3 hàm. Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm) dòng 16 rồi KÉO XUỐNG dòng 21."
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
         ],
         [
           "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
-          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
-          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
-          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
-          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
-          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
-          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
-          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT.",
-          "🧩 Lồng hàm thực tế: Kết hợp LEFT/RIGHT/MID với FIND/SEARCH và nối chuỗi bằng CONCAT."
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
         ],
         [
           "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 16 màu vàng đậm rồi KÉO XUỐNG dòng 21)",
@@ -55,14 +55,14 @@
         ],
         [
           "DỮ LIỆU GỐC (KHÔNG SỬA)",
-          "DỮ LIỆU GỐC (KHÔNG SỬA)",
-          "DỮ LIỆU GỐC (KHÔNG SỬA)",
-          "DỮ LIỆU GỐC (KHÔNG SỬA)",
+          "",
+          "",
+          "",
           "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)",
-          "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)",
-          "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)",
-          "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)",
-          "VÙNG NHẬP CÔNG THỨC — KẾT HỢP HÀM (KÉO XUỐNG 16 → 21)"
+          "",
+          "",
+          "",
+          ""
         ],
         [
           "STT",
@@ -146,17 +146,13 @@
     {
       "id": "table_2",
       "isPrivate": 0,
-      "startCell": "A14",
-      "title": "BẢNG 2",
+      "startCell": "A15",
+      "title": "I. DANH SÁCH CÂU HỎI",
       "headers": [
-        "I. DANH SÁCH CÂU HỎI",
-        "I. DANH SÁCH CÂU HỎI"
+        "Câu",
+        "Yêu cầu thực hành"
       ],
       "rows": [
-        [
-          "Câu",
-          "Yêu cầu thực hành"
-        ],
         [
           "Câu 1",
           "Tách Mã loại sản phẩm (phần đứng trước dấu '-' đầu tiên)"
