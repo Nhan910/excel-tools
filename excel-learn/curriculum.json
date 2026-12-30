@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "baseUrl": "https://raw.githubusercontent.com/Nhan910/excel-tools/main/excel-learn/",
   "namingRule": {
     "lessonFile": "{id}.json",
@@ -211,19 +211,24 @@
         {
           "id": "c02_b01",
           "order": 1,
-          "title": "Bài 1: Hàm bắt buộc (Core)",
+          "title": "Bài 1: Hàm Xữ lý thời gian",
           "type": "core",
           "isGraded": true,
           "tags": [
+            "TODAY",
+            "NOW",
             "DAY",
             "MONTH",
             "YEAR",
+            "HOUR",
+            "MINUTE",
+            "SECOND",
             "DATE",
-            "TODAY",
+            "WEEKDAY",
             "EOMONTH"
           ],
           "xp": 100,
-          "status": "coming_soon"
+          "status": "ready"
         },
         {
           "id": "c02_b02",
