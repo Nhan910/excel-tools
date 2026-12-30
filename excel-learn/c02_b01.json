@@ -1,0 +1,1422 @@
+{
+  "id": "c02_b01",
+  "group": "intermediate",
+  "title": "Bài 1: Hàm Xữ lý thời gian",
+  "tables": [
+    {
+      "id": "table_1",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "BÀI TẬP 1: HÀM TODAY — Lấy ngày hiện tại",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =TODAY()   |   💡 Mẹo: TODAY = HÔM NAY → Tự cập nhật ngày hiện tại của máy tính mỗi khi mở file.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_2",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "Ngày hôm nay",
+          "Dùng hàm lấy ngày hiện tại",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_3",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "BÀI TẬP 2: HÀM NOW — Lấy ngày và giờ hiện tại",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =NOW()   |   💡 Mẹo: NOW = BÂY GIỜ → Trả về cả ngày lẫn giờ hiện tại của hệ thống.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_4",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "Thời điểm hiện tại",
+          "Lấy cả ngày và giờ hiện tại",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_5",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "BÀI TẬP 3: HÀM DAY — Tách NGÀY từ chuỗi ngày",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =DAY(serial_number)   |   💡 Mẹo: DAY = NGÀY → Trả về số ngày từ 1 đến 31.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_6",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "2026-12-29",
+          "Tách lấy con số NGÀY",
+          ""
+        ],
+        [
+          2,
+          "2026-05-01",
+          "Tách lấy con số NGÀY",
+          ""
+        ],
+        [
+          3,
+          "2026-08-15",
+          "Tách lấy con số NGÀY",
+          ""
+        ],
+        [
+          4,
+          "2024-02-29",
+          "Tách lấy con số NGÀY",
+          ""
+        ],
+        [
+          5,
+          "2025-11-20",
+          "Tách lấy con số NGÀY",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_7",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "BÀI TẬP 4: HÀM MONTH — Tách THÁNG từ chuỗi ngày",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =MONTH(serial_number)   |   💡 Mẹo: MONTH = THÁNG → Trả về số tháng từ 1 đến 12.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_8",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "2026-12-29",
+          "Tách lấy con số THÁNG",
+          ""
+        ],
+        [
+          2,
+          "2026-05-01",
+          "Tách lấy con số THÁNG",
+          ""
+        ],
+        [
+          3,
+          "2026-08-15",
+          "Tách lấy con số THÁNG",
+          ""
+        ],
+        [
+          4,
+          "2024-02-29",
+          "Tách lấy con số THÁNG",
+          ""
+        ],
+        [
+          5,
+          "2025-11-20",
+          "Tách lấy con số THÁNG",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_9",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "BÀI TẬP 5: HÀM YEAR — Tách NĂM từ chuỗi ngày",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =YEAR(serial_number)   |   💡 Mẹo: YEAR = NĂM → Trả về con số năm (VD: 2026).",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_10",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "2026-12-29",
+          "Tách lấy con số NĂM",
+          ""
+        ],
+        [
+          2,
+          "2023-05-15",
+          "Tách lấy con số NĂM",
+          ""
+        ],
+        [
+          3,
+          "2018-01-01",
+          "Tách lấy con số NĂM",
+          ""
+        ],
+        [
+          4,
+          "2020-09-02",
+          "Tách lấy con số NĂM",
+          ""
+        ],
+        [
+          5,
+          "1992-02-29",
+          "Tách lấy con số NĂM",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_11",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "BÀI TẬP 6: HÀM HOUR — Tách GIỜ từ chuỗi thời gian",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =HOUR(serial_number)   |   💡 Mẹo: HOUR = GIỜ → Trả về số giờ từ 0 đến 23.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_12",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "1899-12-30",
+          "Tách lấy số GIỜ",
+          ""
+        ],
+        [
+          2,
+          "1899-12-30",
+          "Tách lấy số GIỜ",
+          ""
+        ],
+        [
+          3,
+          "1899-12-30",
+          "Tách lấy số GIỜ",
+          ""
+        ],
+        [
+          4,
+          "1899-12-30",
+          "Tách lấy số GIỜ",
+          ""
+        ],
+        [
+          5,
+          "1899-12-30",
+          "Tách lấy số GIỜ",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_13",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "BÀI TẬP 7: HÀM MINUTE — Tách PHÚT từ chuỗi thời gian",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =MINUTE(serial_number)   |   💡 Mẹo: MINUTE = PHÚT → Trả về số phút từ 0 đến 59.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_14",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "1899-12-30",
+          "Tách lấy số PHÚT",
+          ""
+        ],
+        [
+          2,
+          "1899-12-30",
+          "Tách lấy số PHÚT",
+          ""
+        ],
+        [
+          3,
+          "1899-12-30",
+          "Tách lấy số PHÚT",
+          ""
+        ],
+        [
+          4,
+          "1899-12-30",
+          "Tách lấy số PHÚT",
+          ""
+        ],
+        [
+          5,
+          "1899-12-30",
+          "Tách lấy số PHÚT",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_15",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "BÀI TẬP 8: HÀM SECOND — Tách GIÂY từ chuỗi thời gian",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =SECOND(serial_number)   |   💡 Mẹo: SECOND = GIÂY → Trả về số giây từ 0 đến 59.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_16",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "1899-12-30",
+          "Tách lấy số GIÂY",
+          ""
+        ],
+        [
+          2,
+          "1899-12-30",
+          "Tách lấy số GIÂY",
+          ""
+        ],
+        [
+          3,
+          "1899-12-30",
+          "Tách lấy số GIÂY",
+          ""
+        ],
+        [
+          4,
+          "1899-12-30",
+          "Tách lấy số GIÂY",
+          ""
+        ],
+        [
+          5,
+          "1899-12-30",
+          "Tách lấy số GIÂY",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_17",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:E3",
+        "A2:E2",
+        "A1:E1"
+      ],
+      "headers": [
+        "BÀI TẬP 9: HÀM DATE — Ghép Năm, Tháng, Ngày thành ngày chuẩn",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =DATE(year, month, day)   |   💡 Mẹo: DATE = TẠO NGÀY → Thứ tự tham số luôn là Năm, Tháng, Ngày.",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_18",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Năm",
+        "Tháng",
+        "Ngày",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          2026,
+          12,
+          29,
+          ""
+        ],
+        [
+          2,
+          2025,
+          5,
+          1,
+          ""
+        ],
+        [
+          3,
+          2024,
+          2,
+          29,
+          ""
+        ],
+        [
+          4,
+          2023,
+          8,
+          15,
+          ""
+        ],
+        [
+          5,
+          1992,
+          2,
+          29,
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_19",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "BÀI TẬP 10: HÀM WEEKDAY — Xác định THỨ trong tuần",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =WEEKDAY(serial_number, [return_type])   |   💡 Mẹo: Dùng return_type = 2 để Thứ 2 là số 1, Chủ nhật là số 7.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_20",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Dữ liệu gốc",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "2026-12-29",
+          "Tìm thứ trong tuần (dùng kiểu 2)",
+          ""
+        ],
+        [
+          2,
+          "2026-12-30",
+          "Tìm thứ trong tuần (dùng kiểu 2)",
+          ""
+        ],
+        [
+          3,
+          "2027-01-01",
+          "Tìm thứ trong tuần (dùng kiểu 2)",
+          ""
+        ],
+        [
+          4,
+          "2027-01-02",
+          "Tìm thứ trong tuần (dùng kiểu 2)",
+          ""
+        ],
+        [
+          5,
+          "2027-01-03",
+          "Tìm thứ trong tuần (dùng kiểu 2)",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_21",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:E3",
+        "A2:E2",
+        "A1:E1"
+      ],
+      "headers": [
+        "BÀI TẬP 12: HÀM EOMONTH — Lấy ngày CUỐI THÁNG",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =EOMONTH(start_date, months)   |   💡 Mẹo: EO = End Of (Cuối của) + MONTH = Tháng (0 = cuối tháng hiện tại).",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_22",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Ngày gốc",
+        "Số tháng (+/-)",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "2026-05-15",
+          0,
+          "Ngày cuối tháng hiện tại",
+          ""
+        ],
+        [
+          2,
+          "2026-05-15",
+          1,
+          "Ngày cuối tháng sau",
+          ""
+        ],
+        [
+          3,
+          "2026-05-15",
+          -1,
+          "Ngày cuối tháng trước",
+          ""
+        ],
+        [
+          4,
+          "2024-02-10",
+          0,
+          "Ngày cuối tháng hiện tại",
+          ""
+        ],
+        [
+          5,
+          "2026-12-01",
+          3,
+          "Ngày cuối tháng sau 3 tháng",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_23",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:E3",
+        "A2:E2",
+        "A1:E1"
+      ],
+      "headers": [
+        "BÀI TẬP 13: HÀM EDATE — Cộng/trừ số THÁNG vào ngày",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =EDATE(start_date, months)   |   💡 Mẹo: EDATE cộng/trừ thẳng theo tháng (rất hay dùng tính hạn hợp đồng, bảo hành).",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_24",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Ngày gốc",
+        "Số tháng (+/-)",
+        "Yêu cầu thực hành",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "2026-05-15",
+          3,
+          "Cộng thêm 3 tháng (hạn bảo hành)",
+          ""
+        ],
+        [
+          2,
+          "2026-05-15",
+          -2,
+          "Trừ đi 2 tháng",
+          ""
+        ],
+        [
+          3,
+          "2026-05-15",
+          12,
+          "Cộng thêm 12 tháng (1 năm)",
+          ""
+        ],
+        [
+          4,
+          "2026-01-31",
+          1,
+          "Cộng 1 tháng từ cuối tháng 1",
+          ""
+        ],
+        [
+          5,
+          "2026-08-20",
+          6,
+          "Ngày đáo hạn sau 6 tháng",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_25",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:E3",
+        "A2:E2",
+        "A1:E1"
+      ],
+      "headers": [
+        "BÀI TẬP 11: HÀM DATEDIF — Tính khoảng cách giữa 2 mốc ngày",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào cột màu vàng [Công thức của bạn]. Cột [Kiểm tra] tự động chấm ✅ Đúng / ❌ Sai.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =DATEDIF(start_date, end_date, unit)   |   💡 Mẹo: unit là \"Y\" (năm), \"M\" (tháng), \"D\" (ngày).",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_26",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 2",
+      "headers": [
+        "STT",
+        "Ngày bắt đầu",
+        "Ngày kết thúc",
+        "Đơn vị cần tính",
+        "Công thức của bạn"
+      ],
+      "rows": [
+        [
+          1,
+          "2020-05-15",
+          "2026-12-29",
+          "Số NĂM (\"Y\")",
+          ""
+        ],
+        [
+          2,
+          "2020-05-15",
+          "2026-12-29",
+          "Số NĂM (\"Y\")",
+          ""
+        ],
+        [
+          3,
+          "2020-05-15",
+          "2026-12-29",
+          "Số NĂM (\"Y\")",
+          ""
+        ],
+        [
+          4,
+          "1992-02-29",
+          "2026-12-29",
+          "Số NĂM (\"Y\")",
+          ""
+        ]
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "title": "Cộng / Trừ ngày bằng phép tính thông thường",
+      "images": [
+        "c02_b01_14.webp"
+      ],
+      "content": [
+        "Dùng các toán tử cộng (+) và trừ (-) trực tiếp với ô chứa ngày tháng để tính toán thời gian nhanh chóng.",
+        "Mẹo ghi nhớ: Trong Excel, mỗi ngày là một con số nguyên nên có thể cộng trừ trực tiếp giống như số thông thường.",
+        "Lấy ngày sau trừ ngày trước sẽ ra số ngày chênh lệch giữa hai mốc thời gian."
+      ],
+      "syntax": "=Ngay + So_ngay\n=Ngay - So_ngay\n=Ngay_cuoi - Ngay_dau",
+      "note": "Ngay (bắt buộc): Ô chứa giá trị ngày tháng.\nSo_ngay (bắt buộc): Số lượng ngày muốn cộng thêm hoặc trừ đi.\nNgay_cuoi / Ngay_dau (bắt buộc): Các mốc thời gian dùng để tính khoảng cách."
+    },
+    {
+      "title": "Hàm TODAY (Lấy ngày hiện tại)",
+      "loadTables": true,
+      "images": [
+        "c02_b01_01.webp"
+      ],
+      "content": [
+        "Dùng để lấy ngày hiện tại của hệ thống, tự động cập nhật mỗi khi mở hoặc tính toán lại file.",
+        "Mẹo ghi nhớ: TODAY là HÔM NAY → Trả về ngày hiện tại, hàm không cần truyền bất kỳ tham số nào bên trong."
+      ],
+      "syntax": "=TODAY()",
+      "note": "Hàm này không có tham số đầu vào. Dấu ngoặc đơn () được giữ nguyên để gọi hàm."
+    },
+    {
+      "title": "BÀI TẬP 1: HÀM TODAY — Lấy ngày hiện tại",
+      "loadTables": true,
+      "tableIds": [
+        "table_1",
+        "table_2"
+      ],
+      "content": "Dùng hàm lấy ngày hiện tại",
+      "focusRange": "D6",
+      "gradeRange": "D6",
+      "hint": "Đứng tại ô D6, nhập công thức =TODAY() rồi nhấn Enter.",
+      "answer": {
+        "formula": "=TODAY()",
+        "expected": [
+          "2026-12-30"
+        ],
+        "explanation": "Hàm TODAY() trả về ngày hiện tại theo đồng hồ hệ thống máy tính mà không cần truyền bất kỳ tham số nào."
+      }
+    },
+    {
+      "title": "Hàm NOW - Lấy ngày và giờ hiện tại",
+      "images": [
+        "c02_b01_02.webp"
+      ],
+      "content": [
+        "Dùng để lấy chính xác cả ngày và giờ hiện tại từ hệ thống máy tính.",
+        "Mẹo ghi nhớ: NOW nghĩa là BÂY GIỜ -> Trả về đầy đủ thời gian cả ngày lẫn giờ.",
+        "Lưu ý: Kết quả sẽ tự động cập nhật thời gian thực mỗi khi bạn mở hoặc tính toán lại bảng tính."
+      ],
+      "syntax": "=NOW()",
+      "note": "Hàm NOW không chứa tham số đầu vào."
+    },
+    {
+      "title": "BÀI TẬP 2: HÀM NOW — Lấy ngày và giờ hiện tại",
+      "loadTables": true,
+      "tableIds": [
+        "table_3",
+        "table_4"
+      ],
+      "content": "Lấy cả ngày và giờ hiện tại",
+      "focusRange": "D6",
+      "gradeRange": "D6",
+      "hint": "Đứng tại ô D6, nhập công thức =NOW(các tham số phù hợp theo yêu cầu) rồi nhấn Enter.",
+      "answer": {
+        "formula": "=NOW()",
+        "expected": [
+          "2026-12-30"
+        ]
+      }
+    },
+    {
+      "title": "Hàm DAY (Tách ngày)",
+      "images": [
+        "c02_b01_03.webp"
+      ],
+      "content": [
+        "Dùng để tách lấy phần ngày (từ 1 đến 31) từ một chuỗi ngày tháng.",
+        "Mẹo ghi nhớ: DAY nghĩa là NGÀY -> Lấy số ngày."
+      ],
+      "syntax": "=DAY(serial_number)",
+      "note": "serial_number (bắt buộc): Ô chứa ngày hoặc giá trị ngày tháng cần tách lấy số ngày."
+    },
+    {
+      "title": "BÀI TẬP 3: HÀM DAY — Tách NGÀY từ chuỗi ngày",
+      "loadTables": true,
+      "tableIds": [
+        "table_5",
+        "table_6"
+      ],
+      "content": "Tách lấy con số NGÀY",
+      "focusRange": "D6:D10",
+      "gradeRange": "D6:D10",
+      "hint": "Đứng tại ô D6, nhập công thức =DAY(ô ngày tháng) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D10.",
+      "answer": {
+        "formula": "=DAY(B6)",
+        "expected": [
+          29,
+          1,
+          15,
+          29,
+          20
+        ]
+      }
+    },
+    {
+      "title": "Hàm MONTH — Tách THÁNG từ chuỗi ngày",
+      "images": [
+        "c02_b01_04.webp"
+      ],
+      "content": [
+        "Dùng để tách lấy số tháng (từ 1 đến 12) từ một ô chứa chuỗi ngày tháng.",
+        "Mẹo ghi nhớ: MONTH nghĩa là THÁNG -> Lấy số tháng (1-12)."
+      ],
+      "syntax": "=MONTH(serial_number)",
+      "note": "serial_number (bắt buộc): Ô chứa ngày cần tách lấy số tháng (1-12)."
+    },
+    {
+      "title": "BÀI TẬP 4: HÀM MONTH — Tách THÁNG từ chuỗi ngày",
+      "loadTables": true,
+      "tableIds": [
+        "table_7",
+        "table_8"
+      ],
+      "content": "Tách lấy con số THÁNG",
+      "focusRange": "D6:D10",
+      "gradeRange": "D6:D10",
+      "hint": "Đứng tại ô D6, nhập công thức =MONTH(ô ngày tháng) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D10.",
+      "answer": {
+        "formula": "=MONTH(B6)",
+        "expected": [
+          12,
+          5,
+          8,
+          2,
+          11
+        ]
+      }
+    },
+    {
+      "title": "Hàm YEAR – Tách NĂM từ chuỗi ngày",
+      "images": [
+        "c02_b01_05.webp"
+      ],
+      "content": [
+        "Dùng để tách và lấy ra giá trị năm từ một chuỗi ngày tháng bất kỳ.",
+        "Mẹo ghi nhớ: YEAR nghĩa là NĂM → Lấy số năm (Ví dụ: 2026)."
+      ],
+      "syntax": "=YEAR(serial_number)",
+      "note": "serial_number (bắt buộc): Ô chứa chuỗi ngày tháng hoặc giá trị ngày cần tách lấy số năm."
+    },
+    {
+      "title": "BÀI TẬP 5: HÀM YEAR — Tách NĂM từ chuỗi ngày",
+      "loadTables": true,
+      "tableIds": [
+        "table_9",
+        "table_10"
+      ],
+      "content": "Tách lấy con số NĂM",
+      "focusRange": "D6:D10",
+      "gradeRange": "D6:D10",
+      "hint": "Đứng tại ô D6, nhập công thức =YEAR(ô ngày tháng) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D10.",
+      "answer": {
+        "formula": "=YEAR(B6)",
+        "expected": [
+          2026,
+          2023,
+          2018,
+          2020,
+          1992
+        ]
+      }
+    },
+    {
+      "title": "Hàm HOUR – Tách GIỜ từ chuỗi thời gian",
+      "images": [
+        "c02_b01_06.webp"
+      ],
+      "content": [
+        "Dùng để tách và lấy giá trị phần giờ từ một mốc thời gian cụ thể (trả về số nguyên từ 0 đến 23).",
+        "Mẹo ghi nhớ: HOUR nghĩa là GIỜ → Lấy số giờ (0–23) từ mốc thời gian.",
+        "Kết quả trả về là định dạng số nguyên, rất hữu ích khi cần thống kê theo khung giờ."
+      ],
+      "syntax": "=HOUR(serial_number)",
+      "note": "serial_number (bắt buộc): Ô chứa giá trị thời gian hoặc chuỗi thời gian cần tách lấy số giờ."
+    },
+    {
+      "title": "BÀI TẬP 6: HÀM HOUR — Tách GIỜ từ chuỗi thời gian",
+      "loadTables": true,
+      "tableIds": [
+        "table_11",
+        "table_12"
+      ],
+      "content": "Tách lấy số GIỜ",
+      "focusRange": "D6:D10",
+      "gradeRange": "D6:D10",
+      "hint": "Đứng tại ô D6, nhập công thức =HOUR(các tham số phù hợp theo yêu cầu) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D10.",
+      "answer": {
+        "formula": "=HOUR(B6)",
+        "expected": [
+          19,
+          8,
+          14,
+          23,
+          ""
+        ]
+      }
+    },
+    {
+      "title": "HÀM MINUTE – Tách PHÚT từ chuỗi thời gian",
+      "images": [
+        "c02_b01_07.webp"
+      ],
+      "content": [
+        "Dùng để tách và lấy ra giá trị số phút từ một mốc thời gian hoặc ô chứa giờ.",
+        "Mẹo ghi nhớ: MINUTE nghĩa là PHÚT -> Lấy số phút từ 0 đến 59.",
+        "Kết quả trả về là một số nguyên từ 0 đến 59."
+      ],
+      "syntax": "=MINUTE(serial_number)",
+      "note": "serial_number (bắt buộc): Ô chứa giá trị thời gian hoặc chuỗi thời gian cần tách lấy số phút."
+    },
+    {
+      "title": "BÀI TẬP 7: HÀM MINUTE — Tách PHÚT từ chuỗi thời gian",
+      "loadTables": true,
+      "tableIds": [
+        "table_13",
+        "table_14"
+      ],
+      "content": "Tách lấy số PHÚT",
+      "focusRange": "D6:D10",
+      "gradeRange": "D6:D10",
+      "hint": "Đứng tại ô D6, nhập công thức =MINUTE(các tham số phù hợp theo yêu cầu) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D10.",
+      "answer": {
+        "formula": "=MINUTE(B6)",
+        "expected": [
+          45,
+          15,
+          30,
+          59,
+          10
+        ]
+      }
+    },
+    {
+      "title": "HÀM SECOND – Tách GIÂY từ chuỗi thời gian",
+      "images": [
+        "c02_b01_08.webp"
+      ],
+      "content": [
+        "Dùng để tách và lấy ra phần giây (từ 0 đến 59) từ một chuỗi thời gian hoặc ô chứa giờ.",
+        "Mẹo ghi nhớ: SECOND nghĩa là GIÂY -> Lấy số giây từ mốc thời gian."
+      ],
+      "syntax": "=SECOND(serial_number)",
+      "note": "serial_number (bắt buộc): Ô chứa thời gian hoặc giá trị thời gian cần tách lấy số giây."
+    },
+    {
+      "title": "BÀI TẬP 8: HÀM SECOND — Tách GIÂY từ chuỗi thời gian",
+      "loadTables": true,
+      "tableIds": [
+        "table_15",
+        "table_16"
+      ],
+      "content": "Tách lấy số GIÂY",
+      "focusRange": "D6:D10",
+      "gradeRange": "D6:D10",
+      "hint": "Đứng tại ô D6, nhập công thức =SECOND(các tham số phù hợp theo yêu cầu) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D10.",
+      "answer": {
+        "formula": "=SECOND(B6)",
+        "expected": [
+          30,
+          "",
+          25,
+          5,
+          45
+        ]
+      }
+    },
+    {
+      "title": "Hàm DATE (Ghép Năm, Tháng, Ngày)",
+      "images": [
+        "c02_b01_09.webp"
+      ],
+      "content": [
+        "Ghép 3 con số Năm, Tháng, Ngày thành một ngày chuẩn Excel.",
+        "Mẹo ghi nhớ: DATE là TẠO NGÀY → Thứ tự các tham số là Năm, Tháng, Ngày."
+      ],
+      "syntax": "=DATE(year, month, day)",
+      "note": "year (bắt buộc): Giá trị năm (từ 1904 đến 9999).\nmonth (bắt buộc): Giá trị tháng trong năm (từ 1 đến 12).\nday (bắt buộc): Giá trị ngày trong tháng (từ 1 đến 31)."
+    },
+    {
+      "title": "BÀI TẬP 9: HÀM DATE — Ghép Năm, Tháng, Ngày thành ngày chuẩn",
+      "loadTables": true,
+      "tableIds": [
+        "table_17",
+        "table_18"
+      ],
+      "content": "TẠO NGÀY từ tham số Năm, Tháng, Ngày.",
+      "focusRange": "E6:E10",
+      "gradeRange": "E6:E10",
+      "hint": "Đứng tại ô E6, nhập công thức =DATE(năm, tháng, ngày) rồi nhấn Enter, sau đó kéo xuống hết vùng E6:E10.",
+      "answer": {
+        "formula": "=DATE(B6,C6,D6)",
+        "expected": [
+          "2026-12-29",
+          "2025-05-01",
+          "2024-02-29",
+          "2023-08-15",
+          "1992-02-29"
+        ]
+      }
+    },
+    {
+      "title": "Hàm WEEKDAY – Xác định thứ trong tuần",
+      "images": [
+        "c02_b01_10.webp"
+      ],
+      "content": [
+        "Dùng để trả về số thứ tự của ngày trong tuần (từ Thứ Hai đến Chủ Nhật).",
+        "Mẹo ghi nhớ: WEEKDAY nghĩa là THỨ MẤY -> Chọn kiểu return_type = 2 để Thứ Hai là số 1, Chủ Nhật là số 7 dễ tính toán."
+      ],
+      "syntax": "=WEEKDAY(serial_number, [return_type])",
+      "note": "serial_number (bắt buộc): Giá trị ngày tháng cần xác định thứ.\n[return_type] (tùy chọn): Kiểu trả về kết quả (1 hoặc bỏ trống: Chủ Nhật là 1 đến Thứ Bảy là 7; 2: Thứ Hai là 1 đến Chủ Nhật là 7)."
+    },
+    {
+      "title": "BÀI TẬP 10: HÀM WEEKDAY — Xác định THỨ trong tuần",
+      "loadTables": true,
+      "tableIds": [
+        "table_19",
+        "table_20"
+      ],
+      "content": "Tìm thứ trong tuần (dùng kiểu 2)",
+      "focusRange": "D6:D10",
+      "gradeRange": "D6:D10",
+      "hint": "Đứng tại ô D6, nhập công thức =WEEKDAY(các tham số phù hợp theo yêu cầu) rồi nhấn Enter, sau đó kéo xuống hết vùng D6:D10.",
+      "answer": {
+        "formula": "=WEEKDAY(B6,2)",
+        "expected": [
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "title": "Hàm DATEDIF – Tính khoảng cách giữa 2 mốc ngày",
+      "images": [
+        "c02_b01_11.webp"
+      ],
+      "content": [
+        "Dùng để tính số năm, số tháng hoặc số ngày chênh lệch giữa hai mốc thời gian một cách nhanh chóng.",
+        "Mẹo ghi nhớ: DATEDIF = DATE (ngày) + DIFFERENCE (khoảng cách) -> Tính độ lệch ngày tháng năm.",
+        "Rất hay dùng trong thực tế để tính tuổi, thâm niên công tác hoặc thời gian quản lý dự án."
+      ],
+      "syntax": "=DATEDIF(start_date, end_date, unit)",
+      "note": "start_date (bắt buộc): Ngày bắt đầu (mốc thời gian ban đầu).\nend_date (bắt buộc): Ngày kết thúc (mốc thời gian sau).\nunit (bắt buộc): Đơn vị tính kết quả: \"Y\" (số năm), \"M\" (số tháng), \"D\" (số ngày)."
+    },
+    {
+      "title": "BÀI TẬP 11: HÀM DATEDIF — Tính khoảng cách giữa 2 mốc ngày",
+      "loadTables": true,
+      "tableIds": [
+        "table_25",
+        "table_26"
+      ],
+      "content": "Tính khoảng cách giữa 2 mốc ngày",
+      "focusRange": "E6:E9",
+      "gradeRange": "E6:E9",
+      "hint": "Đứng tại ô E6, nhập công thức =DATEDIF(ngày bắt đầu, ngày kết thúc, đơn vị \"Y\"/\"M\"/\"D\") rồi nhấn Enter, sau đó kéo xuống hết vùng E6:E9.",
+      "answer": {
+        "formula": "=DATEDIF(B6,C6,\"Y\")",
+        "expected": [
+          6,
+          6,
+          6,
+          34
+        ]
+      }
+    },
+    {
+      "title": "Hàm EOMONTH – Lấy ngày cuối tháng",
+      "images": [
+        "c02_b01_12.webp"
+      ],
+      "content": [
+        "Dùng để tính ngày cuối cùng của một tháng cách ngày gốc một số tháng nhất định.",
+        "Mẹo ghi nhớ: EO = End Of (Cuối của) + MONTH = Tháng → Ngày cuối tháng.",
+        "Tham số months = 0 là cuối tháng hiện tại, số dương là tháng tương lai, số âm là tháng trong quá khứ."
+      ],
+      "syntax": "=EOMONTH(start_date, months)",
+      "note": "start_date (bắt buộc): Ngày gốc để bắt đầu tính toán.\nmonths (bắt buộc): Số tháng cộng thêm (tương lai) hoặc trừ đi (quá khứ) so với ngày gốc. Nhập 0 để lấy cuối tháng hiện tại."
+    },
+    {
+      "title": "BÀI TẬP 12: HÀM EOMONTH — Lấy ngày CUỐI THÁNG",
+      "loadTables": true,
+      "tableIds": [
+        "table_21",
+        "table_22"
+      ],
+      "content": "Tìm ngày cuối tháng",
+      "focusRange": "E6:E10",
+      "gradeRange": "E6:E10",
+      "hint": "Đứng tại ô E6, nhập công thức =EOMONTH(ô ngày bắt đầu, số tháng) rồi nhấn Enter, sau đó kéo xuống hết vùng E6:E10.",
+      "answer": {
+        "formula": "=EOMONTH(B6,C6)",
+        "expected": [
+          "2026-05-31",
+          "2026-06-30",
+          "2026-04-30",
+          "2024-02-29",
+          "2027-03-31"
+        ]
+      }
+    },
+    {
+      "title": "HÀM EDATE – Cộng/trừ số THÁNG vào ngày",
+      "images": [
+        "c02_b01_13.webp"
+      ],
+      "content": [
+        "Dùng để cộng thêm hoặc trừ bớt một số tháng vào một ngày gốc có sẵn, thường dùng tính hạn bảo hành, hợp đồng.",
+        "Mẹo ghi nhớ: EDATE = E (đẩy ngày) + DATE → Cộng/trừ thẳng theo tháng."
+      ],
+      "syntax": "=EDATE(start_date, months)",
+      "note": "start_date (bắt buộc): Ngày gốc cần tính toán.\nmonths (bắt buộc): Số tháng muốn cộng thêm (số dương) hoặc trừ đi (số âm)."
+    },
+    {
+      "title": "BÀI TẬP 13: HÀM EDATE — Cộng/trừ số THÁNG vào ngày",
+      "loadTables": true,
+      "tableIds": [
+        "table_23",
+        "table_24"
+      ],
+      "content": "Cộng trừ tháng.",
+      "focusRange": "E6:E10",
+      "gradeRange": "E6:E10",
+      "hint": "Đứng tại ô E6, nhập công thức =EDATE(ô ngày bắt đầu, số tháng cộng thêm) rồi nhấn Enter, sau đó kéo xuống hết vùng E6:E10.",
+      "answer": {
+        "formula": "=EDATE(B6,C6)",
+        "expected": [
+          "2026-08-15",
+          "2026-03-15",
+          "2027-05-15",
+          "2026-02-28",
+          "2027-02-20"
+        ]
+      }
+    },
+    {
+      "title": "Tổng kết",
+      "content": "<u><b>Lấy mốc hiện tại</b></u>: TODAY (hôm nay), NOW (cả ngày lẫn giờ bây giờ).\n\n<u><b>Tách từng phần</b></u>: DAY (ngày), MONTH (tháng), YEAR (năm), HOUR (giờ), MINUTE (phút), SECOND (giây), WEEKDAY (thứ mấy — nhớ chọn kiểu 2 để Thứ 2 là số 1).\n\n<u><b>Ghép & tính toán:</b></u> DATE (ghép Năm-Tháng-Ngày), DATEDIF (đếm khoảng cách năm/tháng/ngày), EOMONTH (lấy ngày cuối tháng), EDATE (cộng/trừ thẳng số tháng)"
+    }
+  ]
+}
