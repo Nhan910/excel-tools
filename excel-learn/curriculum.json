@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-01",
   "baseUrl": "https://raw.githubusercontent.com/Nhan910/excel-tools/main/excel-learn/",
   "namingRule": {
     "lessonFile": "{id}.json",
@@ -233,19 +233,23 @@
         {
           "id": "c02_b02",
           "order": 2,
-          "title": "Bài 2: Hàm nâng cao & Kết hợp nhẹ Text",
+          "title": "Bài 2: Bài tập hàm date (từ đơn giản đến nâng cao)",
           "type": "advanced",
           "isGraded": true,
           "tags": [
-            "DATEDIF",
-            "EDATE",
-            "Ôn nhẹ Text"
+            "DATE",
+            "YEAR",
+            "MONTH",
+            "DAY",
+            "LEFT",
+            "MID",
+            "RIGHT"
           ],
           "comboTopics": [
             "c01"
           ],
-          "xp": 120,
-          "status": "coming_soon"
+          "xp": 10,
+          "status": "ready"
         },
         {
           "id": "c02_b03",
