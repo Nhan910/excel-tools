@@ -1,11 +1,401 @@
 {
   "id": "c02_b03",
   "group": "intermediate",
-  "title": "Bài 3: Ôn tập Chủ đề Thời gian",
+  "title": "Bài 3: Bài tập Hàm DATEDIF",
+  "tables": [
+    {
+      "id": "table_1",
+      "isPrivate": 0,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:J3",
+        "A1:J1",
+        "A2:J2"
+      ],
+      "headers": [
+        "BÀI TẬP MỞ RỘNG: ĐẦY ĐỦ 6 ĐƠN VỊ & CÁCH DÙNG HÀM DATEDIF",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm, dòng 18) của từng cột rồi KÉO XUỐNG dòng 23. Cột Trạng thái tự động chấm điểm.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "🧩 Trọng tâm: Thực hành đủ 6 mã đơn vị (\"Y\", \"M\", \"D\", \"YM\", \"MD\", \"YD\") và ghép thành chuỗi \"X năm Y tháng Z ngày\" (tính tuổi, thâm niên).",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_2",
+      "isPrivate": 0,
+      "startCell": "A6",
+      "title": "I. DANH SÁCH CÂU HỎI (Đủ 6 đơn vị của DATEDIF + 1 câu ghép chuỗi thực tế)",
+      "merges": [
+        "B7:I7",
+        "B8:I8",
+        "B9:I9",
+        "B10:I10",
+        "B11:I11",
+        "B12:I12",
+        "B13:I13",
+        "B6:D6"
+      ],
+      "headers": [
+        "Câu",
+        "Yêu cầu thực hành",
+        "",
+        "",
+        "Đơn vị / Hàm",
+        "Cột điền",
+        "Trạng thái",
+        "Công thức mẫu (dòng 18 để kéo xuống)",
+        "",
+        "Đơn vị / Hàm"
+      ],
+      "rows": [
+        [
+          "Câu 1",
+          "Tính tổng số NĂM tròn giữa 2 mốc ngày",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "\"Y\""
+        ],
+        [
+          "Câu 2",
+          "Tính tổng số THÁNG tròn giữa 2 mốc ngày",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "\"M\""
+        ],
+        [
+          "Câu 3",
+          "Tính tổng số NGÀY giữa 2 mốc ngày",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "\"D\""
+        ],
+        [
+          "Câu 4",
+          "Số THÁNG LẺ còn lại sau khi đã trừ đủ năm tròn",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "\"YM\""
+        ],
+        [
+          "Câu 5",
+          "Số NGÀY LẺ còn lại sau khi đã trừ đủ tháng tròn",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "\"MD\""
+        ],
+        [
+          "Câu 6",
+          "Số NGÀY LẺ còn lại sau khi đã trừ đủ năm tròn (bỏ qua năm)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "\"YD\""
+        ],
+        [
+          "Câu 7",
+          "Ghép thành chuỗi thâm niên đầy đủ: \"X năm Y tháng Z ngày\"",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "DATEDIF + &"
+        ]
+      ]
+    },
+    {
+      "id": "table_3",
+      "isPrivate": 0,
+      "startCell": "A16",
+      "title": "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 18 màu vàng đậm rồi KÉO XUỐNG dòng 23)",
+      "merges": [
+        "A16:C16",
+        "D16:J16"
+      ],
+      "headers": [
+        "DỮ LIỆU GỐC (KHÔNG SỬA)",
+        "",
+        "",
+        "VÙNG NHẬP CÔNG THỨC — ĐỦ 6 ĐƠN VỊ DATEDIF & GHÉP CHUỖI (KÉO XUỐNG 18 → 23)",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "STT",
+          "Ngày bắt đầu",
+          "Ngày kết thúc",
+          "Câu 1:\nSố năm (\"Y\")",
+          "Câu 2:\nTổng tháng (\"M\")",
+          "Câu 3:\nTổng ngày (\"D\")",
+          "Câu 4:\nTháng lẻ (\"YM\")",
+          "Câu 5:\nNgày lẻ (\"MD\")",
+          "Câu 6:\nNgày bỏ năm (\"YD\")",
+          "Câu 7:\nChuỗi thâm niên"
+        ],
+        [
+          1,
+          "2020-05-15",
+          "2026-12-30",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          2,
+          "2023-01-10",
+          "2026-12-30",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          3,
+          "2025-11-20",
+          "2026-12-30",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          4,
+          "2019-08-05",
+          "2026-12-30",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          5,
+          "2024-02-29",
+          "2026-12-30",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          6,
+          "2026-01-01",
+          "2026-12-30",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
   "slides": [
     {
-      "title": "Mục tiêu & Giới thiệu bài học",
-      "loadTables": true
+      "title": "Câu 1: Tính tổng số NĂM tròn giữa 2 mốc ngày",
+      "content": "Lưu Ý: Hàm <u><b>datedif </b></u>không hổ trợ một số excel bản thấp. và đôi khi viết công thức cũng sẽ <b><u>không có gợi ý thành phần</u></b>",
+      "focusRange": "D18:D23",
+      "gradeRange": "D18:D23",
+      "hint": "Đứng tại ô D18, nhập công thức =DATEDIF(ngày bắt đầu, ngày kết thúc, đơn vị \"Y\"/\"M\"/\"D\") rồi nhấn Enter, sau đó kéo xuống hết vùng D18:D23.",
+      "answer": {
+        "formula": "=DATEDIF(B18,C18,\"Y\")",
+        "expected": [
+          6,
+          3,
+          1,
+          7,
+          2,
+          ""
+        ]
+      }
+    },
+    {
+      "title": "Câu 2 : Tính tổng số THÁNG tròn giữa 2 mốc ngày",
+      "focusRange": "E18:E23",
+      "gradeRange": "E18:E23",
+      "hint": "Đứng tại ô E18, nhập công thức =DATEDIF(ngày bắt đầu, ngày kết thúc, đơn vị \"Y\"/\"M\"/\"D\") rồi nhấn Enter, sau đó kéo xuống hết vùng E18:E23.",
+      "answer": {
+        "formula": "=DATEDIF(B18,C18,\"m\")",
+        "expected": [
+          79,
+          47,
+          13,
+          88,
+          34,
+          11
+        ]
+      }
+    },
+    {
+      "title": "Câu 3 : Tính tổng số NGÀY giữa 2 mốc ngày",
+      "focusRange": "F18:F23",
+      "gradeRange": "F18:F23",
+      "hint": "Đứng tại ô F18, nhập công thức =DATEDIF(ngày bắt đầu, ngày kết thúc, đơn vị \"Y\"/\"M\"/\"D\") rồi nhấn Enter, sau đó kéo xuống hết vùng F18:F23.",
+      "answer": {
+        "formula": "=DATEDIF(B18,C18,\"d\")",
+        "expected": [
+          2420,
+          1450,
+          405,
+          2704,
+          1035,
+          363
+        ],
+        "explanation": "Lưu Ý: ở đây bạn có thể dùng phép trừ để trừ trực tiếp."
+      }
+    },
+    {
+      "title": "Câu 4 : Số THÁNG LẺ còn lại sau khi đã trừ đủ năm tròn",
+      "focusRange": "G18:G23",
+      "gradeRange": "G18:G23",
+      "hint": "Đứng tại ô G18, nhập công thức =DATEDIF(ngày bắt đầu, ngày kết thúc, đơn vị \"Y\"/\"M\"/\"D\") rồi nhấn Enter, sau đó kéo xuống hết vùng G18:G23.",
+      "answer": {
+        "formula": "=DATEDIF(B18,C18,\"YM\")",
+        "expected": [
+          7,
+          11,
+          1,
+          4,
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "title": "Câu 5 : Số NGÀY LẺ còn lại sau khi đã trừ đủ tháng tròn",
+      "focusRange": "H18:H23",
+      "gradeRange": "H18:H23",
+      "hint": "Đứng tại ô H18, nhập công thức =DATEDIF(ngày bắt đầu, ngày kết thúc, đơn vị \"Y\"/\"M\"/\"D\") rồi nhấn Enter, sau đó kéo xuống hết vùng H18:H23.",
+      "answer": {
+        "formula": "=DATEDIF(B18,C18,\"MD\")",
+        "expected": [
+          15,
+          20,
+          10,
+          25,
+          1,
+          29
+        ]
+      }
+    },
+    {
+      "title": "Câu 6 : Số NGÀY LẺ còn lại sau khi đã trừ đủ năm tròn (bỏ qua năm)",
+      "focusRange": "I18:I23",
+      "gradeRange": "I18:I23",
+      "hint": "Đứng tại ô I18, nhập công thức =DATEDIF(ngày bắt đầu, ngày kết thúc, đơn vị \"Y\"/\"M\"/\"D\") rồi nhấn Enter, sau đó kéo xuống hết vùng I18:I23.",
+      "answer": {
+        "formula": "=DATEDIF(B18,C18,\"YD\")",
+        "expected": [
+          229,
+          354,
+          40,
+          147,
+          305,
+          363
+        ]
+      }
+    },
+    {
+      "title": "Câu 7 : Ghép thành chuỗi thâm niên đầy đủ: \"X năm Y tháng Z ngày\"",
+      "focusRange": "J18:J23",
+      "gradeRange": "J18:J23",
+      "hint": "Kết hợp kết quả câu 1 năm cấu 2 tháng câu 3 ngày và nối chúng lại với nhau thông qua hàm concat/& sẽ ra kết quả bạn muốn tìm",
+      "answer": {
+        "formula": "=DATEDIF(B18,C18,\"Y\")&\" năm \"&DATEDIF(B18,C18,\"YM\")&\" Tháng \"&DATEDIF(B18,C18,\"MD\")&\" Ngày\"",
+        "expected": [
+          "6 năm 7 Tháng 15 Ngày",
+          "3 năm 11 Tháng 20 Ngày",
+          "1 năm 1 Tháng 10 Ngày",
+          "7 năm 4 Tháng 25 Ngày",
+          "2 năm 10 Tháng 1 Ngày",
+          "0 năm 11 Tháng 29 Ngày"
+        ]
+      }
     }
   ]
 }
