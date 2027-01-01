@@ -124,7 +124,7 @@
             "REPLACE",
             "VALUE"
           ],
-          "xp": 100,
+          "xp": 10,
           "status": "ready"
         },
         {
@@ -150,7 +150,7 @@
             "REPLACE",
             "VALUE"
           ],
-          "xp": 120,
+          "xp": 10,
           "status": "ready"
         },
         {
@@ -163,7 +163,7 @@
             "Tách họ tên",
             "Chuẩn hóa mã hàng"
           ],
-          "xp": 150,
+          "xp": 10,
           "status": "ready"
         },
         {
@@ -179,7 +179,7 @@
             "LEN",
             "VALUE"
           ],
-          "xp": 100,
+          "xp": 10,
           "status": "ready"
         },
         {
@@ -197,7 +197,7 @@
             "SUBSTITUTE",
             "VALUE"
           ],
-          "xp": 100,
+          "xp": 10,
           "status": "ready"
         }
       ]
@@ -227,7 +227,7 @@
             "WEEKDAY",
             "EOMONTH"
           ],
-          "xp": 100,
+          "xp": 10,
           "status": "ready"
         },
         {
@@ -254,15 +254,16 @@
         {
           "id": "c02_b03",
           "order": 3,
-          "title": "Bài 3: Ôn tập Chủ đề Thời gian",
+          "title": "Bài 3: Bài tập Hàm DATEDIF",
           "type": "review",
           "isGraded": true,
           "tags": [
             "Tính tuổi",
             "Hạn hợp đồng",
-            "Ngày công"
+            "Ngày công",
+            "datedif"
           ],
-          "xp": 150,
+          "xp": 10,
           "status": "coming_soon"
         }
       ]
