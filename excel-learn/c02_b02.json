@@ -1,0 +1,358 @@
+{
+  "id": "c02_b02",
+  "group": "intermediate",
+  "title": "Bài 2: Bài tập hàm date (từ đơn giản đến nâng cao)",
+  "tables": [
+    {
+      "id": "table_1",
+      "isPrivate": 0,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A1:I1",
+        "A3:I3",
+        "A2:I2"
+      ],
+      "headers": [
+        "BÀI TẬP MỞ RỘNG: CÁC CÁCH DÙNG THỰC TẾ CỦA HÀM DATE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Hướng dẫn: Nhập công thức vào ô ĐẦU TIÊN (màu vàng đậm, dòng 17) của từng cột rồi KÉO XUỐNG dòng 22. Cột Trạng thái tự động chấm.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "🧩 Trọng tâm: Dùng DATE kết hợp YEAR/MONTH/DAY và LEFT/MID/RIGHT để cộng/trừ ngày tháng năm, tìm đầu/cuối tháng và sửa chuỗi ngày dạng chữ.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_2",
+      "isPrivate": 0,
+      "startCell": "A6",
+      "title": "I. DANH SÁCH CÂU HỎI (Mỗi câu 1 cột công thức kết hợp với hàm DATE)",
+      "merges": [
+        "B7:H7",
+        "B8:H8",
+        "B9:H9",
+        "B10:H10",
+        "B11:H11",
+        "B12:H12",
+        "B6:C6"
+      ],
+      "headers": [
+        "Câu",
+        "Yêu cầu thực hành",
+        "",
+        "Kết hợp hàm",
+        "",
+        "",
+        "",
+        "",
+        "Kết hợp hàm"
+      ],
+      "rows": [
+        [
+          "Câu 1",
+          "Tìm ngày ĐẦU THÁNG của Ngày gốc (VD: 15/05/2026 → 01/05/2026)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "DATE + YEAR + MONTH"
+        ],
+        [
+          "Câu 2",
+          "Tìm ngày CUỐI THÁNG bằng mẹo ngày 0 của tháng sau",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "DATE + YEAR + MONTH"
+        ],
+        [
+          "Câu 3",
+          "Cộng thêm 1 NĂM vào Ngày gốc (giữ nguyên tháng và ngày)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "DATE + YEAR+1"
+        ],
+        [
+          "Câu 4",
+          "Cộng thêm 3 THÁNG vào Ngày gốc (giống EDATE)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "DATE + MONTH+3"
+        ],
+        [
+          "Câu 5",
+          "Chuyển chuỗi chữ YYYYMMDD (cột C) thành ngày chuẩn Excel",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "DATE + LEFT/MID/RIGHT"
+        ],
+        [
+          "Câu 6",
+          "Tìm ngày 31/12 của NĂM tương ứng với Ngày gốc",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "DATE + YEAR"
+        ]
+      ]
+    },
+    {
+      "id": "table_3",
+      "isPrivate": 0,
+      "startCell": "A15",
+      "title": "II. BẢNG THỰC HÀNH (Nhập công thức ở dòng 17 màu vàng đậm rồi KÉO XUỐNG dòng 22)",
+      "merges": [
+        "D15:I15",
+        "A15:C15"
+      ],
+      "headers": [
+        "DỮ LIỆU GỐC (KHÔNG SỬA)",
+        "",
+        "",
+        "VÙNG NHẬP CÔNG THỨC — CÁC CÁCH DÙNG HÀM DATE (KÉO XUỐNG 17 → 22)",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "STT",
+          "Ngày gốc",
+          "Chuỗi YYYYMMDD\n(dạng chữ)",
+          "Câu 1:\nĐầu tháng",
+          "Câu 2:\nCuối tháng",
+          "Câu 3:\n+1 Năm",
+          "Câu 4:\n+3 Tháng",
+          "Câu 5:\nSửa chuỗi ngày",
+          "Câu 6:\nNgày 31/12"
+        ],
+        [
+          1,
+          "2026-05-15",
+          "20260515",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          2,
+          "2026-12-30",
+          "20261230",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          3,
+          "2025-02-10",
+          "20250210",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          4,
+          "2024-02-15",
+          "20240215",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          5,
+          "2023-08-20",
+          "20230820",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          6,
+          "2026-11-01",
+          "20261101",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "title": "Câu 1:Tìm ngày ĐẦU THÁNG của Ngày gốc (VD: 15/05/2026 → 01/05/2026)",
+      "loadTables": true,
+      "focusRange": "D17:D22",
+      "gradeRange": "D17:D22",
+      "hint": "Đứng tại ô D17, nhập công thức =DATE(YEAR(ô_ngày_gốc), MONTH(ô_ngày_gốc), 1) rồi nhấn Enter, sau đó kéo xuống hết vùng D17:D22.",
+      "answer": {
+        "formula": "=DATE(YEAR(B17),MONTH(B17),1)",
+        "expected": [
+          "2026-05-01",
+          "2026-12-01",
+          "2025-02-01",
+          "2024-02-01",
+          "2023-08-01",
+          "2026-11-01"
+        ],
+        "explanation": "Sử dụng hàm YEAR để lấy năm, MONTH để lấy tháng từ ô ngày gốc B17, và cố định ngày là 1 để tạo ra ngày đầu tiên của tháng đó."
+      }
+    },
+    {
+      "title": "Câu 2 : Tìm ngày CUỐI THÁNG bằng mẹo ngày 0 của tháng sau",
+      "focusRange": "E17:E22",
+      "gradeRange": "E17:E22",
+      "hint": "Đứng tại ô E17, nhập công thức =DATE(YEAR(ô chứa ngày gốc), MONTH(ô chứa ngày gốc) + 1, 1) - 1 rồi nhấn Enter, sau đó kéo công thức xuống hết vùng E17:E22. Trong bài này mình dùng hàm date để xử lý. bạn có thể dùng hàm<u><b> EOMONTH </b></u>nó sẽ gọn hơn.",
+      "answer": {
+        "formula": "=DATE(YEAR(B17),MONTH(B17)+1,1)-1",
+        "expected": [
+          "2026-05-31",
+          "2026-12-31",
+          "2025-02-28",
+          "2024-02-29",
+          "2023-08-31",
+          "2026-11-30"
+        ],
+        "explanation": "Hàm DATE xác định năm của ngày gốc, tăng tháng lên 1 đơn vị và đặt ngày là 1 (tức là ngày mùng 1 tháng sau). Sau đó trừ đi 1 ngày (-1) để lùi về ngày cuối cùng của tháng hiện tại."
+      }
+    },
+    {
+      "title": "Câu 3 : Cộng thêm 1 NĂM vào Ngày gốc (giữ nguyên tháng và ngày)",
+      "focusRange": "F17:F22",
+      "gradeRange": "F17:F22",
+      "hint": "Đứng tại ô F17, nhập công thức =DATE(YEAR(ô_ngày_gốc)+1, MONTH(ô_ngày_gốc), DAY(ô_ngày_gốc)) rồi nhấn Enter, sau đó kéo công thức xuống hết vùng F17:F22. Trong bài này bạn có thể dùng hàm<b><u> EDATE </u></b>nó se gọn hơn",
+      "answer": {
+        "formula": "=DATE(YEAR(B17)+1,MONTH(B17),DAY(B17))",
+        "expected": [
+          "2027-05-15",
+          "2027-12-30",
+          "2026-02-10",
+          "2025-02-15",
+          "2024-08-20",
+          "2027-11-01"
+        ],
+        "explanation": "Sử dụng hàm YEAR(B17)+1 để lấy năm của ngày gốc và cộng thêm 1, kết hợp với hàm MONTH(B17) và DAY(B17) giữ nguyên tháng và ngày. Hàm DATE sẽ tổng hợp lại thành một giá trị ngày tháng năm hoàn chỉnh ở năm tiếp theo."
+      }
+    },
+    {
+      "title": "Câu 4 : Cộng thêm 3 THÁNG vào Ngày gốc (giống EDATE)",
+      "focusRange": "G17:G22",
+      "gradeRange": "G17:G22",
+      "hint": "Đứng tại ô G17, nhập công thức kết hợp hàm DATE với các hàm trích xuất năm, ngày và cộng thêm 3 cho tháng của ô dữ liệu gốc, rồi nhấn Enter và kéo xuống hết vùng G17:G22. Trong bài này bạn có thể dùng hàm <u><b>EDATE</b></u> để gọn hơn",
+      "answer": {
+        "formula": "=DATE(YEAR(B17),MONTH(B17)+3,DAY(B17))",
+        "expected": [
+          "2026-08-15",
+          "2027-03-30",
+          "2025-05-10",
+          "2024-05-15",
+          "2023-11-20",
+          "2027-02-01"
+        ],
+        "explanation": "Sử dụng hàm =DATE(YEAR(ô_ngày), MONTH(ô_ngày) + 3, DAY(ô_ngày)) để giữ nguyên năm và ngày, đồng thời tăng giá trị tháng lên 3 đơn vị."
+      }
+    },
+    {
+      "title": "Câu 5 : Chuyển chuỗi chữ YYYYMMDD (cột C) thành ngày chuẩn Excel",
+      "focusRange": "H17:H22",
+      "gradeRange": "H17:H22",
+      "hint": "Đứng tại ô H17, nhập công thức =DATE(LEFT(ô chuỗi, 4)*1, MID(ô chuỗi, vị trí bắt đầu, số ký tự)*1, RIGHT(ô chuỗi, số ký tự)*1) rồi nhấn Enter, sau đó kéo xuống hết vùng H17:H22.",
+      "answer": {
+        "formula": "=DATE(LEFT(C17,4)*1,MID(C17,5,2)*1,RIGHT(C17,2)*1)",
+        "expected": [
+          "2026-05-15",
+          "2026-12-30",
+          "2025-02-10",
+          "2024-02-15",
+          "2023-08-20",
+          "2026-11-01"
+        ],
+        "explanation": "Sử dụng LEFT để lấy 4 ký tự năm, MID để lấy 2 ký tự tháng và RIGHT để lấy 2 ký tự ngày từ chuỗi gốc, nhân với 1 để chuyển thành số rồi đưa vào hàm DATE tạo thành ngày chuẩn."
+      }
+    },
+    {
+      "title": "Câu 6 : Tìm ngày 31/12 của NĂM tương ứng với Ngày gố",
+      "focusRange": "I17:I22",
+      "gradeRange": "I17:I22",
+      "hint": "Đứng tại ô I17, nhập công thức kết hợp hàm DATE và YEAR(ô chứa ngày gốc) + 1, thiết lập tháng 1, ngày 1, sau đó trừ đi 1 ngày rồi nhấn Enter và kéo xuống hết vùng I17:I22.",
+      "answer": {
+        "formula": "=DATE(YEAR(B17)+1,1,1)-1",
+        "expected": [
+          "2026-12-31",
+          "2026-12-31",
+          "2025-12-31",
+          "2024-12-31",
+          "2023-12-31",
+          "2026-12-31"
+        ],
+        "explanation": "Công thức sử dụng hàm DATE với năm là (YEAR của Ngày gốc + 1), tháng 1, ngày 1 để ra ngày 01/01 của năm sau, sau đó trừ đi 1 ngày để thu về ngày 31/12 của năm hiện tại."
+      }
+    }
+  ]
+}
