@@ -1,0 +1,483 @@
+{
+  "id": "c03_b01",
+  "group": "intermediate",
+  "title": "Bài 1: Hàm IF",
+  "tables": [
+    {
+      "id": "table_1",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 1",
+      "merges": [
+        "A3:D3",
+        "A2:D2",
+        "A1:D1"
+      ],
+      "headers": [
+        "PHẦN 2: HÀM IF CƠ BẢN (2 TRƯỜNG HỢP ĐÚNG / SAI)",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Cả 3 ví dụ thực tế đều đã điền sẵn công thức. Kéo chuột qua từng ô màu xanh để xem cách lồng điều kiện so sánh.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "📌 Cú pháp: =IF(điều_kiện, giá_trị_nếu_ĐÚNG, giá_trị_nếu_SAI)   |   💡 Đọc nhanh: \"Nếu đúng thì..., còn không thì...\"",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_2",
+      "isPrivate": 1,
+      "startCell": "A6",
+      "title": "Câu 1: nếu điểm thi >=5 thì ghi Đậu , nếu sai ghi Rớt",
+      "headers": [
+        "STT",
+        "Họ và tên",
+        "Điểm thi",
+        "Xét kết quả\n(>=5 là Đậu)"
+      ],
+      "rows": [
+        [
+          1,
+          "Nguyễn Văn An",
+          8.5,
+          ""
+        ],
+        [
+          2,
+          "Trần Thị Bình",
+          4.5,
+          ""
+        ],
+        [
+          3,
+          "Lê Hoàng Chi",
+          5,
+          ""
+        ],
+        [
+          4,
+          "Phạm Minh Dũng",
+          3,
+          ""
+        ],
+        [
+          5,
+          "Vũ Thị Hạnh",
+          7.2,
+          ""
+        ],
+        [
+          6,
+          "Đặng Văn Hùng",
+          9,
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_3",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 3",
+      "merges": [
+        "A2:D2",
+        "A1:D1",
+        "A5:D10",
+        "A4:D4"
+      ],
+      "headers": [
+        "PHẦN 3: IF LỒNG NHAU 3 MỨC (TÍNH CHIẾT KHẤU THEO DOANH SỐ)",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Quy tắc vàng: 3 kết quả → cần 2 hàm IF lồng nhau. Công thức đã điền sẵn trong cột [Chiết khấu].",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Câu 1: Tính % chiết Khấu. Nếu Doanh số từ 100 trở lên thì 10%. Nêu doanh số từ 50 trở lên thì 5%. Còn lại 0%",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CÂY TƯ DUY GỢI Ý (Đọc từ ngưỡng CAO nhất xuống THẤP nhất)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "[Doanh số C15]\n ├── >= 100 ?\n │    ├── ĐÚNG ──► 10% (0.1)\n │    └── SAI  ──► Xét tiếp: >= 50 ?\n │                   ├── ĐÚNG ──► 5% (0.05)\n │                   └── SAI  ──► 0% (0)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_4",
+      "isPrivate": 1,
+      "startCell": "A12",
+      "title": "BẢNG 4",
+      "headers": [
+        "STT",
+        "Khách hàng",
+        "Doanh số\n(triệu đ)",
+        "Chiết khấu\n(IF 2 lớp)"
+      ],
+      "rows": [
+        [
+          1,
+          "Cửa hàng Minh Phát",
+          120,
+          ""
+        ],
+        [
+          2,
+          "Đại lý Hoàng Gia",
+          75,
+          ""
+        ],
+        [
+          3,
+          "Tạp hóa An Bình",
+          30,
+          ""
+        ],
+        [
+          4,
+          "Siêu thị Thành Công",
+          100,
+          ""
+        ],
+        [
+          5,
+          "Cửa hàng Ngọc Lan",
+          50,
+          ""
+        ],
+        [
+          6,
+          "Kho sỉ Phương Nam",
+          48,
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_5",
+      "isPrivate": 1,
+      "startCell": "A1",
+      "title": "BẢNG 5",
+      "merges": [
+        "A2:D2",
+        "A1:D1",
+        "A3:D3"
+      ],
+      "headers": [
+        "PHẦN 4: IF LỒNG NHAU 4 MỨC (XẾP LOẠI HỌC LỰC)",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Quy tắc vàng: 4 kết quả → cần 3 hàm IF lồng nhau. Công thức đã điền sẵn trong cột [Xếp loại].",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Câu 1: Nêu điểm TB >= 8: Giỏi  |   điểm TB >= 6.5 đến < 8: Khá  |  điểm TB >= 5 đến < 6.5: Trung bình  |   điểm TB < 5: Yếu",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_6",
+      "isPrivate": 1,
+      "startCell": "A5",
+      "title": "BẢNG 6",
+      "merges": [
+        "A5:D5",
+        "A6:D12"
+      ],
+      "headers": [
+        "CÂY TƯ DUY GỢI Ý (Đọc từ ngưỡng CAO nhất xuống THẤP nhất)",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "[Điểm trung bình C17]\n ├── >= 8 ?\n │    ├── ĐÚNG ──► \"Giỏi\"\n │    └── SAI  ──► Xét tiếp: >= 6.5 ?\n │                   ├── ĐÚNG ──► \"Khá\"\n │                   └── SAI  ──► Xét tiếp: >= 5 ?\n │                                  ├── ĐÚNG ──► \"Trung bình\"\n │                                  └── SAI  ──► \"Yếu\"\n\n",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "table_7",
+      "isPrivate": 1,
+      "startCell": "A14",
+      "title": "BẢNG 7",
+      "headers": [
+        "STT",
+        "Họ và tên",
+        "Điểm TB",
+        "Xếp loại\n(IF 3 lớp)"
+      ],
+      "rows": [
+        [
+          1,
+          "Nguyễn Thanh An",
+          8.8,
+          ""
+        ],
+        [
+          2,
+          "Trần Thị Bình",
+          7.2,
+          ""
+        ],
+        [
+          3,
+          "Lê Hoàng Chi",
+          6.5,
+          ""
+        ],
+        [
+          4,
+          "Phạm Minh Dũng",
+          5,
+          ""
+        ],
+        [
+          5,
+          "Vũ Thị Hạnh",
+          4.3,
+          ""
+        ],
+        [
+          6,
+          "Đặng Văn Hùng",
+          8,
+          ""
+        ],
+        [
+          7,
+          "Bùi Ngọc Mai",
+          6.4,
+          ""
+        ],
+        [
+          8,
+          "Đỗ Đức Quân",
+          9.5,
+          ""
+        ]
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "title": "Các toán tử so sánh trong Excel",
+      "loadTables": true,
+      "images": [
+        "c03_b01_01.webp"
+      ],
+      "content": [
+        "Là nền tảng quan trọng của hàm IF, dùng để so sánh các giá trị với nhau.",
+        "<u><b>Mẹo ghi nhớ</b></u>: Kết quả trả về của phép so sánh luôn là TRUE (Đúng) hoặc FALSE (Sai).",
+        "<u><b>Chữ (text)</b></u> khi so sánh phải đặt trong d<u><b>ấu ngoặc kép \" \"</b></u>, còn số thì viết thẳng bình thường."
+      ]
+    },
+    {
+      "title": "Hàm IF - Kiểm tra điều kiện đơn giản",
+      "images": [
+        "c03_b01_02.webp"
+      ],
+      "content": [
+        "Kiểm tra một điều kiện và trả về giá trị tương ứng tùy theo kết quả ĐÚNG hoặc SAI.",
+        "<u><b>Mẹo ghi nhớ</b></u>: IF nghĩa là NẾU -> NẾU ĐÚNG thì..., CÒN KHÔNG thì..."
+      ],
+      "syntax": "=IF(logical_test, value_if_true, value_if_false)",
+      "note": "<b>logical_test </b>(bắt buộc): Biểu thức điều kiện cần kiểm tra (ví dụ: C3>=5).\n<b>value_if_true</b> (bắt buộc): Giá trị trả về nếu điều kiện ĐÚNG.\n<b>value_if_false</b> (bắt buộc): Giá trị trả về nếu điều kiện SAI."
+    },
+    {
+      "title": "Thực hành: Tính cột Xét kết quả (>=5 là Đậu)",
+      "loadTables": true,
+      "tableIds": [
+        "table_1",
+        "table_2"
+      ],
+      "content": "Câu 1: Nếu điểm thi >=5 thì ghi Đậu, nếu sai ghi Rớt. Điền công thức vào vùng D7:D12.",
+      "note": "Nhớ đặt giá trị chuỗi trong dấu ngoặc kép (\"Đậu\", \"Rớt\").",
+      "focusRange": "D7:D12",
+      "gradeRange": "D7:D12",
+      "hint": "Đứng tại ô D7, nhập công thức =IF(điều kiện kiểm tra, giá trị nếu đúng, giá trị nếu sai) rồi nhấn Enter, sau đó kéo xuống hết vùng D7:D12.",
+      "answer": {
+        "formula": "=IF(C7>=5,\"Đậu\",\"Rớt\")",
+        "expected": [
+          "Đậu",
+          "Rớt",
+          "Đậu",
+          "Rớt",
+          "Đậu",
+          "Đậu"
+        ],
+        "explanation": "Sử dụng hàm IF kiểm tra điều kiện điểm thi. Nếu điểm >= 5 trả về \"Đậu\", ngược lại trả về \"Rớt\"."
+      }
+    },
+    {
+      "title": "IF lồng nhiều tầng",
+      "images": [
+        "c03_b01_03.webp"
+      ],
+      "content": [
+        "Dùng sơ đồ cây phân nhánh từ ngưỡng Cao nhất xuống Thấp nhất để giải quyết các bài toán xét nhiều điều kiện.",
+        "<u><b>Mẹo ghi nhớ</b></u>: Số hàm IF cần dùng luôn bằng số kết quả trừ đi 1 (4 kết quả cần 3 hàm IF).",
+        "<b>Lưu ý</b>: Thường thì Ghép từng hàm IF mới vào nhánh SAI của hàm trước sẽ dễ làm hơn. Bạn cũng có thể ghép vào nhánh đúng. Hoặc cả 2 nhánh đúng và sai .",
+        "Và mở bao nhiêu ngoặc thì phải đóng bấy nhiêu dấu ngoặc ở cuối."
+      ],
+      "syntax": "=IF(dieu_kien_1, ket_qua_1, IF(dieu_kien_2, ket_qua_2, ket_qua_mac_dinh))",
+      "note": "dieu_kien_1 (bắt buộc): Biểu thức logic cần kiểm tra đầu tiên ở mức cao nhất.\nket_qua_1 (bắt buộc): Giá trị trả về nếu dieu_kien_1 đúng.\n[...]: Các hàm IF tiếp theo lồng vào nhánh sai và kết quả mặc định cuối cùng.\nỞ đây mình chỉ mình hoạ ghep 2 if với nhau và ghép ở nhánh sai. để minh hoạ công thức"
+    },
+    {
+      "title": "Thực hành: Tính cột Chiết khấu (IF 2 lớp)",
+      "loadTables": true,
+      "tableIds": [
+        "table_3",
+        "table_4"
+      ],
+      "content": "Câu 1: Tính % chiết khấu. Nếu Doanh số từ 100 trở lên thì 10%. Nếu doanh số từ 50 trở lên thì 5%. Còn lại 0%. Thực hiện tính cho vùng D13:D18.",
+      "note": "Khi lồng nhiều hàm IF, hãy xét các điều kiện theo thứ tự từ cao xuống thấp (hoặc từ thấp lên cao) và luôn nhớ đóng đủ số lượng dấu ngoặc đơn ở cuối công thức.",
+      "focusRange": "D13:D18",
+      "gradeRange": "D13:D18",
+      "hint": "Đứng tại ô D13, nhập công thức =IF(điều kiện 1, giá trị nếu đúng 1, IF(điều kiện 2, giá trị nếu đúng 2, giá trị nếu sai)) rồi nhấn Enter, sau đó kéo công thức xuống hết vùng D13:D18.",
+      "answer": {
+        "formula": "=IF(C13>=100,0.1,IF(C13>=50,0.05,0))",
+        "expected": [
+          0.1,
+          0.05,
+          "",
+          0.1,
+          0.05,
+          ""
+        ],
+        "explanation": "Sử dụng 2 hàm IF lồng nhau để kiểm tra 3 mức điều kiện của doanh số: >=100 trả về 10% (0.1), tiếp tục kiểm tra nếu >=50 trả về 5% (0.05), và các trường hợp còn lại trả về 0% (0)."
+      }
+    },
+    {
+      "title": "Thực hành: Tính cột Xếp loại (IF 3 lớp)",
+      "loadTables": true,
+      "tableIds": [
+        "table_5",
+        "table_6",
+        "table_7"
+      ],
+      "content": "Dựa vào Điểm TB, sử dụng hàm IF lồng nhau để xếp loại học lực cho học viên: Điểm >= 8 (Giỏi), >= 6.5 (Khá), >= 5 (Trung bình), còn lại (Yếu).",
+      "note": "Với 4 mức kết quả, bạn cần sử dụng 3 hàm IF lồng nhau. Hãy xét điều kiện từ mức cao nhất xuống thấp nhất.",
+      "focusRange": "D15:D22",
+      "gradeRange": "D15:D22",
+      "hint": "Đứng tại ô D15, nhập công thức =IF(ô điểm TB >= 8, \"Giỏi\", IF(ô điểm TB >= 6.5, \"Khá\", IF(ô điểm TB >= 5, \"Trung bình\", \"Yếu\"))) rồi nhấn Enter, sau đó kéo công thức xuống hết cột.",
+      "answer": {
+        "formula": "=IF(C15>=8,\"Giỏi\",IF(C15>=6.5,\"Khá\",IF(C15>=5,\"Trung bình\",\"Yếu\")))",
+        "expected": [
+          "Giỏi",
+          "Khá",
+          "Khá",
+          "Trung bình",
+          "Yếu",
+          "Giỏi",
+          "Trung bình",
+          "Giỏi"
+        ],
+        "explanation": "Hàm IF lồng nhau kiểm tra các điều kiện theo thứ tự từ trái qua phải. Khi gặp điều kiện đúng đầu tiên, hàm sẽ trả về kết quả tương ứng và dừng lại."
+      }
+    }
+  ]
+}
